@@ -213,26 +213,26 @@ dai3pat:
 	dc.w	dai3sp2-dai3pat
 	dc.w	dai3sp3-dai3pat
 dai3sp0	equ	$
-; YUKAB            ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; YUKAB            Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$00,$f0
 
 dai3sp1	equ	$
-; UKABUIWA         ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 024
+; UKABUIWA         Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$02
 
 	dc.b	$f4,$0e,$00,$69,$e0
 	dc.b	$f4,$0e,$00,$75,$00
 
 dai3sp2	equ	$
-; UKUISHI          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; UKUISHI          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 *$43e6-$0500
 	dc.b	$f0,$0f,$01,$1a,$f0
 
 dai3sp3	equ	$
-; IWA              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; IWA              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 *$43e6-$01e0
 	dc.b	$f0,$0f,$fd,$fa,$f0

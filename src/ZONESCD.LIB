@@ -1,6 +1,6 @@
 	.public	zone1scd,zone2scd,zone3scd,zone4scd,zone5scd,zone6scd
 
-;ƒuƒƒbƒNƒiƒ“ƒo[‚É‘Î‚·‚é‚“‚ƒ‚„ƒiƒ“ƒo[ƒe[ƒuƒ‹
+;ãƒ–ãƒ­ãƒƒã‚¯ãƒŠãƒ³ãƒãƒ¼ã«å¯¾ã™ã‚‹ï½“ï½ƒï½„ãƒŠãƒ³ãƒãƒ¼ãƒ†ãƒ¼ãƒ–ãƒ«
 zone1scd:
 ;blockcol	;$300: block coltion
 	dc.b	$00,$ff,$1a,$00,$00,$00,$1a,$00,$1d,$1c	;000

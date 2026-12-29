@@ -433,7 +433,7 @@ plawachg14:
 plawapat:
 	dc.w	plawasp0-plawapat
 plawasp0	equ	$
-; S01              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 024
+; S01              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$e8,$0e,$00,$00,$f2
@@ -633,7 +633,7 @@ bariapat:
 	dc.w	mutekisp3-bariapat
 
 bariasp1	equ	$
-; B01              ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; B01              Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0a,$00,$00,$e8
@@ -643,7 +643,7 @@ bariasp0	equ	$
 	dc.b	$00,$0a,$10,$09,$00
 
 bariasp2	equ	$
-; B02              ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; B02              Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0a,$08,$12,$e8+1
@@ -652,7 +652,7 @@ bariasp2	equ	$
 	dc.b	$00,$0a,$10,$12,$00
 
 bariasp3	equ	$
-; B03              ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; B03              Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0a,$08,$09,$e8
@@ -667,7 +667,7 @@ bariasp3	equ	$
 *	dc.w	mutekisp2-mutekipat
 *	dc.w	mutekisp3-mutekipat
 mutekisp0	equ	$
-; 1                ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; 1                Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0a,$00,$00,$e8
@@ -676,7 +676,7 @@ mutekisp0	equ	$
 	dc.b	$00,$0a,$18,$00,$00
 
 mutekisp1	equ	$
-; 2                ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; 2                Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0a,$08,$09,$e8
@@ -685,7 +685,7 @@ mutekisp1	equ	$
 	dc.b	$00,$0a,$10,$09,$00
 
 mutekisp2	equ	$
-; 3                ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; 3                Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0a,$00,$12,$e8
@@ -694,7 +694,7 @@ mutekisp2	equ	$
 	dc.b	$00,$0a,$18,$12,$00
 
 mutekisp3	equ	$
-; 4                ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; 4                Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0a,$08,$1b,$e8
@@ -719,7 +719,7 @@ backtopat:
 	dc.w	backtosp6-backtopat
 	dc.w	backtosp7-backtopat
 backtosp0	equ	$
-; 1                ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 040
+; 1                Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 040
 	dc.b	$03
 
 	dc.b	$fc-4,$00,$00,$00,$08
@@ -727,7 +727,7 @@ backtosp0	equ	$
 	dc.b	$0c-4,$00,$10,$00,$08
 
 backtosp1	equ	$
-; 2                ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 048
+; 2                Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$03
 
 	dc.b	$f0,$0d,$00,$03,$f0
@@ -735,7 +735,7 @@ backtosp1	equ	$
 	dc.b	$08,$0d,$10,$03,$f0
 
 backtosp2	equ	$
-; 3                ÇgÉTÉCÉY 040 ÇuÉTÉCÉY 056
+; 3                Ôº®„Çµ„Ç§„Ç∫ 040 Ôº∂„Çµ„Ç§„Ç∫ 056
 	dc.b	$05
 
 	dc.b	$e4,$0e,$00,$0f,$f4
@@ -745,7 +745,7 @@ backtosp2	equ	$
 	dc.b	$04,$01,$10,$1b,$ec
 
 backtosp3	equ	$
-; 4                ÇgÉTÉCÉY 080 ÇuÉTÉCÉY 048
+; 4                Ôº®„Çµ„Ç§„Ç∫ 080 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$09
 
 	dc.b	$f0,$08,$00,$22,$e0+$18
@@ -759,7 +759,7 @@ backtosp3	equ	$
 	dc.b	$f8,$00,$00,$25,$18+$18
 
 backtosp4	equ	$
-; 5                ÇgÉTÉCÉY 088 ÇuÉTÉCÉY 048
+; 5                Ôº®„Çµ„Ç§„Ç∫ 088 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$12
 
 	dc.b	$00,$00,$18,$25,$d4+$1c
@@ -782,7 +782,7 @@ backtosp4	equ	$
 	dc.b	$f8,$00,$10,$25,$24+$1c
 
 backtosp5	equ	$
-; 6                ÇgÉTÉCÉY 104 ÇuÉTÉCÉY 048
+; 6                Ôº®„Çµ„Ç§„Ç∫ 104 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$11
 
 	dc.b	$f8,$00,$08,$25,$00
@@ -804,7 +804,7 @@ backtosp5	equ	$
 	dc.b	$00,$00,$10,$25,$2c+$24
 
 backtosp6	equ	$
-; 7                ÇgÉTÉCÉY 112 ÇuÉTÉCÉY 040
+; 7                Ôº®„Çµ„Ç§„Ç∫ 112 Ôº∂„Çµ„Ç§„Ç∫ 040
 	dc.b	$09
 
 	dc.b	$fc,$00,$08,$26,$08+$28
@@ -831,21 +831,21 @@ mizuhanepat:
 	dc.w	mizuhanesp1-mizuhanepat
 	dc.w	mizuhanesp2-mizuhanepat
 mizuhanesp0	equ	$
-; P_S1             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; P_S1             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$00-$0e+$100,$04,$00,$6d,$f8
 	dc.b	$08-$0e+$100,$0c,$00,$6f,$f0
 
 mizuhanesp1	equ	$
-; P_S2             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; P_S2             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0-$0e,$00,$00,$73,$f8
 	dc.b	$f8-$0e,$0e,$00,$74,$f0
 
 mizuhanesp2	equ	$
-; P_S3             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; P_S3             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0-$0e,$0f,$00,$80,$f0
@@ -853,21 +853,21 @@ mizuhanesp2	equ	$
 
 *	comment				@
 *mizuhanesp0	equ	$
-*; S01              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+*; S01              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$02
 *
 *	dc.b	$00-$0e+$100,$04,$00,$00,$f8
 *	dc.b	$08-$0e+$100,$0c,$00,$02,$f0
 *
 *mizuhanesp1	equ	$
-*; S02              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+*; S02              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$02
 *
 *	dc.b	$f0-$0e,$00,$00,$06,$f8
 *	dc.b	$f8-$0e,$0e,$00,$07,$f0
 *
 *mizuhanesp2	equ	$
-*; S03              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+*; S03              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f0-$0e,$0f,$00,$13,$f0

@@ -2004,15 +2004,15 @@ asettbl42:
 	dc.b	bgspr_act+nflag,$00
 
 
-;sisoo	ボス用 1
+;sisoo	繝懊せ逕ｨ 1
 	dc.w	$2000+$3c,$02d4+norv
 	dc.b	sisoo_act+nflag,$ff
 
-;sisoo	ボス用 2
+;sisoo	繝懊せ逕ｨ 2
 	dc.w	$203c+$64,$02d4+norv
 	dc.b	sisoo_act+nflag,$ff
 
-;sisoo	ボス用 3
+;sisoo	繝懊せ逕ｨ 3
 	dc.w	$203c+$c8,$02d4+norv
 	dc.b	sisoo_act+nflag,$ff
 ;masin switch

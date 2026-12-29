@@ -202,7 +202,7 @@ nokopat:
 	dc.w	nokosp3-nokopat
 
 nokosp0	equ	$
-; NOKO1            ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; NOKO1            Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04+3
 
 	dc.b	$c4,$01,$00,$20,$fc
@@ -215,7 +215,7 @@ nokosp0	equ	$
 	dc.b	$00,$0f,$18,$00,$00
 
 nokosp1	equ	$
-; NOKO2            ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; NOKO2            Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04+3
 
 	dc.b	$c4,$01,$00,$20,$fc
@@ -228,7 +228,7 @@ nokosp1	equ	$
 	dc.b	$00,$0f,$18,$10,$00
 
 nokosp2	equ	$
-; NOKO1            ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; NOKO1            Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$0f,$00,$00,$e0
@@ -237,7 +237,7 @@ nokosp2	equ	$
 	dc.b	$00,$0f,$18,$00,$00
 
 nokosp3	equ	$
-; NOKO2            ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; NOKO2            Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$0f,$00,$10,$e0
@@ -246,7 +246,7 @@ nokosp3	equ	$
 	dc.b	$00,$0f,$18,$10,$00
 
 
-; SASAE            ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; SASAE            Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$03
 
 *	dc.b	$c0,$01,$00,$20,$fc

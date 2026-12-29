@@ -509,14 +509,14 @@ ddev29	equ	$	; ending cg
 	dco	endbosscg,$3e1*$20	;$8b
 	dco	staffcg  ,$5a0*$20	;$60
 
-ddev30	equ	$	;ÅŒã‚Ìˆê•àè‘O‚Ì’†ƒ{ƒX‚¾II
+ddev30	equ	$	;æœ€å¾Œã®ä¸€æ­©æ‰‹å‰ã®ä¸­ãƒœã‚¹ã ï¼ï¼
 	dc.w	03-1		; counter
 
 	dco	yukaecg  ,$518*$20	;$1c
 	dco	boss7cg  ,$400*$20	;$90
 	dco	switchcg ,$4a0*$20	;$0c
 
-ddev31	equ	$	; ÅŒã‚ÌŒˆí‚¾II
+ddev31	equ	$	; æœ€å¾Œã®æ±ºæˆ¦ã ï¼ï¼
 	dc.w	05-1		; counter
 
 	dco	b7legcg  ,$3a0*$20	;$1f

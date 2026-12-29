@@ -87,63 +87,63 @@ doorpat:
 	dc.w	doorsp7-doorpat
 	dc.w	doorsp8-doorpat
 doorsp0	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$e0,$07,$08,$00,$f8
 	dc.b	$00,$07,$08,$00,$f8
 
 doorsp1	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$dc,$07,$08,$00,$f8
 	dc.b	$04,$07,$08,$00,$f8
 
 doorsp2	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$d8,$07,$08,$00,$f8
 	dc.b	$08,$07,$08,$00,$f8
 
 doorsp3	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$d4,$07,$08,$00,$f8
 	dc.b	$0c,$07,$08,$00,$f8
 
 doorsp4	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$d0,$07,$08,$00,$f8
 	dc.b	$10,$07,$08,$00,$f8
 
 doorsp5	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$cc,$07,$08,$00,$f8
 	dc.b	$14,$07,$08,$00,$f8
 
 doorsp6	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$c8,$07,$08,$00,$f8
 	dc.b	$18,$07,$08,$00,$f8
 
 doorsp7	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$c4,$07,$08,$00,$f8
 	dc.b	$1c,$07,$08,$00,$f8
 
 doorsp8	equ	$
-; DOOR             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; DOOR             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$c0,$07,$08,$00,$f8

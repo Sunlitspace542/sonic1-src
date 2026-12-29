@@ -358,7 +358,7 @@ atan:
 	moveq	#0,d4
 	move.w	d1,d3
 	move.w	d2,d4
-	or.w	d3,d4			; ‚wC‚x‹¤‚É‚O‚©H
+	or.w	d3,d4			; ï¼¸ï¼Œï¼¹å…±ã«ï¼ã‹ï¼Ÿ
 	beq.b	?err
 	move.w	d2,d4
 	tst.w	d3

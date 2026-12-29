@@ -312,7 +312,7 @@ breaktbl:
 *	dc.w	breaksp3-breakpat
 *
 *breaksp0	equ	$
-*; BREAKE_A         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+*; BREAKE_A         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 *	dc.b	$10
 *
 *	dc.b	$c8,$0e,$00,$60,$10
@@ -333,7 +333,7 @@ breaktbl:
 *	dc.b	$10,$05,$00,$bc,$00
 *
 *breaksp1	equ	$
-*; BREAKE_B         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+*; BREAKE_B         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 *	dc.b	$10
 *
 *	dc.b	$c8,$0e,$00,$60,$10
@@ -354,7 +354,7 @@ breaktbl:
 *	dc.b	$10,$05,$00,$bc,$00
 *
 *breaksp2	equ	$
-*; BREAKE_A         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+*; BREAKE_A         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 *	dc.b	$19
 *
 *	dc.b	$c8,$06,$00,$66,$20
@@ -384,7 +384,7 @@ breaktbl:
 *	dc.b	$10,$05,$00,$bc,$00
 *
 *breaksp3	equ	$
-*; BREAKE_B         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+*; BREAKE_B         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 *	dc.b	$19
 *
 *	dc.b	$c8,$06,$00,$66,$20
@@ -421,7 +421,7 @@ break1pat:
 	dc.w	break1sp3-break1pat
 
 break1sp0	equ	$
-; break1E_A         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+; break1E_A         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 	dc.b	$10
 
 	dc.b	$c8,$0e,$00,$57,$10
@@ -442,7 +442,7 @@ break1sp0	equ	$
 	dc.b	$10,$05,$00,$b7,$00
 
 break1sp1	equ	$
-; break1E_B         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+; break1E_B         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 	dc.b	$10
 
 	dc.b	$c8,$0e,$00,$57,$10
@@ -463,7 +463,7 @@ break1sp1	equ	$
 	dc.b	$10,$05,$00,$b7,$00
 
 break1sp2	equ	$
-; break1E_A         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+; break1E_A         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 	dc.b	$19
 
 	dc.b	$c8,$06,$00,$5d,$20
@@ -493,7 +493,7 @@ break1sp2	equ	$
 	dc.b	$10,$05,$00,$b7,$00
 
 break1sp3	equ	$
-; break1E_B         ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 088
+; break1E_B         ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 088
 	dc.b	$19
 
 	dc.b	$c8,$06,$00,$5d,$20
@@ -524,13 +524,13 @@ break1sp3	equ	$
 
 ;------------------------------------------------------------------------------
 break2pat:
-	dc.w	break2sp0-break2pat	*‚y‚n‚m‚d‚R—p
-	dc.w	break2sp1-break2pat	*‚y‚n‚m‚d‚R—p
-	dc.w	break2sp2-break2pat	*‚y‚n‚m‚d‚S—p
-	dc.w	break2sp3-break2pat	*‚y‚n‚m‚d‚S—p
-*‚y‚n‚m‚d‚R—p
+	dc.w	break2sp0-break2pat	*ï¼ºï¼¯ï¼®ï¼¥ï¼“ç”¨
+	dc.w	break2sp1-break2pat	*ï¼ºï¼¯ï¼®ï¼¥ï¼“ç”¨
+	dc.w	break2sp2-break2pat	*ï¼ºï¼¯ï¼®ï¼¥ï¼”ç”¨
+	dc.w	break2sp3-break2pat	*ï¼ºï¼¯ï¼®ï¼¥ï¼”ç”¨
+*ï¼ºï¼¯ï¼®ï¼¥ï¼“ç”¨
 break2sp0	equ	$
-; BLOCK1           ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 016
+; BLOCK1           ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$04
 
 	dc.b	$f8,$0d,$00,$00,$e0
@@ -539,7 +539,7 @@ break2sp0	equ	$
 	dc.b	$08,$0d,$00,$00,$00
 
 break2sp1	equ	$
-; BLOCK1           ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 016
+; BLOCK1           ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$08
 
 	dc.b	$f8,$05,$00,$00,$e0
@@ -551,9 +551,9 @@ break2sp1	equ	$
 	dc.b	$08,$05,$00,$00,$00
 	dc.b	$08,$05,$00,$00,$10
 
-*‚y‚n‚m‚d‚S—p
+*ï¼ºï¼¯ï¼®ï¼¥ï¼”ç”¨
 break2sp2	equ	$
-; BLOCK1           ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 016
+; BLOCK1           ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$04
 
 	dc.b	$f8,$0d,$00,$00,$e0
@@ -562,7 +562,7 @@ break2sp2	equ	$
 	dc.b	$08,$0d,$00,$08,$00
 
 break2sp3	equ	$
-; BLOCK1           ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 016
+; BLOCK1           ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$08
 
 	dc.b	$f8,$05,$00,$00,$e0

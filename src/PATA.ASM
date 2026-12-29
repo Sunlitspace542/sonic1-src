@@ -159,7 +159,7 @@ patapat:
 	dc.w	patasp2-patapat
 
 patasp0	equ	$
-; YUKA_D1          ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 024
+; YUKA_D1          Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$04
 
 	dc.b	$f4,$0e,$00,$00,$e0-32
@@ -169,7 +169,7 @@ patasp0	equ	$
 	dc.b	$f4,$0e,$08,$00,$00+32
 
 patasp1	equ	$
-; YUKA_D2          ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 072
+; YUKA_D2          Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 072
 	dc.b	$08
 
 	dc.b	$dc+22,$0f,$00,$0c,$e0-10-32
@@ -183,7 +183,7 @@ patasp1	equ	$
 	dc.b	$fc+22-$100,$0a,$10,$1c,$e8+10+32+24-$100
 
 patasp2	equ	$
-; YUKA_D3          ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 064
+; YUKA_D3          Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0+32-$100,$0b,$00,$25,$f4-32-32
@@ -201,35 +201,35 @@ yukafpat:
 	dc.w	yukafsp4-yukafpat
 
 yukafsp0	equ	$
-; YUKA_F1          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; YUKA_F1          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$05,$00,$00,$f0
 	dc.b	$f8,$05,$08,$00,$00
 
 yukafsp1	equ	$
-; YUKA_F4          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; YUKA_F4          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$0d,$00,$14,$f0
 	dc.b	$00,$0d,$00,$1c,$f0
 
 yukafsp2	equ	$
-; YUKA_F2          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; YUKA_F2          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$09,$00,$04,$f0
 	dc.b	$00,$09,$00,$0a,$f8
 
 yukafsp3	equ	$
-; YUKA_F5          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; YUKA_F5          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$09,$00,$24,$f0
 	dc.b	$00,$09,$00,$2a,$f8
 
 yukafsp4	equ	$
-; YUKA_F3          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; YUKA_F3          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$05,$00,$10,$f8

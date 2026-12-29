@@ -903,9 +903,9 @@ hiscore		equ	ramff+$c0	;4: high score
 ;	from 	$ffffc8	
 ;	  to	$ffffde	length $18
 ;
-three_timer_flag	equ	ramff+$c8	;1:‚R•ªŠÔƒ^ƒCƒ}[‚ÌƒXƒCƒbƒ`
-pl_tm_f_buf		equ	ramff+$c9	;1:pltime_f ‚ÌƒGƒbƒW”»’è—p
-three_timer		equ	ramff+$ca	;2:‚R•ªŠÔƒ^ƒCƒ}[
+three_timer_flag	equ	ramff+$c8	;1:ï¼“åˆ†é–“ã‚¿ã‚¤ãƒãƒ¼ã®ã‚¹ã‚¤ãƒƒãƒ
+pl_tm_f_buf		equ	ramff+$c9	;1:pltime_f ã®ã‚¨ãƒƒã‚¸åˆ¤å®šç”¨
+three_timer		equ	ramff+$ca	;2:ï¼“åˆ†é–“ã‚¿ã‚¤ãƒãƒ¼
 
 	else
 	endif

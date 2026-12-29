@@ -258,41 +258,41 @@ butapat:
 	dc.w	butasp5-butapat
 
 butasp0	equ	$
-; BU01             ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 040
+; BU01             Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 040
 	dc.b	$02
 
 	dc.b	$ec+3,$09,$00,$00,$f4
 	dc.b	$fc+3,$0a,$00,$06,$f4
 
 butasp1	equ	$
-; BU02             ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 040
+; BU02             Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 040
 	dc.b	$02
 
 	dc.b	$ec+3,$09,$00,$00,$f4
 	dc.b	$fc+3,$0a,$00,$0f,$f4
 
 butasp2	equ	$
-; BU03             ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 032
+; BU03             Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0+4,$09,$00,$00,$f4
 	dc.b	$00+4,$09,$00,$18,$f4
 
 butasp3	equ	$
-; BU04             ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 040
+; BU04             Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 040
 	dc.b	$02
 
 	dc.b	$ec-8,$09,$00,$00,$f4
 	dc.b	$fc-8,$0a,$00,$1e,$f4
 
 butasp4	equ	$
-; B01              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; B01              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$27,$f8
 
 butasp5	equ	$
-; B02              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; B02              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$2b,$f8
@@ -305,25 +305,25 @@ bakuhapat:
 	dc.w	bakuhasp3-bakuhapat
 
 bakuhasp0	equ	$
-; B01              ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+; B01              Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$00,$f4
 
 bakuhasp1	equ	$
-; B02              ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+; B02              Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$09,$f4
 
 bakuhasp2	equ	$
-; B03              ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+; B03              Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$12,$f4
 
 bakuhasp3	equ	$
-; B04              ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+; B04              Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$1b,$f4
@@ -336,25 +336,25 @@ yararepat:
 	dc.w	yararesp3-yararepat
 	dc.w	yararesp4-yararepat
 yararesp0	equ	$
-; B01              ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 016
+; B01              Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$09,$00,$00,$f4
 
 yararesp1	equ	$
-; B02              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; B02              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$06,$f0
 
 yararesp2	equ	$
-; B03              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; B03              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$16,$f0
 
 yararesp3	equ	$
-; B04              ÇgÉTÉCÉY 040 ÇuÉTÉCÉY 040
+; B04              Ôº®„Çµ„Ç§„Ç∫ 040 Ôº∂„Çµ„Ç§„Ç∫ 040
 	dc.b	$04
 
 	dc.b	$ec,$0a,$00,$26,$ec
@@ -363,7 +363,7 @@ yararesp3	equ	$
 	dc.b	$fc,$0a,$18,$26,$fc
 
 yararesp4	equ	$
-; B05              ÇgÉTÉCÉY 040 ÇuÉTÉCÉY 040
+; B05              Ôº®„Çµ„Ç§„Ç∫ 040 Ôº∂„Çµ„Ç§„Ç∫ 040
 	dc.b	$04
 
 	dc.b	$ec,$0a,$00,$33,$ec
@@ -378,13 +378,13 @@ yarare2pat:
 	dc.w	yararesp3-yarare2pat
 	dc.w	yararesp4-yarare2pat
 yararesp6	equ	$
-; B02              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; B02              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$40,$f0
 
 yararesp7	equ	$
-; B03              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; B03              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$50,$f0

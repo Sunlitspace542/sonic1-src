@@ -1803,7 +1803,7 @@ asettbl52:
 	dc.w	$1f30,$02f1+lrrv
 	dc.b	kani_act+sflag,$00
 	IFTRUE REV_JPN
-;dai2_3					‚X‚P^‚T^‚P‚S@’†
+;dai2_3					ï¼™ï¼‘ï¼ï¼•ï¼ï¼‘ï¼”ã€€ä¸­
 	dc.w	$1f38,$0549+norv
         dc.b    dai2_act+nflag,$37
 	else

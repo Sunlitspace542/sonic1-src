@@ -24,7 +24,7 @@ PV_BK		EQU	$08
 ;=======================================;
 ;		  DRUM			;
 ;=======================================;
-;	81~87 PITCH ADJUST ̶
+;	81~87 PITCH ADJUST ﾌｶ
 B		EQU	$81		; bass drum
 S		EQU	$82		; snare
 CP		EQU	$84		; handclap
@@ -73,58 +73,58 @@ PR9F		EQU	$90
 
 ;---------------< S.E. >----------------;
 
-PRA0		EQU	$80		;�W�����v��
-PRA1		EQU	$70		;�ۂ܂艹
-PRA2		EQU	$70		;�Ԃ��艹
-PRA3		EQU	$70		;�o�E���h��
-PRA4		EQU	$70		;�~�܂艹
-PRA5		EQU	$70		;�R���鉹
-PRA6		EQU	$70		;����鉹
-PRA7		EQU	$70		;���鉹
-PRA8		EQU	$70		;�^�C���X���b�v��
-PRA9		EQU	$70		;�W�F�b�g��
-PRAA		EQU	$68		;���̂͂˂鉹
-PRAB		EQU	$70		;�����艹
-PRAC		EQU	$70		;�G�l�~�[�������@�P
-PRAD		EQU	$70		;�����H�ׂ鉹
-PRAE		EQU	$60		;�΂̔�яo�鉹
-PRAF		EQU	$70		;�o���A�̉�
+PRA0		EQU	$80		;ジャンプ音
+PRA1		EQU	$70		;丸まり音
+PRA2		EQU	$70		;ぶつかり音
+PRA3		EQU	$70		;バウンド音
+PRA4		EQU	$70		;止まり音
+PRA5		EQU	$70		;燃える音
+PRA6		EQU	$70		;つつかれる音
+PRA7		EQU	$70		;する音
+PRA8		EQU	$70		;タイムスリップ音
+PRA9		EQU	$70		;ジェット音
+PRAA		EQU	$68		;水のはねる音
+PRAB		EQU	$70		;水きり音
+PRAC		EQU	$70		;エネミー爆発音　１
+PRAD		EQU	$70		;あわを食べる音
+PRAE		EQU	$60		;火の飛び出る音
+PRAF		EQU	$70		;バリアの音
 
-PRB0		EQU	$70		;�m�R�M���̉�
-PRB1		EQU	$60		;�d�C�̉�
-PRB2		EQU	$70		;������͂��������P
-PRB3		EQU	$60		;�΂̔�яo�鉹�Q
-PRB4		EQU	$70		;�{�r����
-PRB5		EQU	$70		;�A�C�e���l����
-PRB6		EQU	$70		;�����������яo��
-PRB7		EQU	$70		;���������яオ��
-PRB8		EQU	$70		;���������������
-PRB9		EQU	$70		;������
-PRBA		EQU	$70		;���̗����鉹
-PRBB		EQU	$70		;�ӂ��̂��܂鉹
-PRBC		EQU	$70		;�_�b�V���̉�
-PRBD		EQU	$70		;�݂�V��̗����鉹
-PRBE		EQU	$70		;��]��
+PRB0		EQU	$70		;ノコギリの音
+PRB1		EQU	$60		;電気の音
+PRB2		EQU	$70		;あわをはきだす音１
+PRB3		EQU	$60		;火の飛び出る音２
+PRB4		EQU	$70		;ボビン音
+PRB5		EQU	$70		;アイテム獲得音
+PRB6		EQU	$70		;尖った物が飛び出す
+PRB7		EQU	$70		;島が浮かび上がる
+PRB8		EQU	$70		;尖った物がささる
+PRB9		EQU	$70		;爆発音
+PRBA		EQU	$70		;橋の落ちる音
+PRBB		EQU	$70		;ふたのしまる音
+PRBC		EQU	$70		;ダッシュの音
+PRBD		EQU	$70		;吊り天井の落ちる音
+PRBE		EQU	$70		;回転音
 PRBF		EQU	$7f		;
 
-PRC0		EQU	$60		;��������̔�ԉ�
-PRC1		EQU	$70		;�G�l�~�[�������@�Q
-PRC2		EQU	$70		;�����̉�
-PRC3		EQU	$70		;������������މ��Q
-PRC4		EQU	$70		;�G�l�~�[�������@�R
-PRC5		EQU	$70		;�X�R�A�W�v��
-PRC6		EQU	$70		;�����O�̂���΂艹
-PRC7		EQU	$70		;�݂�V�䊪���Ƃ艹
-PRC8		EQU	$70		;��
-PRC9		EQU	$70		;�΂�
-PRCA		EQU	$70		;��ʂ��肩����
-PRCB		EQU	$70		;�������@�i�y�j
-PRCC		EQU	$70		;�X�[�p�[�W�����v
-PRCD		EQU	$70		;�X�R�A�J�E���g
-PRCE		EQU	$70		;�A�C�e���i�T�u�j
-PRCF		EQU	$70		;�J���o���̉�鉹
+PRC0		EQU	$60		;こうもりの飛ぶ音
+PRC1		EQU	$70		;エネミー爆発音　２
+PRC2		EQU	$70		;数字の音
+PRC3		EQU	$70		;あわをすいこむ音２
+PRC4		EQU	$70		;エネミー爆発音　３
+PRC5		EQU	$70		;スコア集計音
+PRC6		EQU	$70		;リングのちらばり音
+PRC7		EQU	$70		;吊り天井巻きとり音
+PRC8		EQU	$70		;炎
+PRC9		EQU	$70		;ばね
+PRCA		EQU	$70		;画面きりかえ音
+PRCB		EQU	$70		;爆発音　（軽）
+PRCC		EQU	$70		;スーパージャンプ
+PRCD		EQU	$70		;スコアカウント
+PRCE		EQU	$70		;アイテム（サブ）
+PRCF		EQU	$70		;カンバンの回る音
 
-PRD0		EQU	$80		;��̉�
+PRD0		EQU	$80		;滝の音
 PRD1		EQU	$80
 PRD2		EQU	$80
 PRD3		EQU	$80

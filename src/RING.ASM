@@ -437,49 +437,49 @@ ringpat:
 	else
 	endif
 ringsp0	equ	$
-; 1                ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 1                Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$00,$f8
 
 ringsp1	equ	$
-; 2                ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 2                Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$04,$f8
 
 ringsp2	equ	$
-; 3                ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 016
+; 3                Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$01,$00,$08,$fc
 
 ringsp3	equ	$
-; 2                ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 2                Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$08,$04,$f8
 
 ringsp4	equ	$
-; 1                ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 1                Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$0a,$f8
 
 ringsp5	equ	$
-; 2                ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 2                Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$18,$0a,$f8
 
 ringsp6	equ	$
-; 3                ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 3                Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$08,$0a,$f8
 
 ringsp7	equ	$
-; 4                ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 4                Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$10,$0a,$f8
@@ -496,7 +496,7 @@ bigringpat:
 	dc.w	bigringsp2-bigringpat
 	dc.w	bigringsp3-bigringpat
 bigringsp0	equ	$
-; BR01             ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; BR01             Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$0a
 
 	dc.b	$e0,$08,$00,$00,$e8
@@ -511,7 +511,7 @@ bigringsp0	equ	$
 	dc.b	$18,$08,$00,$29,$00
 
 bigringsp1	equ	$
-; BR02             ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 064
+; BR02             Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$08
 
 	dc.b	$e0,$0c,$00,$2c,$f0
@@ -524,7 +524,7 @@ bigringsp1	equ	$
 	dc.b	$18,$0c,$00,$4e,$f0
 
 bigringsp2	equ	$
-; BR03             ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 064
+; BR03             Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$07,$00,$52,$f4
@@ -533,7 +533,7 @@ bigringsp2	equ	$
 	dc.b	$00,$03,$08,$5a,$04
 
 bigringsp3	equ	$
-; BR02             ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 064
+; BR02             Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$08
 
 	dc.b	$e0,$0c,$08,$2c,$f0
@@ -556,14 +556,14 @@ ebigringpat:
 	dc.w	ebigringsp6-ebigringpat
 	dc.w	ebigringsp7-ebigringpat
 ebigringsp0	equ	$
-; SP1              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP1              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$02
 
 	dc.b	$e0,$0f,$00,$00,$00
 	dc.b	$00,$0f,$10,$00,$00
 
 ebigringsp1	equ	$
-; SP2              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP2              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$0f,$00,$10,$f0
@@ -572,7 +572,7 @@ ebigringsp1	equ	$
 	dc.b	$00,$07,$10,$20,$10
 
 ebigringsp2	equ	$
-; SP3              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP3              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$0f,$00,$28,$e8
@@ -581,7 +581,7 @@ ebigringsp2	equ	$
 	dc.b	$00,$0b,$10,$38,$08
 
 ebigringsp3	equ	$
-; SP4              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP4              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$0f,$08,$34,$e0
@@ -590,7 +590,7 @@ ebigringsp3	equ	$
 	dc.b	$00,$0f,$10,$34,$00
 
 ebigringsp4	equ	$
-; SP5              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP5              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$0b,$08,$38,$e0
@@ -599,7 +599,7 @@ ebigringsp4	equ	$
 	dc.b	$00,$0f,$18,$28,$f8
 
 ebigringsp5	equ	$
-; SP6              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP6              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$07,$08,$20,$e0
@@ -608,14 +608,14 @@ ebigringsp5	equ	$
 	dc.b	$00,$0f,$18,$10,$f0
 
 ebigringsp6	equ	$
-; SP7              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP7              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$02
 
 	dc.b	$e0,$0f,$08,$00,$e0
 	dc.b	$00,$0f,$18,$00,$e0
 
 ebigringsp7	equ	$
-; SP8              ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 064
+; SP8              Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$e0,$0f,$00,$44,$e0

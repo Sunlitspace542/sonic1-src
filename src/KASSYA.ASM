@@ -382,31 +382,31 @@ kassyapat:
 	dc.w	kassyasp3-kassyapat
 	dc.w	kassyasp4-kassyapat
 kassyasp0	equ	$
-; KASSYA1          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; KASSYA1          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$00,$f0
 
 kassyasp1	equ	$
-; KASSYA2          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; KASSYA2          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$10,$f0
 
 kassyasp2	equ	$
-; KASSYA3          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; KASSYA3          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$20,$f0
 
 kassyasp3	equ	$
-; KASSYA3          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; KASSYA3          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$30,$f0
 
 kassyasp4	equ	$
-; K_DAI            ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; K_DAI            Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$0d,$00,$40,$f0

@@ -107,21 +107,21 @@ bobinpat:
 	dc.w	bobinsp2-bobinpat
 
 bobinsp0	equ	$
-; BOBIN01          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BOBIN01          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$07,$00,$00,$f0
 	dc.b	$f0,$07,$08,$00,$00
 
 bobinsp1	equ	$
-; BOBIN02          ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+; BOBIN02          Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$02
 
 	dc.b	$f4,$06,$00,$08,$f4
 	dc.b	$f4,$02,$08,$08,$04
 
 bobinsp2	equ	$
-; B0BIN03          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; B0BIN03          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$07,$00,$0e,$f0

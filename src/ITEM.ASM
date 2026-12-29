@@ -417,83 +417,83 @@ itempat:
 	dc.w	itemsp11-itempat
 
 itemsp0	equ	$
-; A01              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; A01              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp1	equ	$
-; A02              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; A02              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$10,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp2	equ	$
-; A03              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; A03              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$14,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp3	equ	$
-; HAZURE           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; HAZURE           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$18,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp4	equ	$
-; 1UP              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; 1UP              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$1c,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp5	equ	$
-; SPED             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; SPED             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$24,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp6	equ	$
-; BARIA            ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; BARIA            Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$28,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp7	equ	$
-; MUTEKI           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; MUTEKI           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$2c,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp8	equ	$
-; KANE             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; KANE             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$30,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp9	equ	$
-; SUPER            ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; SUPER            Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$34,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp10	equ	$
-; MIZU             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; MIZU             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$20,$f8
 	dc.b	$ef,$0f,$00,$00,$f0
 
 itemsp11	equ	$
-; AITEMO2          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; AITEMO2          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$ff,$0d,$00,$38,$f0

@@ -103,7 +103,7 @@ play01move_tbl:
 	dc.w	play01walk-play01move_tbl	*right
 	dc.w	play01jump-play01move_tbl	*jump
 *------------------------------------------------------------------------------
-*ƒvƒŒƒCƒ„[‚Ì•à‚«
+*ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®æ­©ã
 play01walk:
 	bsr.w	spjumpchk			* jump check
 *	move.b	rotdir,d0
@@ -117,7 +117,7 @@ play01walk:
 	bsr.w	rotspdset
 	bra.b	play01sub
 *------------------------------------------------------------------------------
-*ƒvƒŒƒCƒ„[‚ÌƒWƒƒƒ“ƒv
+*ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã®ã‚¸ãƒ£ãƒ³ãƒ—
 play01jump:
 	bsr.w	spjumpchk2			* jump check
 	bsr.w	splevermove
@@ -151,7 +151,7 @@ play01sub:
 
 	rts
 *------------------------------------------------------------------------------
-*ƒvƒŒƒCƒ„[‚ª•à‚«ó‘Ô‚ÌƒŒƒo[‚Ìƒ`ƒFƒbƒN
+*ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ãŒæ­©ãçŠ¶æ…‹ã®ãƒ¬ãƒãƒ¼ã®ãƒã‚§ãƒƒã‚¯
 splevermove:
 	btst.b	#2,swdata		; left lever
 	beq.b	?jump5
@@ -253,7 +253,7 @@ spplwalk_r:
 	rts
 
 *------------------------------------------------------------------------------
-*ƒWƒƒƒ“ƒv‚Ìƒ`ƒFƒbƒN
+*ã‚¸ãƒ£ãƒ³ãƒ—ã®ãƒã‚§ãƒƒã‚¯
 spjumpchk:
 	move.b	swdata+1,d0
 	andi.b	#$70,d0			; a or b or c button check

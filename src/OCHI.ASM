@@ -150,7 +150,7 @@ ochi_ud:
 	bra.w	ochi_sub
 
 ochi_ud2:
-*èÊÇ¡ÇΩÇÁè≠Çµç~ÇËÇÈ
+*‰πó„Å£„Åü„ÇâÂ∞ë„ÅóÈôç„Çä„Çã
 	btst.b	#3,userflag(a0)
 	beq.b	?jump
 	move.b	sysdirec4,d0
@@ -227,7 +227,7 @@ ochipat:
 	dc.w	ochisp2-ochipat
 
 ochisp0	equ	$
-; OCHI_1           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 008
+; OCHI_1           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$0c
 
 	dc.b	$b8,$0c,$00,$00,$e0
@@ -244,14 +244,14 @@ ochisp0	equ	$
 	dc.b	$40,$0c,$18,$00,$00
 
 ochisp1	equ	$
-; TERI             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 024
+; TERI             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$02
 
 	dc.b	$08,$06,$00,$14,$f0
 	dc.b	$00,$06,$00,$14,$00
 
 ochisp2	equ	$
-; OCHI_1           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 008
+; OCHI_1           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$0a
 
 	dc.b	$c8,$0c,$00,$00,$e0

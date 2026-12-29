@@ -183,7 +183,7 @@ enve_end:
 penves_tie:
 	tst.b	gate_str(a5)		; if gate store = 0
 	beq.s	psg_att_wrt		; then att set
-	tst.b	gate(a5)		; if gate work · 0
+	tst.b	gate(a5)		; if gate work ï½· 0
 	bne.s	psg_att_wrt		; then att set
 	rts
 

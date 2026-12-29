@@ -70,13 +70,13 @@ fishpat:
 	dc.w	fishsp0-fishpat
 	dc.w	fishsp1-fishpat
 fishsp0	equ	$
-; F01              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; F01              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$00,$f0
 
 fishsp1	equ	$
-; F02              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; F02              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$10,$f0
@@ -139,28 +139,28 @@ fish2pat:
 	dc.w	fish2sp2-fish2pat
 	dc.w	fish2sp3-fish2pat
 fish2sp0	equ	$
-; F01              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 024
+; F01              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$02
 
 	dc.b	$f4,$0e,$00,$00,$f0
 	dc.b	$f5,$05,$00,$18,$10
 
 fish2sp1	equ	$
-; F02              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 024
+; F02              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$02
 
 	dc.b	$f4,$0e,$00,$0c,$f0
 	dc.b	$f5,$05,$00,$1c,$10
 
 fish2sp2	equ	$
-; F01              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 024
+; F01              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$02
 
 	dc.b	$f4,$0e,$00,$00,$f0
 	dc.b	$f5,$05,$10,$18,$10
 
 fish2sp3	equ	$
-; F02              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 024
+; F02              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$02
 
 	dc.b	$f4,$0e,$00,$0c,$f0

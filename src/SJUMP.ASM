@@ -195,20 +195,20 @@ sjumppat:
 	dc.w	sjumpsp5-sjumppat
 
 sjumpsp0	equ	$
-; JAMP1            ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; JAMP1            Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0c,$00,$00,$f0
 	dc.b	$00,$0c,$00,$04,$f0
 
 sjumpsp1	equ	$
-; JAMP2            ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 008
+; JAMP2            Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$01
 
 	dc.b	$00,$0c,$00,$00,$f0
 
 sjumpsp2	equ	$
-; JAMP3            ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; JAMP3            Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$e8,$0c,$00,$00,$f0
@@ -216,19 +216,19 @@ sjumpsp2	equ	$
 	dc.b	$00,$0c,$00,$0c,$f0
 
 sjumpsp3	equ	$
-; S_JUMP1          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; S_JUMP1          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$07,$00,$00,$f8
 
 sjumpsp4	equ	$
-; S_JUMP2          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; S_JUMP2          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$03,$00,$04,$f8
 
 sjumpsp5	equ	$
-; S_JUMP3          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; S_JUMP3          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$f0,$03,$00,$04,$10

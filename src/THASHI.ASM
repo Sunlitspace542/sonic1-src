@@ -186,49 +186,49 @@ thashimove2:
 *	dc.w	thashisp07-thashipat
 *
 *thashisp00	equ	$
-*; TOGE_H1          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H1          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f0-2,$06,$00,$00,$f8
 *
 *thashisp01	equ	$
-*; TOGE_H2          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H2          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f0-2,$06,$00,$06,$f8
 *
 *thashisp02	equ	$
-*; TOGE_H3          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H3          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f8-2,$05,$00,$0c,$f8
 *
 *thashisp03	equ	$
-*; TOGE_H4          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H4          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f8-2,$06,$00,$10,$f8
 *
 *thashisp04	equ	$
-*; TOGE_H5          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H5          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f8-2,$06,$00,$16,$f8
 *
 *thashisp05	equ	$
-*; TOGE_H6          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H6          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f8-2,$06,$00,$1c,$f8
 *
 *thashisp06	equ	$
-*; TOGE_H7          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H7          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f8-2,$05,$00,$22,$f8
 *
 *thashisp07	equ	$
-*; TOGE_H8          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; TOGE_H8          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$f0-2,$06,$00,$26,$f8
@@ -245,43 +245,43 @@ thashipat2:
 	dc.w	thashisp7-thashipat2
 
 thashisp0	equ	$
-; TOGE_H1          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; TOGE_H1          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$01,$00,$00,$f8+4
 
 thashisp1	equ	$
-; TOGE_H2          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; TOGE_H2          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0+5,$05,$00,$02,$f8
 
 thashisp2	equ	$
-; TOGE_H3          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; TOGE_H3          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$06,$f8
 
 thashisp3	equ	$
-; TOGE_H4          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; TOGE_H4          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$fb-0,$05,$00,$0a,$f8
 
 thashisp4	equ	$
-; TOGE_H5          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; TOGE_H5          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$00,$01,$00,$0e,$f8+4
 
 thashisp5	equ	$
-; TOGE_H6          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; TOGE_H6          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$08-4,$00,$00,$10,$f8+5
 
 thashisp7	equ	$
-; TOGE_H7          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; TOGE_H7          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0+4		*,$00,$00,$11,$f8+5

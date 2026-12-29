@@ -277,20 +277,20 @@ burankopat:
 	dc.w	burankosp3-burankopat
 
 burankosp	equ	$
-; BURANKO          ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 016
+; BURANKO          Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$09,$00,$04,$e8
 	dc.b	$f8,$09,$00,$04,$00
 
 burankosp2	equ	$
-; WA               ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; WA               Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$00,$f8
 
 burankosp3	equ	$
-; MARU             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; MARU             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$0a,$f8
@@ -302,7 +302,7 @@ burancopat:
 	dc.w	burancosp3-burancopat
 
 burancosp	equ	$
-; BRANCO           ÇgÉTÉCÉY 096 ÇuÉTÉCÉY 048
+; BRANCO           Ôº®„Çµ„Ç§„Ç∫ 096 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$08
 
 	dc.b	$e8+8,$0f,$00,$04,$e0
@@ -315,13 +315,13 @@ burancosp	equ	$
 	dc.b	$08+8,$01,$08,$1a,$00
 
 burancosp2	equ	$
-; WA               ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; WA               Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$40,$00,$f8
 
 burancosp3	equ	$
-; MANMAKA          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; MANMAKA          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$1c,$f8

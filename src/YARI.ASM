@@ -74,38 +74,38 @@ yaripat:
 	dc.w	yarisp5-yaripat
 
 yarisp0	equ	$
-; 11yari1            ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 008
+; 11yari1            Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$01
 
 	dc.b	$fc,$04,$00,$00,$f8
 
 yarisp1	equ	$
-; 11yari2            ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 008
+; 11yari2            Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$01
 
 	dc.b	$fc,$0c,$00,$02,$f8
 
 yarisp2	equ	$
-; 11yari3            ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 008
+; 11yari3            Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$02
 
 	dc.b	$fc,$08,$00,$06,$f8
 	dc.b	$fc,$08,$00,$03,$10
 
 yarisp3	equ	$
-; 19yari1            ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 016
+; 19yari1            Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$01,$00,$09,$fc
 
 yarisp4	equ	$
-; 19yari2            ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; 19yari2            Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$e8,$03,$00,$0b,$fc
 
 yarisp5	equ	$
-; 19yari3            ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 048
+; 19yari3            Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$02
 
 	dc.b	$d8,$02,$00,$0b,$fc

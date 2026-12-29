@@ -144,7 +144,7 @@ brkabepat:
 	dc.w	brkabesp2-brkabepat
 
 brkabesp0	equ	$
-; BR_KABE          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BR_KABE          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$08
 
 	dc.b	$e0,$05,$00,$00,$f0
@@ -158,7 +158,7 @@ brkabesp0	equ	$
 	dc.b	$10,$05,$00,$04,$00
 
 brkabesp1	equ	$
-; BR_KABE          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BR_KABE          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$08
 
 	dc.b	$e0,$05,$00,$04,$f0
@@ -172,7 +172,7 @@ brkabesp1	equ	$
 	dc.b	$10,$05,$00,$04,$00
 
 brkabesp2	equ	$
-; BR_KABE          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BR_KABE          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$08
 
 	dc.b	$e0,$05,$00,$04,$f0

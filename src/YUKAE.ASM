@@ -130,19 +130,19 @@ yukaepat:
 	dc.w	yukaesp3-yukaepat
 
 yukaesp0	equ	$
-; YUKA_E1          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; YUKA_E1          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f8,$0f,$00,$00,$f0
 
 yukaesp1	equ	$
-; YUKA_E2          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; YUKA_E2          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f8,$07,$00,$10,$f8
 
 yukaesp2	equ	$
-; YUKA_E3          ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; YUKA_E3          Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f8,$03,$00,$18,$fc

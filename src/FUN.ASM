@@ -114,21 +114,21 @@ funpat:
 	dc.w	funsp0-funpat
 
 funsp0	equ	$
-; fun1         ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; fun1         Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$09,$00,$00,$f8
 	dc.b	$00,$0d,$00,$06,$f0
 
 funsp1	equ	$
-; fun2         ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; fun2         Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$0d,$00,$0e,$f0
 	dc.b	$00,$0d,$00,$16,$f0
 
 funsp2	equ	$
-; fun3         ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; fun3         Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$0d,$00,$1e,$f0

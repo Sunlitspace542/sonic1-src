@@ -56,42 +56,42 @@ signalpat:
 	dc.w	signalsp5-signalpat
 
 signalsp0	equ	$
-; Z5RIGHT01        ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; Z5RIGHT01        Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0c,$00,$31,$f0
 	dc.b	$00,$0c,$10,$31,$f0
 
 signalsp1	equ	$
-; Z5RIGHT02        ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; Z5RIGHT02        Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0c,$00,$35,$f0
 	dc.b	$00,$0c,$10,$35,$f0
 
 signalsp2	equ	$
-; Z5RIGHT03        ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; Z5RIGHT03        Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0c,$00,$39,$f0
 	dc.b	$00,$0c,$10,$39,$f0
 
 signalsp3	equ	$
-; Z5RIGHT04        ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; Z5RIGHT04        Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0c,$00,$3d,$f0
 	dc.b	$00,$0c,$10,$3d,$f0
 
 signalsp4	equ	$
-; Z5RIGHT05        ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; Z5RIGHT05        Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0c,$00,$41,$f0
 	dc.b	$00,$0c,$10,$41,$f0
 
 signalsp5	equ	$
-; Z5RIGHT06        ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; Z5RIGHT06        Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0c,$00,$45,$f0

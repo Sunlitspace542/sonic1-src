@@ -444,7 +444,7 @@ turipat:
 	dc.w	turisp10-turipat
 
 turisp0	equ	$
-; FE_A             ÇgÉTÉCÉY 112 ÇuÉTÉCÉY 032
+; FE_A             Ôº®„Çµ„Ç§„Ç∫ 112 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$05
 
 	dc.b	$f4,$06,$00,$00,$c8
@@ -454,7 +454,7 @@ turisp0	equ	$
 	dc.b	$f4,$06,$08,$00,$28
 
 turisp1	equ	$
-; toge             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; toge             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$05
 
 	dc.b	$f0,$03,$12,$1f,$d4
@@ -464,20 +464,20 @@ turisp1	equ	$
 	dc.b	$f0,$03,$12,$1f,$24
 
 turisp2	equ	$
-; FE_A             ÇgÉTÉCÉY 112 ÇuÉTÉCÉY 032
+; FE_A             Ôº®„Çµ„Ç§„Ç∫ 112 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$dc,$0f,$10,$0f,$f0
 
 turisp3	equ	$
-; FE_D             ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 016
+; FE_D             Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$00,$01,$00,$3f,$fc
 	dc.b	$10,$01,$00,$3f,$fc
 
 turisp4	equ	$
-; FE_D             ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 016
+; FE_D             Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$04
 
 	dc.b	$e0,$01,$00,$3f,$fc
@@ -486,7 +486,7 @@ turisp4	equ	$
 	dc.b	$10,$01,$00,$3f,$fc
 
 turisp5	equ	$
-; FE_D             ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 016
+; FE_D             Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$06
 
 	dc.b	$c0,$01,$00,$3f,$fc
@@ -497,7 +497,7 @@ turisp5	equ	$
 	dc.b	$10,$01,$00,$3f,$fc
 
 turisp6	equ	$
-; FE_D             ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 016
+; FE_D             Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$08
 
 	dc.b	$a0,$01,$00,$3f,$fc
@@ -511,7 +511,7 @@ turisp6	equ	$
 
 turisp7	equ	$
 turisp8	equ	$
-; FE_D             ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 016
+; FE_D             Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$0a
 
 	dc.b	$80,$01,$00,$3f,$fc
@@ -526,7 +526,7 @@ turisp8	equ	$
 	dc.b	$10,$01,$00,$3f,$fc
 
 turisp9	equ	$
-; FE_A             ÇgÉTÉCÉY 112 ÇuÉTÉCÉY 032
+; FE_A             Ôº®„Çµ„Ç§„Ç∫ 112 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$05
 
 	dc.b	$f4,$06,$00,$00,$c8+8
@@ -536,7 +536,7 @@ turisp9	equ	$
 	dc.b	$ec,$0f,$00,$0f,$f0
 
 turisp10	equ	$
-; FE_C             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; FE_C             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$ec,$0f,$00,$2f,$f0
@@ -554,7 +554,7 @@ yturipat:
 	dc.w	yturisp8-yturipat
 
 yturisp0	equ	$
-; FE_B             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 064
+; FE_B             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$03
 
 	dc.b	$e0,$0b,$00,$1f,$f4
@@ -562,7 +562,7 @@ yturisp0	equ	$
 	dc.b	$f0,$03,$00,$2b,$0c
 
 yturisp1	equ	$
-; toge             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; toge             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$03
 
 	dc.b	$e8,$0c,$12,$1b,$f0
@@ -570,20 +570,20 @@ yturisp1	equ	$
 	dc.b	$10,$0c,$12,$1b,$f0
 
 yturisp2	equ	$
-; FE_B             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 064
+; FE_B             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$01
 
 	dc.b	$f0,$03,$08,$2b,$fc
 
 yturisp3	equ	$
-; FE_E             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; FE_E             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$05,$00,$41,$e0
 	dc.b	$f8,$05,$00,$41,$f0
 
 yturisp4	equ	$
-; FE_E             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; FE_E             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$04
 
 	dc.b	$f8,$05,$00,$41,$e0
@@ -592,7 +592,7 @@ yturisp4	equ	$
 	dc.b	$f8,$05,$00,$41,$10
 
 yturisp5	equ	$
-; FE_E             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; FE_E             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$06
 
 	dc.b	$f8,$05,$00,$41,$e0
@@ -603,7 +603,7 @@ yturisp5	equ	$
 	dc.b	$f8,$05,$00,$41,$30
 
 yturisp6	equ	$
-; FE_E             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; FE_E             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$08
 
 	dc.b	$f8,$05,$00,$41,$e0
@@ -617,7 +617,7 @@ yturisp6	equ	$
 
 yturisp7	equ	$
 yturisp8	equ	$
-; FE_E             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; FE_E             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$08
 
 	dc.b	$f8,$05,$00,$41,$e0
@@ -634,7 +634,7 @@ yturisp8	equ	$
 ;------------------------------------------------------------------------------
 	end
 turisp1	equ	$
-; FE_B             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 064
+; FE_B             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$03
 
 	dc.b	$e0,$0b,$00,$1f,$f0
@@ -642,13 +642,13 @@ turisp1	equ	$
 	dc.b	$f0,$03,$00,$2b,$08
 
 turisp2	equ	$
-; FE_C             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; FE_C             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$2f,$f0
 
 turisp4	equ	$
-; FE_E             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; FE_E             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f0,$05,$00,$41,$f8

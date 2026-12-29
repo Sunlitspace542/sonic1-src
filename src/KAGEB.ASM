@@ -56,17 +56,17 @@ kagebpat:
 	dc.w	kagebsp2-kagebpat
 
 kagebsp0	equ	$
-; KAGE_B           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; KAGE_B           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$04
 
 	dc.b	$e0,$05,$00,$04,$f8
-; KAGE_C           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; KAGE_C           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$f0,$05,$00,$08,$f8
 	dc.b	$00,$05,$00,$08,$f8
 	dc.b	$10,$05,$00,$08,$f8
 
 kagebsp1	equ	$
-; KAGE_C           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; KAGE_C           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$04
 
 	dc.b	$e0,$05,$00,$08,$f8
@@ -75,7 +75,7 @@ kagebsp1	equ	$
 	dc.b	$10,$05,$00,$08,$f8
 
 kagebsp2	equ	$
-; KAGE_A           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; KAGE_A           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$e0,$05,$00,$00,$f8

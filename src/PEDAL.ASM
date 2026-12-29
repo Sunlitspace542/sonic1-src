@@ -126,13 +126,13 @@ pedal_r:
 pedalpat:
 	dc.w	pedalsp0-pedalpat
 pedalsp0	equ	$
-; MAWARU           ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 016
+; MAWARU           Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$09,$00,$51,$e8
 	dc.b	$f8,$09,$08,$51,$00
 
-; R_L              ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; R_L              Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$02
 
 *	dc.b	$f0,$0f,$00,$31,$e0

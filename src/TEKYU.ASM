@@ -175,7 +175,7 @@ tekyupat:
 	dc.w	tekyusp0-tekyupat
 
 tekyusp0	equ	$
-; TEKYU            ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; TEKYU            Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$00,$f8
@@ -185,19 +185,19 @@ tetsukyupat:
 	dc.w	tetsukyusp1-tetsukyupat
 	dc.w	tetsukyusp2-tetsukyupat
 tetsukyusp0	equ	$
-; WA               ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; WA               Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$00,$f8
 
 tetsukyusp1	equ	$
-; TETSUKYU         ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; TETSUKYU         Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$04,$f0
 
 tetsukyusp2	equ	$
-; MANNAKA          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; MANNAKA          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$14,$f8

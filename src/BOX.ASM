@@ -129,7 +129,7 @@ boxwait:
 	rts
 
 boxmove2:
-*—nŠâ‚É—Ž‚¿‚½Œã‚Ì“®‚«ê—p
+*æº¶å²©ã«è½ã¡ãŸå¾Œã®å‹•ãå°‚ç”¨
 	move.w	xposi(a0),-(sp)
 	cmpi.b	#word*2,r_no1(a0)
 	bcc.b	?jump0
@@ -371,13 +371,13 @@ boxpat:
 	dc.w	boxsp0-boxpat
 	dc.w	boxsp1-boxpat
 boxsp0	equ	$
-;                  ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 032
+;                  ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$08,$f0
 
 boxsp1	equ	$
-;                  ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 032
+;                  ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$04
 
 	dc.b	$f0,$0f,$00,$08,$c0

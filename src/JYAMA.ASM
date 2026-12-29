@@ -80,7 +80,7 @@ jyamapat:
 	dc.w	jyamasp0-jyamapat
 
 jyamasp0	equ	$
-; JAMA             ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 032
+; JAMA             Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$0b,$00,$00,$e8
@@ -90,7 +90,7 @@ jyamasp0	equ	$
 	end
 
 jyamasp0	equ	$
-; JHAMA            ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 032
+; JHAMA            Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f0,$0f,$00,$00,$e0

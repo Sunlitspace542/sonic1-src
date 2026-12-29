@@ -176,7 +176,7 @@ swwait:
 	rts
 
 ;
-;	キャラクター　テーブル
+;	繧ｭ繝｣繝ｩ繧ｯ繧ｿ繝ｼ縲繝�繝ｼ繝悶Ν
 ;
 ascii:
 *0123456789$-=yzabcdefghijklmnopqrstuvwx

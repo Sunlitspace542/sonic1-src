@@ -15,7 +15,7 @@ firetimer	equ	$32
 *	globals	on
 ;------------------------------------------------------------------------------
 ;
-;	ƒ}ƒXƒ^[ƒtƒ@ƒCƒA[
+;	ãƒã‚¹ã‚¿ãƒ¼ãƒ•ã‚¡ã‚¤ã‚¢ãƒ¼
 ;
 mfire:
 	moveq	#0,d0
@@ -26,34 +26,34 @@ mfire:
 mfire_move_tbl:
 	dc.w	mfireinit-mfire_move_tbl
 	dc.w	mfiremove-mfire_move_tbl
-mfiretbl:	;‰Î‚Ì‹Ê‚ª”­¶‚·‚éŠÔB1`6
+mfiretbl:	;ç«ã®ç‰ãŒç™ºç”Ÿã™ã‚‹æ™‚é–“ã€‚1ï½6
 	dc.b	1*30,2*30,3*30,4*30,5*30,6*30
 mfireinit:
-	addq.b	#word,r_no0(a0)	;ƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
-	move.b	userflag(a0),d0			;userflag‚ÌãˆÊ‚Sƒrƒbƒg‚Å
-	lsr.w	#4,d0				;”­¶‚·‚éŠÔŠu‚ğİ’è‚·‚éB
+	addq.b	#word,r_no0(a0)	;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
+	move.b	userflag(a0),d0			;userflagã®ä¸Šä½ï¼”ãƒ“ãƒƒãƒˆã§
+	lsr.w	#4,d0				;ç™ºç”Ÿã™ã‚‹é–“éš”ã‚’è¨­å®šã™ã‚‹ã€‚
 	andi.w	#$0f,d0				;
 	move.b	mfiretbl(pc,d0.w),pattimm(a0)	;
 	move.b	pattimm(a0),pattim(a0)		;
-	andi.b	#$0f,userflag(a0)		;‚‚³ƒf[ƒ^‚ğÁ‹B
-mfiremove:	;ƒŒƒMƒ…ƒ‰[‚Ìˆ—B
-	subq.b	#1,pattim(a0)		;”­¶ƒ^ƒCƒ~ƒ“ƒO‚ğ‚İ‚éB
+	andi.b	#$0f,userflag(a0)		;é«˜ã•ãƒ‡ãƒ¼ã‚¿ã‚’æ¶ˆå»ã€‚
+mfiremove:	;ãƒ¬ã‚®ãƒ¥ãƒ©ãƒ¼ã®å‡¦ç†ã€‚
+	subq.b	#1,pattim(a0)		;ç™ºç”Ÿã‚¿ã‚¤ãƒŸãƒ³ã‚°ã‚’ã¿ã‚‹ã€‚
 	bne.b	?end			;
 	move.b	pattimm(a0),pattim(a0)	;
-	bsr.w	scronchk			;ƒXƒNƒ[ƒ‹’†‚É‘¶İ‚·‚é‚©H
+	bsr.w	scronchk			;ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ä¸­ã«å­˜åœ¨ã™ã‚‹ã‹ï¼Ÿ
 	bne.b	?end			;z=0:ok	z=1:no
-	bsr.w	actwkchk	;ƒ[ƒN‚ª‹ó‚¢‚Ä‚¢‚é‚©H
+	bsr.w	actwkchk	;ãƒ¯ãƒ¼ã‚¯ãŒç©ºã„ã¦ã„ã‚‹ã‹ï¼Ÿ
 	bne.b	?worknai		;z=0:ok	z=1:no
-	move.b	#fire_act,actno(a1)		;ÀÛ‚Ì‰Î‚Ì‹Ê‚ğ”­¶‚³‚¹‚éB
+	move.b	#fire_act,actno(a1)		;å®Ÿéš›ã®ç«ã®ç‰ã‚’ç™ºç”Ÿã•ã›ã‚‹ã€‚
 	move.w	xposi(a0),xposi(a1)		;
 	move.w	yposi(a0),yposi(a1)		;
-	move.b	userflag(a0),userflag(a1)	;userflag‚ğƒRƒs[(‰ºˆÊ4ƒrƒbƒg)
+	move.b	userflag(a0),userflag(a1)	;userflagã‚’ã‚³ãƒ”ãƒ¼(ä¸‹ä½4ãƒ“ãƒƒãƒˆ)
 ?worknai:
 ?end:
 	rts
 ;------------------------------------------------------------------------------
 ;
-;	‰Î‚Ì‹Ê‚ÌƒAƒNƒVƒ‡ƒ“
+;	ç«ã®ç‰ã®ã‚¢ã‚¯ã‚·ãƒ§ãƒ³
 ;
 
 fire:
@@ -63,24 +63,24 @@ fire:
 	jsr	fire_move_tbl(pc,d1.w)
 	bra.w	actionsub
 fire_move_tbl:
-	dc.w	fireinit-fire_move_tbl	;‰Šúİ’è
-	dc.w	firemove-fire_move_tbl	;ƒAƒNƒVƒ‡ƒ“
-	dc.w	firedie-fire_move_tbl	;Á–Å
-firetbl:	;ƒXƒs[ƒh‚Ìƒe[ƒuƒ‹B
+	dc.w	fireinit-fire_move_tbl	;åˆæœŸè¨­å®š
+	dc.w	firemove-fire_move_tbl	;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³
+	dc.w	firedie-fire_move_tbl	;æ¶ˆæ»…
+firetbl:	;ã‚¹ãƒ”ãƒ¼ãƒ‰ã®ãƒ†ãƒ¼ãƒ–ãƒ«ã€‚
 ;		0     1     2     3     4    
 	dc.w	-$400,-$500,-$600,-$700,-$200
 ;		5    6     7    8         9
 	dc.w	$200,-$200,$200,$000	;,$000
 fireinit:
-	addq.b	#word,r_no0(a0)	;ƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
-	move.b	#8,sprvs(a0)			;ƒXƒe[ƒ^ƒXƒZƒbƒgB
+	addq.b	#word,r_no0(a0)	;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
+	move.b	#8,sprvs(a0)			;ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã‚»ãƒƒãƒˆã€‚
 	move.b	#8,sprhs(a0)			;
-	move.l	#firepat,patbase(a0)		;ƒpƒ^[ƒ“ƒx[ƒXƒAƒhƒŒƒXB
+	move.l	#firepat,patbase(a0)		;ãƒ‘ã‚¿ãƒ¼ãƒ³ãƒ™ãƒ¼ã‚¹ã‚¢ãƒ‰ãƒ¬ã‚¹ã€‚
 
 	move.w	#$0345,sproffset(a0)	;
-	cmpi.b	#4-1,stageno		;‚y‚n‚m‚d‚S‚¾‚¯
-	bne.b	?jump			;ƒXƒvƒ‰ƒCƒg‚ÌƒIƒtƒZƒbƒg‚ª
-	move.w	#$0480,sproffset(a0)	;ˆá‚Á‚Ä‚¢‚éB
+	cmpi.b	#4-1,stageno		;ï¼ºï¼¯ï¼®ï¼¥ï¼”ã ã‘
+	bne.b	?jump			;ã‚¹ãƒ—ãƒ©ã‚¤ãƒˆã®ã‚ªãƒ•ã‚»ãƒƒãƒˆãŒ
+	move.w	#$0480,sproffset(a0)	;é•ã£ã¦ã„ã‚‹ã€‚
 
 ?jump:
 	move.b	#af_scra,actflg(a0)	;
@@ -88,17 +88,17 @@ fireinit:
 	move.b	#$8b,colino(a0)		;
 	move.w	yposi(a0),yposi_m(a0)	;
 
-	tst.b	userflag+1(a0)		;‚y‚n‚m‚d‚R‚Ìƒ{ƒX—pB
-	beq.s	?pass0			;ƒvƒ‰ƒCƒIƒŠƒeƒB‚ğ‰º‚°‚éB
-	addq.b	#(5-3),sprpri(a0)	;userflag+1 ‚ª $ff ‚É‚È‚Á‚Ä‚¢‚éB
+	tst.b	userflag+1(a0)		;ï¼ºï¼¯ï¼®ï¼¥ï¼“ã®ãƒœã‚¹ç”¨ã€‚
+	beq.s	?pass0			;ãƒ—ãƒ©ã‚¤ã‚ªãƒªãƒ†ã‚£ã‚’ä¸‹ã’ã‚‹ã€‚
+	addq.b	#(5-3),sprpri(a0)	;userflag+1 ãŒ $ff ã«ãªã£ã¦ã„ã‚‹ã€‚
 ?pass0:
-	moveq	#0,d0				;ƒXƒs[ƒh
-	move.b	userflag(a0),d0			;userflag‚©‚ç
-	add.w	d0,d0				;c•ûŒü‚Ì‘¬“x‚ğ
-	move.w	firetbl(pc,d0.w),yspeed(a0)	;ƒZƒbƒgƒAƒbƒvB
-	move.b	#$10/2,sprhsize(a0)	;‰¡‚ÌƒTƒCƒYB
+	moveq	#0,d0				;ã‚¹ãƒ”ãƒ¼ãƒ‰
+	move.b	userflag(a0),d0			;userflagã‹ã‚‰
+	add.w	d0,d0				;ç¸¦æ–¹å‘ã®é€Ÿåº¦ã‚’
+	move.w	firetbl(pc,d0.w),yspeed(a0)	;ã‚»ãƒƒãƒˆã‚¢ãƒƒãƒ—ã€‚
+	move.b	#$10/2,sprhsize(a0)	;æ¨ªã®ã‚µã‚¤ã‚ºã€‚
 
-	cmpi.b	#6,userflag(a0)		;‰¡‚É”ò‚Ô‰Î‚Ì‹Ê—pB( 6,7 )
+	cmpi.b	#6,userflag(a0)		;æ¨ªã«é£›ã¶ç«ã®ç‰ç”¨ã€‚( 6,7 )
 	bcs.b	?jump2			;
 	move.b	#$20/2,sprhsize(a0)	;
 	move.b	#2,mstno(a0)		;
@@ -107,7 +107,7 @@ fireinit:
 
 
 ?jump2:
-	move.w	#$ae,d0		;ƒVƒ…ƒ{ƒbB
+	move.w	#$ae,d0		;ã‚·ãƒ¥ãƒœãƒƒã€‚
 	jsr	soundset	;
 firemove:
 	moveq	#0,d0
@@ -118,7 +118,7 @@ firemove:
 	bsr.w	speedset2
 	lea	firechg,a1
 	bsr.w	patchg
-firefoutchk:			;ƒtƒŒ[ƒ€ƒAƒEƒg‚Ìƒ`ƒFƒbƒNB
+firefoutchk:			;ãƒ•ãƒ¬ãƒ¼ãƒ ã‚¢ã‚¦ãƒˆã®ãƒã‚§ãƒƒã‚¯ã€‚
 	move.w	xposi(a0),d0	;
 	andi.w	#$ff80,d0	;
 	move.w	scra_h_posit,d1	;
@@ -129,8 +129,8 @@ firefoutchk:			;ƒtƒŒ[ƒ€ƒAƒEƒg‚Ìƒ`ƒFƒbƒNB
 	bhi.w	frameout	;
 	rts
 firekindtbl:
-	dc.w	fire_ud-firekindtbl		;0 0`3‚ÍAŠî–{“I‚É“¯‚¶B
-	dc.w	fire_ud-firekindtbl		;1 ‰Šú‚ÌƒXƒs[ƒh‚ªˆá‚¤‚¾‚¯B
+	dc.w	fire_ud-firekindtbl		;0 0ï½3ã¯ã€åŸºæœ¬çš„ã«åŒã˜ã€‚
+	dc.w	fire_ud-firekindtbl		;1 åˆæœŸã®ã‚¹ãƒ”ãƒ¼ãƒ‰ãŒé•ã†ã ã‘ã€‚
 	dc.w	fire_ud-firekindtbl		;2 
 	dc.w	fire_ud-firekindtbl		;3 
 	dc.w	fire_up-firekindtbl		;4
@@ -140,12 +140,12 @@ firekindtbl:
 	dc.w	fire_die-firekindtbl		;8
 
 
-fire_ud:	;‰ºŒü‚«‚Ì‰Á‘¬“x‚ğH‚ç‚Á‚Ä—‚¿‚Ä‚­‚éB
+fire_ud:	;ä¸‹å‘ãã®åŠ é€Ÿåº¦ã‚’é£Ÿã‚‰ã£ã¦è½ã¡ã¦ãã‚‹ã€‚
 	addi.w	#$0018,yspeed(a0)
 	move.w	yposi_m(a0),d0
 	cmp.w	yposi(a0),d0
 	bcc.b	?jump2
-	addq.b	#word,r_no0(a0)		;Á–Å‚É•ÏXB
+	addq.b	#word,r_no0(a0)		;æ¶ˆæ»…ã«å¤‰æ›´ã€‚
 ?jump2:
 	bclr.b	#cd_down,cddat(a0)
 	tst.w	yspeed(a0)
@@ -154,7 +154,7 @@ fire_ud:	;‰ºŒü‚«‚Ì‰Á‘¬“x‚ğH‚ç‚Á‚Ä—‚¿‚Ä‚­‚éB
 ?jump3:
 	rts
 
-fire_up:	;ˆê’è‚Ì‘¬“x‚Åã‚ª‚Á‚Ä‚¢‚­B
+fire_up:	;ä¸€å®šã®é€Ÿåº¦ã§ä¸ŠãŒã£ã¦ã„ãã€‚
 	bset.b	#cd_up,cddat(a0)
 	bsr.w	emycol_u
 	tst.w	d1
@@ -164,7 +164,7 @@ fire_up:	;ˆê’è‚Ì‘¬“x‚Åã‚ª‚Á‚Ä‚¢‚­B
 	move.w	#0,yspeed(a0)
 ?jump:
 	rts
-fire_down:	;ˆê’è‚Ì‘¬“x‚Å—‚¿‚Ä‚¢‚­B
+fire_down:	;ä¸€å®šã®é€Ÿåº¦ã§è½ã¡ã¦ã„ãã€‚
 	bclr.b	#cd_down,cddat(a0)
 	bsr.w	emycol_d
 	tst.w	d1
@@ -174,7 +174,7 @@ fire_down:	;ˆê’è‚Ì‘¬“x‚Å—‚¿‚Ä‚¢‚­B
 	move.w	#0,yspeed(a0)
 ?jump:
 	rts
-fire_left:	;ˆê’è‚Ì‘¬“x‚Å¶‚Éi‚ŞB
+fire_left:	;ä¸€å®šã®é€Ÿåº¦ã§å·¦ã«é€²ã‚€ã€‚
 	bset.b	#cd_left,cddat(a0)
 	moveq	#-8,d3
 	bsr.w	emycol_l
@@ -185,7 +185,7 @@ fire_left:	;ˆê’è‚Ì‘¬“x‚Å¶‚Éi‚ŞB
 	move.w	#0,xspeed(a0)
 ?jump:
 	rts
-fire_right:	;ˆê’è‚Ì‘¬“x‚Å‰E‚Éi‚ŞB
+fire_right:	;ä¸€å®šã®é€Ÿåº¦ã§å³ã«é€²ã‚€ã€‚
 	bclr.b	#cd_right,cddat(a0)
 	moveq	#8,d3
 	bsr.w	emycol_r
@@ -198,31 +198,31 @@ fire_right:	;ˆê’è‚Ì‘¬“x‚Å‰E‚Éi‚ŞB
 	rts
 fire_die:
 	rts
-firedie:	;Á–ÅB
+firedie:	;æ¶ˆæ»…ã€‚
 	bra.w	frameout
 
 ;------------------------------------------------------------------------------
 ;
-;	‰Î‚Ì‹Ê‚Ìƒpƒ^[ƒ“ƒ`ƒFƒ“ƒWƒe[ƒuƒ‹Bƒ}ƒbƒv‚Íyuka.asmB
+;	ç«ã®ç‰ã®ãƒ‘ã‚¿ãƒ¼ãƒ³ãƒã‚§ãƒ³ã‚¸ãƒ†ãƒ¼ãƒ–ãƒ«ã€‚ãƒãƒƒãƒ—ã¯yuka.asmã€‚
 ;
 
 firechg:
-	dc.w	firechg0-firechg	;c—p
+	dc.w	firechg0-firechg	;ç¸¦ç”¨
 	dc.w	firechg1-firechg	;
-	dc.w	firechg2-firechg	;‰¡—p
+	dc.w	firechg2-firechg	;æ¨ªç”¨
 	dc.w	firechg3-firechg	;
 firechg0:
 	dc.b	06-1	;timer
 	dc.b	00,00+pc_lrrev,01,01+pc_lrrev,-1
 firechg1:
 	dc.b	06-1	;timer
-	dc.b	02,-4	;patchg‚År_no0‚ği‚ß‚Ä‚¢‚éB
+	dc.b	02,-4	;patchgã§r_no0ã‚’é€²ã‚ã¦ã„ã‚‹ã€‚
 firechg2:
 	dc.b	06-1	;timer
 	dc.b	03,03+pc_udrev,04,04+pc_udrev,-1
 firechg3:
 	dc.b	06-1	;timer
-	dc.b	05,-4	;patchg‚År_no0‚ği‚ß‚Ä‚¢‚éB
+	dc.b	05,-4	;patchgã§r_no0ã‚’é€²ã‚ã¦ã„ã‚‹ã€‚
 ;------------------------------------------------------------------------------
 fire6timer	equ	$30
 fire6timer_m	equ	$32
@@ -333,232 +333,232 @@ fire6pat:
 	dc.w	fire6sp21-fire6pat
 fire6sp0	equ	$
 	dc.b	$01
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp1	equ	$
 	dc.b	$02
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp2	equ	$
 	dc.b	$02
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp3	equ	$
 	dc.b	$03
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$00,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp4	equ	$
 	dc.b	$03
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp5	equ	$
 	dc.b	$04
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$00,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$00,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp6	equ	$
 	dc.b	$04
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$08,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp7	equ	$
 	dc.b	$05
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f8,$0b,$00,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$00,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$00,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp8	equ	$
 	dc.b	$05
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f8,$0b,$08,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$08,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp9	equ	$
 	dc.b	$06
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$e8,$0b,$00,$08,$f4
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f7,$0b,$00,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$00,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$0f,$06,$00,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp10	equ	$
 	dc.b	$06
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$e7,$0b,$08,$08,$f4
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f8,$0b,$08,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$07,$06,$08,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
-; NOZURU_A         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_A         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$14,$fb
 
 fire6sp11	equ	$
 	dc.b	$01
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
 
 fire6sp12	equ	$
 	dc.b	$02
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
 
 fire6sp13	equ	$
 	dc.b	$02
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
 
 fire6sp14	equ	$
 	dc.b	$03
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$00,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
 
 fire6sp15	equ	$
 	dc.b	$03
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
 
 fire6sp16	equ	$
 	dc.b	$04
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$00,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$00,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
 
 fire6sp17	equ	$
 	dc.b	$04
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$08,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
 
 fire6sp18	equ	$
 	dc.b	$05
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f8,$0b,$00,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$00,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$00,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
 
 fire6sp19	equ	$
 	dc.b	$05
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f8,$0b,$08,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$08,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
 
 fire6sp20	equ	$
 	dc.b	$06
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$e8,$0b,$00,$08,$f4
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f7,$0b,$00,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$08,$06,$00,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$0f,$06,$00,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$00,$00,$fd
 
 fire6sp21	equ	$
 	dc.b	$06
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$e7,$0b,$08,$08,$f4
-; F3               ‚gƒTƒCƒY 024 ‚uƒTƒCƒY 032
+; F3               ï¼¨ã‚µã‚¤ã‚º 024 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$f8,$0b,$08,$08,$f4
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$07,$06,$08,$02,$f8
-; F2               ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 024
+; F2               ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 024
 	dc.b	$10,$06,$08,$02,$f8
-; NOZURU_B         ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; NOZURU_B         ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$28,$05,$40,$18,$f9
-; F1               ‚gƒTƒCƒY 008 ‚uƒTƒCƒY 016
+; F1               ï¼¨ã‚µã‚¤ã‚º 008 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$20,$01,$08,$00,$fc
 
 ;------------------------------------------------------------------------------

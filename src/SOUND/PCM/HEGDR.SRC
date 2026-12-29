@@ -278,7 +278,7 @@ PCM_LOOP:
 	INC	DE			; table pointer + 1
 	DEC	HL
 	LD	A,L
-	OR	H			; if size · 0
+	OR	H			; if size ï½· 0
 	JP	NZ,PCM_LOOP		; then jump to SPEECH
 	JP	MAIN_LOOP		; if size = 0 then START
 

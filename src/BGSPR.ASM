@@ -66,7 +66,7 @@ bgsprtbl:
 hassyapat:
 	dc.w	hassyasp0-hassyapat
 hassyasp0	equ	$
-; HASSYA           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; HASSYA           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$07,$00,$00,$f8

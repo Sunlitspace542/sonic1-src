@@ -743,7 +743,7 @@ lbosscg:
 
 	endif
 endhanacg:
-; ˆ³k‘O $1000  ˆ³kŒã $0590  ˆ³k—¦ 34.8%  ƒZƒ‹” 128
+; åœ§ç¸®å‰ $1000  åœ§ç¸®å¾Œ $0590  åœ§ç¸®ç‡ 34.8%  ã‚»ãƒ«æ•° 128
 	dc.b	$ef,$71,$dd,$dd,$cc,$cc,$fc,$f8,$0b,$cc,$c6,$fd,$fa,$f6,$fd,$18
 	dc.b	$46,$fc,$bf,$66,$fc,$df,$ff,$ea,$13,$c2,$fc,$fe,$df,$fc,$dc,$fc
 	dc.b	$ed,$ff,$87,$cf,$fb,$ed,$f6,$66,$fb,$66,$6f,$ff,$fb,$bb,$ff,$fc

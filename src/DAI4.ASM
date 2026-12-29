@@ -325,7 +325,7 @@ dai4pat:
 	dc.w	dai4sp1-dai4pat
 	dc.w	dai4sp2-dai4pat
 dai4sp0	equ	$
-; YUKA_H           ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 024
+; YUKA_H           Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$04
 *$46f-$2c0=$1af
 	dc.b	$f4,$0e,$20+$01,$00+$af,$c0
@@ -334,7 +334,7 @@ dai4sp0	equ	$
 	dc.b	$f4,$0e,$28+$01,$00+$af,$20
 
 dai4sp1	equ	$
-; FE_OCHI          ÇgÉTÉCÉY 056 ÇuÉTÉCÉY 064
+; FE_OCHI          Ôº®„Çµ„Ç§„Ç∫ 056 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$08
 
 	dc.b	$e0,$0c,$00,$0c,$e4
@@ -347,7 +347,7 @@ dai4sp1	equ	$
 	dc.b	$18,$08,$00,$10,$04
 
 dai4sp2	equ	$
-; SEKICHYU         ÇgÉTÉCÉY 256 ÇuÉTÉCÉY 128
+; SEKICHYU         Ôº®„Çµ„Ç§„Ç∫ 256 Ôº∂„Çµ„Ç§„Ç∫ 128
 	dc.b	$0e
 
 	dc.b	$c0,$0f,$00,$00,$80

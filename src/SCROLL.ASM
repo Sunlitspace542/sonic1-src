@@ -441,12 +441,12 @@ zone1set:
 	add.l	d1,d4
 	IFTRUE REV_JPN
 	moveq	#0,d6
-	bsr.w	scrollz_h		*R‚P
+	bsr.w	scrollz_h		*å±±ï¼‘
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#7,d4
 	moveq	#0,d6
-	bsr.w	scrollc_h		*R‚Q
+	bsr.w	scrollc_h		*å±±ï¼’
 	else
 *	move.w	scrb_vz,d5
 *	ext.l	d5
@@ -742,18 +742,18 @@ zone3set:
 	add.l	d1,d4
 	IFTRUE REV_JPN
 	moveq	#2,d6
-	bsr.w	scrollb_h		*•Ç•‰_
+	bsr.w	scrollb_h		*å£ï¼†é›²
 
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#6,d4
 	moveq	#6,d6
-	bsr.w	scrollz_h		*R
+	bsr.w	scrollz_h		*å±±
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#7,d4
 	moveq	#4,d6
-	bsr.w	scrollc_h		*X
+	bsr.w	scrollc_h		*æ£®
 
 	else
 *	move.w	scra_vz,d5
@@ -1132,13 +1132,13 @@ zone6set:
 	ext.l	d4
 	asl.l	#7,d4
 	moveq	#2,d6
-	bsr.w	scrollb_h		*Œš•¨‚b
+	bsr.w	scrollb_h		*å»ºç‰©ï¼£
 
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#6,d4
 	moveq	#6,d6
-	bsr.w	scrollz_h		*Œš•¨‚`
+	bsr.w	scrollz_h		*å»ºç‰©ï¼¡
 
 	move.w	scra_hz,d4
 	ext.l	d4
@@ -1147,7 +1147,7 @@ zone6set:
 	asl.l	#1,d4
 	add.l	d1,d4
 	moveq	#4,d6
-	bsr.w	scrollc_h		*Œš•¨‚a
+	bsr.w	scrollc_h		*å»ºç‰©ï¼¢
 
 	moveq	#0,d4
 	move.w	scra_vz,d5
@@ -1397,7 +1397,7 @@ scroll_v:
 	bne.b	sv_move_sub2
 	bra.b	sv_end
 ?jump2:
-*•’Ê@$60 ã@$08@‰º@$c8
+*æ™®é€šã€€$60 ä¸Šã€€$08ã€€ä¸‹ã€€$c8
 	sub.w	scra_vline,d0
 	bne.b	sv_move_main
 	tst.b	limmoveflag
@@ -1408,7 +1408,7 @@ sv_end:
 sv_move_main:
 	cmpi.w	#$60,scra_vline
 	bne.b	sv_move_main1
-*ƒvƒŒƒCƒ„[•à‚«
+*ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼æ­©ã
 	move.w	playerwk+mspeed,d1
 	bpl.b	?jump
 	neg.w	d1
@@ -1422,7 +1422,7 @@ sv_move_main:
 	blt.b	sv_move_minus
 	bra.b	sv_move_sub
 sv_move_main1:
-*ã‚â‰º‚ğŒ©‚½‚Æ‚«
+*ä¸Šã‚„ä¸‹ã‚’è¦‹ãŸã¨ã
 	move.w	#$0200,d1
 	cmpi.w	#$0002,d0
 	bgt.b	sv_move_plus
@@ -1431,7 +1431,7 @@ sv_move_main1:
 	bra.b	sv_move_sub
 
 sv_move_main2:
-*ƒvƒŒƒCƒ„[ƒWƒƒƒ“ƒv
+*ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã‚¸ãƒ£ãƒ³ãƒ—
 	move.w	#$1000,d1
 	cmpi.w	#$0010,d0
 	bgt.b	sv_move_plus
@@ -2055,7 +2055,7 @@ scrollwrtb:
 	endif
 ?jump4:
 	IFTRUE REV_JPN
-*‚y‚n‚m‚d‚S•‚y‚n‚m‚d‚T
+*ï¼ºï¼¯ï¼®ï¼¥ï¼”ï¼†ï¼ºï¼¯ï¼®ï¼¥ï¼•
 	bclr.b	#4,(a2)			; scroll write flag check
 	beq.b	?jump5
 *up write
@@ -2079,7 +2079,7 @@ scrollwrtb:
 	bsr.w	hblockwrt1
 ?jump6:
 *	comment				@
-**‚y‚n‚m‚d‚R•‚y‚n‚m‚d‚U
+**ï¼ºï¼¯ï¼®ï¼¥ï¼“ï¼†ï¼ºï¼¯ï¼®ï¼¥ï¼–
 *	bclr.b	#6,(a2)			; scroll write flag check
 *	beq.b	?jump7
 **left write
@@ -2146,7 +2146,7 @@ scrollwrtc:
 	beq.w	scrollwrtc2
 *	tst.b	stageno
 *	bne.w	scrollwrtc2
-*‚y‚n‚m‚d‚P@R‚Q
+*ï¼ºï¼¯ï¼®ï¼¥ï¼‘ã€€å±±ï¼’
 	bclr.b	#0,(a2)			; scroll write flag check
 	beq.b	?jump1
 *left write
@@ -2226,7 +2226,7 @@ scrollwrtc:
 	bsr.w	vblockwrt2
 	IFTRUE REV_JPN
 ?jump2:
-*‚y‚n‚m‚d‚R@X
+*ï¼ºï¼¯ï¼®ï¼¥ï¼“ã€€æ£®
 *	comment				@
 *	bclr.b	#2,(a2)			; scroll write flag check
 *	beq.b	?jump3
@@ -2284,7 +2284,7 @@ scrollwrtc:
 ?end:
 	rts
 ;---------------------------------------
-*‚y‚n‚m‚d‚U
+*ï¼ºï¼¯ï¼®ï¼¥ï¼–
 zone6wrttbl:
 	dc.b	0
 	dc.b	0,0,0,0,6,6,6,6,6,6,6,6,6,6,4,4
@@ -2358,7 +2358,7 @@ scrollwrtz:
 	beq.w	scrollwrtz2
 *	tst.b	stageno
 *	bne.w	scrollwrtz2
-*‚y‚n‚m‚d‚P@R‚P
+*ï¼ºï¼¯ï¼®ï¼¥ï¼‘ã€€å±±ï¼‘
 	bclr.b	#0,(a2)			; scroll write flag check
 	beq.b	?jump1
 *left write
@@ -2414,7 +2414,7 @@ scrollwrtz:
 	bsr.w	vblockwrt2
 	IFTRUE REV_JPN
 ?jump2:
-*‚y‚n‚m‚d‚R@R
+*ï¼ºï¼¯ï¼®ï¼¥ï¼“ã€€å±±
 *	comment				@
 *	bclr.b	#2,(a2)			; scroll write flag check
 *	beq.b	?jump3
@@ -2472,7 +2472,7 @@ scrollwrtz:
 ?end:
 	rts
 ;============================================
-*‚y‚n‚m‚d‚R
+*ï¼ºï¼¯ï¼®ï¼¥ï¼“
 zone3wrttbl:
 	dc.b	0
 	dc.b	0,0,0,0,0,6,6,4,4,4,4,4,4,4,4,4

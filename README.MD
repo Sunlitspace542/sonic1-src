@@ -8,7 +8,6 @@ When configured correctly (see below), this codebase will produce identical ROMs
 `REV_JPN` in `CONFIG.LIB` and `VER` in `build.bat` should match. (e.g. `REV_JPN`=0, `VER`=`USA`; `REV_JPN`=1, `VER`=`JPN`)  
 To assemble, run `BUILD.BAT`.  
 All unassembled code (excluding old build scripts and artifacts) is retained in an `apocrypha` directory in the directory the files originated in.  
-Note that the majority of the code in here uses the SHIFT-JIS (CP932) encoding.  
 
 ## Thanks to:
 - Hidden Palace, for releasing the [source code](https://hiddenpalace.org/Assets/Sonic_Compilation/Source_Code)!

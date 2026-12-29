@@ -104,14 +104,14 @@ bryukapat:
 	dc.w	bryukasp1-bryukapat
 
 bryukasp0	equ	$
-; BLOCK1           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; BLOCK1           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f0,$0d,$00,$00,$f0
 	dc.b	$00,$0d,$00,$00,$f0
 
 bryukasp1	equ	$
-; BLOCK1           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; BLOCK1           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$04
 
 	dc.b	$f0,$05,$80,$00,$f0

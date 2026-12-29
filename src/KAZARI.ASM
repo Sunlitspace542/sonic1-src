@@ -105,7 +105,7 @@ kazaripat:
 	dc.w	kazarisp1-kazaripat
 	dc.w	kazarisp2-kazaripat
 kazarisp0	equ	$
-; KAZARI           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; KAZARI           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$f0,$04,$00,$00,$00
@@ -113,13 +113,13 @@ kazarisp0	equ	$
 	dc.b	$08,$08,$00,$0a,$f8
 
 kazarisp1	equ	$
-; 22TAMA1          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 008
+; 22TAMA1          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$01
 
 	dc.b	$fc,$04,$00,$0d,$f8
 
 kazarisp2	equ	$
-; 22TAMA2          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 008
+; 22TAMA2          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$01
 
 	dc.b	$fc,$04,$00,$0f,$f8

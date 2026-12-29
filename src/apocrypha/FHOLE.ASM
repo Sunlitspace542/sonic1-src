@@ -77,7 +77,7 @@ fholepat:
 	dc.w	fholesp1-fholepat
 
 fholesp0	equ	$
-; ANA_A            ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 032
+; ANA_A            Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$f0,$0a,$00,$89,$e0
@@ -86,7 +86,7 @@ fholesp0	equ	$
 	dc.b	$08,$0c,$00,$96,$f0
 
 fholesp1	equ	$
-; ANA_B            ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 048
+; ANA_B            Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$0f,$00,$9a,$e0

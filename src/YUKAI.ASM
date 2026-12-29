@@ -92,7 +92,7 @@ yukaitbl:
 yukaipat:
 	dc.w	yukaisp0-yukaipat
 yukaisp0	equ	$
-; YUKA_I           ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 048
+; YUKA_I           Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$0c
 
 	dc.b	$e8,$0e,$00,$00,$a0

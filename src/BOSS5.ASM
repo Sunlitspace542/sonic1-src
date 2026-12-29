@@ -12,31 +12,31 @@
 
 xposi_m		equ	$30		;4:
 yposi_m		equ	$38		;4:
-actwkadr	equ	$34		;4:–{‘Ì‚Ìƒ[ƒN‚ÌƒAƒhƒŒƒXB
-boss_blk	equ	$34		;2:‚Ç‚ÌƒuƒƒbƒN‚Ìã‚É‚¢‚é‚Ì‚©B
-b5blkadr	equ	$36		;2:‰ó‚ê‚éƒuƒƒbƒN‚ÌƒAƒhƒŒƒX‚Ì‰ºˆÊB
+actwkadr	equ	$34		;4:æœ¬ä½“ã®ãƒ¯ãƒ¼ã‚¯ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã€‚
+boss_blk	equ	$34		;2:ã©ã®ãƒ–ãƒ­ãƒƒã‚¯ã®ä¸Šã«ã„ã‚‹ã®ã‹ã€‚
+b5blkadr	equ	$36		;2:å£Šã‚Œã‚‹ãƒ–ãƒ­ãƒƒã‚¯ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã®ä¸‹ä½ã€‚
 boss_time	equ	$3c		;1:
-attack_flag	equ	$3d		;1:˜A‘±UŒ‚‚ğ”ğ‚¯‚é‚½‚ßB–{‘Ìê—pB
+attack_flag	equ	$3d		;1:é€£ç¶šæ”»æ’ƒã‚’é¿ã‘ã‚‹ãŸã‚ã€‚æœ¬ä½“å°‚ç”¨ã€‚
 boss_flag	equ	$3e		;1:
 boss_angle	equ	$3f		;1:
-needle_offset	equ	$3c		;2;jê—pB–{‘Ì‚©‚ç‚Ì‚xƒIƒtƒZƒbƒgB
+needle_offset	equ	$3c		;2;é‡å°‚ç”¨ã€‚æœ¬ä½“ã‹ã‚‰ã®ï¼¹ã‚ªãƒ•ã‚»ãƒƒãƒˆã€‚
 
-screen_l	equ	$2c00		;ƒXƒNƒ[ƒ‹‚ÌƒŠƒ~ƒbƒgB
-xstop_l		equ	screen_l+$08	:ˆÚ“®‚Ì¶’[‚ÌŒÀŠEB
-xstop_r		equ	xstop_l+8*(40-1-1)	;‰E’[‚ÌŒÀŠEB
-floor_hight	equ	$0572	;°‚Ì‚‚³B
-end_scr_limit	equ	$2d40	;ÅI“I‚ÈƒXƒNƒ[ƒ‹‚ÌƒŠƒ~ƒbƒgB
-yp_top		equ	floor_hight-8*19	;‚‚³‚Ìƒ}ƒbƒNƒX
+screen_l	equ	$2c00		;ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã®ãƒªãƒŸãƒƒãƒˆã€‚
+xstop_l		equ	screen_l+$08	:ç§»å‹•ã®å·¦ç«¯ã®é™ç•Œã€‚
+xstop_r		equ	xstop_l+8*(40-1-1)	;å³ç«¯ã®é™ç•Œã€‚
+floor_hight	equ	$0572	;åºŠã®é«˜ã•ã€‚
+end_scr_limit	equ	$2d40	;æœ€çµ‚çš„ãªã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã®ãƒªãƒŸãƒƒãƒˆã€‚
+yp_top		equ	floor_hight-8*19	;é«˜ã•ã®ãƒãƒƒã‚¯ã‚¹
 
-horizon_V	equ	$0140	:’Êí‚Ì‰¡ƒXƒs[ƒhB
-rise_V		equ	$0800	:ã¸‚·‚éƒXƒs[ƒhB
-fall_V		equ	$0180	:~‰º‚·‚éƒXƒs[ƒhB
+horizon_V	equ	$0140	:é€šå¸¸ã®æ¨ªã‚¹ãƒ”ãƒ¼ãƒ‰ã€‚
+rise_V		equ	$0800	:ä¸Šæ˜‡ã™ã‚‹ã‚¹ãƒ”ãƒ¼ãƒ‰ã€‚
+fall_V		equ	$0180	:é™ä¸‹ã™ã‚‹ã‚¹ãƒ”ãƒ¼ãƒ‰ã€‚
 
 ;	.GLOBALS	ON
 
 ;------------------------------------------------------------------------------
 ;
-;	‚y‚n‚m‚d‚Ti‚r‚o‚q‚h‚m‚f@‚x‚`‚q‚cj—p@ƒ{ƒX‚ÌƒAƒNƒVƒ‡ƒ“B
+;	ï¼ºï¼¯ï¼®ï¼¥ï¼•ï¼ˆï¼³ï¼°ï¼²ï¼©ï¼®ï¼§ã€€ï¼¹ï¼¡ï¼²ï¼¤ï¼‰ç”¨ã€€ãƒœã‚¹ã®ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã€‚
 ;
 
 boss5:
@@ -45,43 +45,43 @@ boss5:
 		move.w	?jt(pc,d0.w),d1	
 		jmp	?jt(pc,d1.w)	
 	?jt:							;r_no0 
-		dc.w	boss5init-?jt	;boss5init   ‰Šú‰»	    00
-		dc.w	boss5move-?jt	;boss5move   ”òs‘D	    02
-		dc.w	bossoyaji-?jt	;bossoyaji  ƒGƒbƒOƒ}ƒ“	    04
-		dc.w	bossfire-?jt	;bossfire   ƒoƒbƒNƒtƒ@ƒCƒA 06
-		dc.w	bossneedle-?jt	;bossneedle j@	    08
+		dc.w	boss5init-?jt	;boss5init   åˆæœŸåŒ–	    00
+		dc.w	boss5move-?jt	;boss5move   é£›è¡Œèˆ¹	    02
+		dc.w	bossoyaji-?jt	;bossoyaji  ã‚¨ãƒƒã‚°ãƒãƒ³	    04
+		dc.w	bossfire-?jt	;bossfire   ãƒãƒƒã‚¯ãƒ•ã‚¡ã‚¤ã‚¢ 06
+		dc.w	bossneedle-?jt	;bossneedle é‡ã€€	    08
 ;---------------------------------------
 	boss5_tbl:	;r_no0 mstno sprpri
-		dc.b	word*1,0,5	;”òs‘D
-		dc.b	word*2,1,5	;ƒGƒbƒOƒ}ƒ“
-		dc.b	word*3,7,5	;ƒoƒbƒNƒtƒ@ƒCƒA
-		dc.b	word*4,0,5	;j mstno ‚Íƒ_ƒ~[B
+		dc.b	word*1,0,5	;é£›è¡Œèˆ¹
+		dc.b	word*2,1,5	;ã‚¨ãƒƒã‚°ãƒãƒ³
+		dc.b	word*3,7,5	;ãƒãƒƒã‚¯ãƒ•ã‚¡ã‚¤ã‚¢
+		dc.b	word*4,0,5	;é‡ mstno ã¯ãƒ€ãƒŸãƒ¼ã€‚
 ;---------------------------------------
 ;
-;	ƒ{ƒX‚T‰Šú‰»B
+;	ãƒœã‚¹ï¼•åˆæœŸåŒ–ã€‚
 ;
 boss5init:
-		move.w	#screen_l+8*54,xposi(a0)	;oŒ»ˆÊ’uB
+		move.w	#screen_l+8*54,xposi(a0)	;å‡ºç¾ä½ç½®ã€‚
 		move.w	#yp_top,yposi(a0)		;
 		
-		move.w	xposi(a0),xposi_m(a0)	;Šî–{ƒ|ƒWƒVƒ‡ƒ“‚ğ
-		move.w	yposi(a0),yposi_m(a0)	;ƒZƒbƒgB
+		move.w	xposi(a0),xposi_m(a0)	;åŸºæœ¬ãƒã‚¸ã‚·ãƒ§ãƒ³ã‚’
+		move.w	yposi(a0),yposi_m(a0)	;ã‚»ãƒƒãƒˆã€‚
 		move.b	#$0f,colino(a0)		;
-		move.b	#08,colicnt(a0)		;‚g‚o
+		move.b	#08,colicnt(a0)		;ï¼¨ï¼°
 
-		lea	boss5_tbl(pc),a2	;‰Šú‰»ƒf[ƒ^ƒe[ƒuƒ‹B
+		lea	boss5_tbl(pc),a2	;åˆæœŸåŒ–ãƒ‡ãƒ¼ã‚¿ãƒ†ãƒ¼ãƒ–ãƒ«ã€‚
 		movea.l	a0,a1		;
-		moveq	#4-1,d1		;‚S‚Â‚Ìƒp[ƒc‚É•ª‚©‚ê‚éB
+		moveq	#4-1,d1		;ï¼”ã¤ã®ãƒ‘ãƒ¼ãƒ„ã«åˆ†ã‹ã‚Œã‚‹ã€‚
 		bra.s	?pass0		;
 	?lp:
-		jsr	actwkchk2		;ˆÈ‰º?pass0‚Ü‚ÅA–{‘ÌˆÈŠO—pB
-		bne.s	?no_work_left		;‚±‚±‚Å”ò‚ñ‚¾‚ç­‚µ¢‚éB
+		jsr	actwkchk2		;ä»¥ä¸‹?pass0ã¾ã§ã€æœ¬ä½“ä»¥å¤–ç”¨ã€‚
+		bne.s	?no_work_left		;ã“ã“ã§é£›ã‚“ã ã‚‰å°‘ã—å›°ã‚‹ã€‚
 		move.b	#boss5_act,(a1)		;actno
-		move.w	xposi(a0),xposi(a1)	;–{‘Ìƒ|ƒWƒVƒ‡ƒ“‚ğƒRƒs[B
+		move.w	xposi(a0),xposi(a1)	;æœ¬ä½“ãƒã‚¸ã‚·ãƒ§ãƒ³ã‚’ã‚³ãƒ”ãƒ¼ã€‚
 		move.w	yposi(a0),yposi(a1)	;
 	?pass0:
-		bclr.b	#cd_right,cddat(a0)	;¶‚ğŒü‚­B
-		clr.b	r_no1(a1)		;ƒXƒe[ƒ^ƒX‚ğƒZƒbƒgB
+		bclr.b	#cd_right,cddat(a0)	;å·¦ã‚’å‘ãã€‚
+		clr.b	r_no1(a1)		;ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã‚’ã‚»ãƒƒãƒˆã€‚
 		move.b	(a2)+,r_no0(a1)		
 		move.b	(a2)+,mstno(a1)		
 		move.b	(a2)+,sprpri(a1)	
@@ -89,13 +89,13 @@ boss5init:
 		move.w	#$0400,sproffset(a1)	
 		move.b	#af_scra,actflg(a1)	
 		move.b	#$40/2,sprhsize(a1)	
-		move.l	a0,actwkadr(a1)		;–{‘Ì‚Ìƒ[ƒN‚ÌƒAƒhƒŒƒXB
+		move.l	a0,actwkadr(a1)		;æœ¬ä½“ã®ãƒ¯ãƒ¼ã‚¯ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã€‚
 		dbra	d1,?lp
-	?no_work_left:				;ƒCƒjƒVƒAƒ‹‚ÌI—¹B
+	?no_work_left:				;ã‚¤ãƒ‹ã‚·ã‚¢ãƒ«ã®çµ‚äº†ã€‚
 
 ;---------------------------------------
 ;
-;	ƒ{ƒX‚T‚ÌƒAƒNƒVƒ‡ƒ“B
+;	ãƒœã‚¹ï¼•ã®ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã€‚
 ;
 
 boss5move:
@@ -103,140 +103,140 @@ boss5move:
 		move.b	r_no1(a0),d0
 		move.w	?jt(pc,d0.w),d1
 		jsr	?jt(pc,d1.w)
-		lea	boss1chg,a1	;ƒpƒ^[ƒ“ƒ`ƒFƒ“ƒWB
+		lea	boss1chg,a1	;ãƒ‘ã‚¿ãƒ¼ãƒ³ãƒã‚§ãƒ³ã‚¸ã€‚
 		jsr	patchg		;
-		moveq	#03,d0		;cddat ‚Ì‚¤‚¿‚Ì¶‰E‚Ìƒrƒbƒg‚Æ
-		and.b	cddat(a0),d0	;iƒWƒƒƒ“ƒv^•à‚«j‚Ìƒrƒbƒg‚ğ•ÛB
+		moveq	#03,d0		;cddat ã®ã†ã¡ã®å·¦å³ã®ãƒ“ãƒƒãƒˆã¨
+		and.b	cddat(a0),d0	;ï¼ˆã‚¸ãƒ£ãƒ³ãƒ—ï¼æ­©ãï¼‰ã®ãƒ“ãƒƒãƒˆã‚’ä¿æŒã€‚
 		andi.b	#$fc,actflg(a0)	;
 		or.b	d0,actflg(a0)	;
 		jmp	actionsub	;
 	?jt:			;				     r_no1(a0)
-		dc.w	boss5_cutin-?jt		;‰E’[‚©‚ço‚Ä‚­‚éB	00
-		dc.w	boss5_swing-?jt		;¶‰E‚ÉU‚éB		02
-		dc.w	boss5_attack-?jt	;UŒ‚‚·‚éB		04
-		dc.w	boss5_bomb-?jt		;”š”­‚·‚éB		06
-		dc.w	boss5_fall-?jt		;—‚¿‚éB		08
-		dc.w	boss5_runaway-?jt	;“¦‚°‚éB		0a
+		dc.w	boss5_cutin-?jt		;å³ç«¯ã‹ã‚‰å‡ºã¦ãã‚‹ã€‚	00
+		dc.w	boss5_swing-?jt		;å·¦å³ã«æŒ¯ã‚‹ã€‚		02
+		dc.w	boss5_attack-?jt	;æ”»æ’ƒã™ã‚‹ã€‚		04
+		dc.w	boss5_bomb-?jt		;çˆ†ç™ºã™ã‚‹ã€‚		06
+		dc.w	boss5_fall-?jt		;è½ã¡ã‚‹ã€‚		08
+		dc.w	boss5_runaway-?jt	;é€ƒã’ã‚‹ã€‚		0a
 
 ;-------------------------------
 ;
-;	ƒ{ƒX‚T“oêB
+;	ãƒœã‚¹ï¼•ç™»å ´ã€‚
 ;	r_no1 == word*0
 
 	boss5_cutin:
-		move.w	#-$100,xspeed(a0)	;‰¡ƒXƒs[ƒh‚ğİ’èB
-		cmpi.w	#xstop_r,xposi_m(a0)	;Š’è‚ÌˆÊ’u‚Ü‚Å
-		bcc.s	?pass0			;ˆÚ“®‚µ‚½‚©H
-		addq.b	#word,r_no1(a0)		;ƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
+		move.w	#-$100,xspeed(a0)	;æ¨ªã‚¹ãƒ”ãƒ¼ãƒ‰ã‚’è¨­å®šã€‚
+		cmpi.w	#xstop_r,xposi_m(a0)	;æ‰€å®šã®ä½ç½®ã¾ã§
+		bcc.s	?pass0			;ç§»å‹•ã—ãŸã‹ï¼Ÿ
+		addq.b	#word,r_no1(a0)		;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
 	?pass0:
 
 ;-------------------------------
 ;
-;	ƒ{ƒX‚T‚Ì‹¤’Ê•”•ªB
+;	ãƒœã‚¹ï¼•ã®å…±é€šéƒ¨åˆ†ã€‚
 ;
 
 	boss5move_common:
-		move.b	boss_angle(a0),d0	;ã‰º‚É¬‚³‚­ƒtƒƒtƒ‚·‚éB
+		move.b	boss_angle(a0),d0	;ä¸Šä¸‹ã«å°ã•ããƒ•ãƒ¯ãƒ•ãƒ¯ã™ã‚‹ã€‚
 		addq.b	#2,boss_angle(a0)	;
 		jsr	sinset			;
 		asr.w	#02,d0			;
-		move.w	d0,yspeed(a0)		;cƒXƒs[ƒh‚ğİ’èB
+		move.w	d0,yspeed(a0)		;ç¸¦ã‚¹ãƒ”ãƒ¼ãƒ‰ã‚’è¨­å®šã€‚
 	boss5move_common2:
-		bsr.w	speedset_m		;ƒ}ƒXƒ^ƒ|ƒWƒVƒ‡ƒ“‚ÅˆÚ“®B
-		move.w	yposi_m(a0),yposi(a0)	;•\¦—p‚Ìˆ’uB
-		move.w	xposi_m(a0),xposi(a0)	;@@ V
+		bsr.w	speedset_m		;ãƒã‚¹ã‚¿ãƒã‚¸ã‚·ãƒ§ãƒ³ã§ç§»å‹•ã€‚
+		move.w	yposi_m(a0),yposi(a0)	;è¡¨ç¤ºç”¨ã®å‡¦ç½®ã€‚
+		move.w	xposi_m(a0),xposi(a0)	;ã€€ã€€ ã€ƒ
 	boss5move_common3:
 		move.w	xposi(a0),d0
 		subi.w	#screen_l,d0
-		lsr.w	#05,d0			;°‚Ìã‚Ì‚Ç‚Ì•”•ª‚É‚¢‚é‚Ì‚©H
-		move.b	d0,boss_blk(a0)		;‚±‚±‚É‚¢‚éB
+		lsr.w	#05,d0			;åºŠã®ä¸Šã®ã©ã®éƒ¨åˆ†ã«ã„ã‚‹ã®ã‹ï¼Ÿ
+		move.b	d0,boss_blk(a0)		;ã“ã“ã«ã„ã‚‹ã€‚
 
-		cmpi.b	#word*3,r_no1(a0)	;”š”­’†‚©H
+		cmpi.b	#word*3,r_no1(a0)	;çˆ†ç™ºä¸­ã‹ï¼Ÿ
 		bcc.s	?jump2
-		tst.b	cddat(a0)		;ƒ_ƒ[ƒW‚ğó‚¯‚«‚Á‚½‚©H
+		tst.b	cddat(a0)		;ãƒ€ãƒ¡ãƒ¼ã‚¸ã‚’å—ã‘ãã£ãŸã‹ï¼Ÿ
 		bmi.s	?die
-		tst.b	colino(a0)		;ƒ_ƒ[ƒW‚ğó‚¯‚½‚©H
+		tst.b	colino(a0)		;ãƒ€ãƒ¡ãƒ¼ã‚¸ã‚’å—ã‘ãŸã‹ï¼Ÿ
 		bne.s	?jump2
-		tst.b	boss_flag(a0)		;ƒ_ƒ[ƒWƒ“ƒO’†‚©H
+		tst.b	boss_flag(a0)		;ãƒ€ãƒ¡ãƒ¼ã‚¸ãƒ³ã‚°ä¸­ã‹ï¼Ÿ
 		bne.s	?jump
-		move.b	#32,boss_flag(a0)	;“_–ÅŠÔ‚Ìİ’èB
-		move.w	#$ac,d0			;”š”­‰¹B
+		move.b	#32,boss_flag(a0)	;ç‚¹æ»…æ™‚é–“ã®è¨­å®šã€‚
+		move.w	#$ac,d0			;çˆ†ç™ºéŸ³ã€‚
 		jsr	soundset
-	?jump:					;ƒ_ƒ[ƒW’†‚Ì“_–ÅB
+	?jump:					;ãƒ€ãƒ¡ãƒ¼ã‚¸ä¸­ã®ç‚¹æ»…ã€‚
 		lea	colorwk+$11*2,a1	
-		moveq	#0,d0			;•B
+		moveq	#0,d0			;é»’ã€‚
 		tst.w	(a1)
 		bne.s	?jump1
-		move.w	#$eee,d0		;”’B
+		move.w	#$eee,d0		;ç™½ã€‚
 	?jump1:
-		move.w	d0,(a1)			;ƒJƒ‰[İ’èB
+		move.w	d0,(a1)			;ã‚«ãƒ©ãƒ¼è¨­å®šã€‚
 		subq.b	#1,boss_flag(a0)
 		bne.b	?jump2
-		move.b	#$0f,colino(a0)		;ƒRƒŠƒWƒ‡ƒ“ÄŠJB
+		move.b	#$0f,colino(a0)		;ã‚³ãƒªã‚¸ãƒ§ãƒ³å†é–‹ã€‚
 	?jump2:
 		rts
-	?die:		;‚â‚ç‚ê‚¿‚á‚Á‚½B
+	?die:		;ã‚„ã‚‰ã‚Œã¡ã‚ƒã£ãŸã€‚
 		moveq	#1000/10,d0
 		bsr.w	scoreup
-		move.b	#word*3,r_no1(a0)	;”š”­‚Ìƒ‚[ƒh‚ÖB
-		move.w	#60*3,boss_time(a0)	;”š”­ŠÔ‚Ìİ’è
+		move.b	#word*3,r_no1(a0)	;çˆ†ç™ºã®ãƒ¢ãƒ¼ãƒ‰ã¸ã€‚
+		move.w	#60*3,boss_time(a0)	;çˆ†ç™ºæ™‚é–“ã®è¨­å®š
 		clr.w	xspeed(a0)
 		rts
 ;-------------------------------
 ;
-;	ƒ{ƒX‚T¶‰E‚ÉˆÚ“®B
+;	ãƒœã‚¹ï¼•å·¦å³ã«ç§»å‹•ã€‚
 ;	r_no1 == word*1
 
 	boss5_swing:
-		move.w	xposi_m(a0),d0		;‰¡ˆÊ’u‚ğ“¾‚éB
-		move.w	#horizon_V,xspeed(a0)	;¶‚©‚ç‰E‚ÖB
-		btst.b	#cd_right,cddat(a0)	;‚Ç‚¿‚ç‚ğŒü‚¢‚Ä‚¢‚é‚©H
+		move.w	xposi_m(a0),d0		;æ¨ªä½ç½®ã‚’å¾—ã‚‹ã€‚
+		move.w	#horizon_V,xspeed(a0)	;å·¦ã‹ã‚‰å³ã¸ã€‚
+		btst.b	#cd_right,cddat(a0)	;ã©ã¡ã‚‰ã‚’å‘ã„ã¦ã„ã‚‹ã‹ï¼Ÿ
 		bne.s	?right
 	;?left:
-		neg.w	xspeed(a0)	;‰E‚©‚ç¶‚ÖB
-		cmpi.w	#xstop_l,d0	;¶’[‚É—ˆ‚½‚©‚ÈH
-		bgt.s	?common		;‚Ü‚¾B
-		bra.s	?dir_change	;•ûŒü“]Š·B
+		neg.w	xspeed(a0)	;å³ã‹ã‚‰å·¦ã¸ã€‚
+		cmpi.w	#xstop_l,d0	;å·¦ç«¯ã«æ¥ãŸã‹ãªï¼Ÿ
+		bgt.s	?common		;ã¾ã ã€‚
+		bra.s	?dir_change	;æ–¹å‘è»¢æ›ã€‚
 	?right:
-		cmpi.w	#xstop_r,d0	;‰E’[‚Ö’…‚¢‚½‚©H
-		blt.s	?common		;‚Ü‚¾B
+		cmpi.w	#xstop_r,d0	;å³ç«¯ã¸ç€ã„ãŸã‹ï¼Ÿ
+		blt.s	?common		;ã¾ã ã€‚
 	?dir_change:
-		bchg.b	#cd_right,cddat(a0)	;•ûŒü‚ğ“]Š·B
-		clr.b	attack_flag(a0)		;UŒ‚‚µ‚Ä‚¢‚¢‚æB
+		bchg.b	#cd_right,cddat(a0)	;æ–¹å‘ã‚’è»¢æ›ã€‚
+		clr.b	attack_flag(a0)		;æ”»æ’ƒã—ã¦ã„ã„ã‚ˆã€‚
 
 	?common:
-		subi.w	#screen_l+$10,d0		;UŒ‚ˆÊ’u‚É‚¢‚é‚Ì‚©B
+		subi.w	#screen_l+$10,d0		;æ”»æ’ƒä½ç½®ã«ã„ã‚‹ã®ã‹ã€‚
 		andi.w	#$1f,d0			;
 		subi.w	#$1f,d0			;
-		bpl.s	?plus			;’†S}‚P‚ÅUŒ‚
-		neg.w	d0			;‚¾‚©‚ç‚¿‚å‚Á‚Æ‚¸‚ê‚éB
+		bpl.s	?plus			;ä¸­å¿ƒÂ±ï¼‘ã§æ”»æ’ƒ
+		neg.w	d0			;ã ã‹ã‚‰ã¡ã‚‡ã£ã¨ãšã‚Œã‚‹ã€‚
 	?plus:					;
 		subq.w	#01,d0			;
 		bgt.s	?exit
 		tst.b	attack_flag(a0)		;
-		bne.s	?exit			;UŒ‚‚µ‚½‚Î‚Á‚©‚è‚È‚Ì‚Åƒ_ƒB
-		move.w	xposi+actwk,d1		;ƒ\ƒjƒbƒN‚ÌˆÊ’u‚ğ“¾‚éB
+		bne.s	?exit			;æ”»æ’ƒã—ãŸã°ã£ã‹ã‚Šãªã®ã§ãƒ€ãƒ¡ã€‚
+		move.w	xposi+actwk,d1		;ã‚½ãƒ‹ãƒƒã‚¯ã®ä½ç½®ã‚’å¾—ã‚‹ã€‚
 		subi.w	#screen_l,d1
-		asr.w	#05,d1			;1/32ƒuƒƒbƒN‚Ìƒiƒ“ƒo[B
-		cmp.b	boss_blk(a0),d1		;“¯‚¶ƒuƒƒbƒN‚É‚¢‚é‚Ì‚©H
-		bne.s	?exit			;‚¢‚È‚¢‚Á‚Ò‚å[‚ñB
+		asr.w	#05,d1			;1/32ãƒ–ãƒ­ãƒƒã‚¯ã®ãƒŠãƒ³ãƒãƒ¼ã€‚
+		cmp.b	boss_blk(a0),d1		;åŒã˜ãƒ–ãƒ­ãƒƒã‚¯ã«ã„ã‚‹ã®ã‹ï¼Ÿ
+		bne.s	?exit			;ã„ãªã„ã£ã´ã‚‡ãƒ¼ã‚“ã€‚
 	?attack:
-		moveq	#00,d0		;‚¤‚Ü‚­‚¢‚©‚È‚©‚Á‚½‚çÁ‚·B
+		moveq	#00,d0		;ã†ã¾ãã„ã‹ãªã‹ã£ãŸã‚‰æ¶ˆã™ã€‚
 		move.b	boss_blk(a0),d0	;
 		asl.w	#05,d0		;
 		addi.w	#screen_l+$10,d0	;
 		move.w	d0,xposi_m(a0)	;
 		
-		bsr	break_block		;‰ó‚·ƒuƒƒbƒN‚ÌƒAƒhƒŒƒXB
-		addq.b	#word,r_no1(a0)		;ƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
-		clr.w	userflag(a0)		;r_no2‘Š“–B
-		clr.w	xspeed(a0)		;‰¡ˆÚ“®‚Í–³‚­‚È‚éB
+		bsr	break_block		;å£Šã™ãƒ–ãƒ­ãƒƒã‚¯ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã€‚
+		addq.b	#word,r_no1(a0)		;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
+		clr.w	userflag(a0)		;r_no2ç›¸å½“ã€‚
+		clr.w	xspeed(a0)		;æ¨ªç§»å‹•ã¯ç„¡ããªã‚‹ã€‚
 	?exit:
 		bra.w	boss5move_common
 
 ;-------------------------------
 ;
-;	ƒ{ƒX‚TUŒ‚B
+;	ãƒœã‚¹ï¼•æ”»æ’ƒã€‚
 ;	r_no1 == word*2
 
 	boss5_attack:
@@ -245,17 +245,17 @@ boss5move:
 		move.w	?jt(pc,d0.w),d0
 		jmp	?jt(pc,d0.w)
 	?jt:
-		dc.w	atk_fall-?jt	;—‚¿‚é
-		dc.w	atk_wait-?jt	;‘Ò‚Â
-		dc.w	atk_rise-?jt	;ã‚ª‚é
-		dc.w	atk_drop-?jt	;—‚Æ‚·
+		dc.w	atk_fall-?jt	;è½ã¡ã‚‹
+		dc.w	atk_wait-?jt	;å¾…ã¤
+		dc.w	atk_rise-?jt	;ä¸ŠãŒã‚‹
+		dc.w	atk_drop-?jt	;è½ã¨ã™
 ;-----------------------
 ;
-;	ƒ\ƒjƒbƒN‚ß‚ª‚¯‚Ä—‚¿‚éBuserflag == word*0
+;	ã‚½ãƒ‹ãƒƒã‚¯ã‚ãŒã‘ã¦è½ã¡ã‚‹ã€‚userflag == word*0
 ;
 	atk_fall:
-		move.w	#fall_V,yspeed(a0)	;~‰ºƒXƒs[ƒh‚ğƒZƒbƒgB
-		move.w	yposi_m(a0),d0		;‚‚³‚ğŠm”F‚·‚éB
+		move.w	#fall_V,yspeed(a0)	;é™ä¸‹ã‚¹ãƒ”ãƒ¼ãƒ‰ã‚’ã‚»ãƒƒãƒˆã€‚
+		move.w	yposi_m(a0),d0		;é«˜ã•ã‚’ç¢ºèªã™ã‚‹ã€‚
 		cmpi.w	#floor_hight-$1c,d0	;
 		bcs.s	?exit			;
 		move.w	#floor_hight-$1c,yposi_m(a0)	;
@@ -264,40 +264,40 @@ boss5move:
 		moveq	#-1,d0
 		move.w	b5blkadr(a0),d0
 		beq.s	?no_break
-		movea.l	d0,a1			;‰ó‚ê‚éƒuƒƒbƒN‚ÌƒAƒhƒŒƒXB
-		move.b	#-1,userflag+1(a1)	;‚Ü‚¸A‚Â‚¢‚Ä‚±‚¢B
-		move.b	#-1,userflag+1(a0)	;‚Ü‚¸A‚Â‚¢‚Ä‚±‚¢B
-		move.l	a0,actwkadr(a1)		;ƒ{ƒX‚ÌƒAƒhƒŒƒXB
-		move.w	#50,boss_time(a0)	;U“®‚·‚éŠÔB
+		movea.l	d0,a1			;å£Šã‚Œã‚‹ãƒ–ãƒ­ãƒƒã‚¯ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã€‚
+		move.b	#-1,userflag+1(a1)	;ã¾ãšã€ã¤ã„ã¦ã“ã„ã€‚
+		move.b	#-1,userflag+1(a0)	;ã¾ãšã€ã¤ã„ã¦ã“ã„ã€‚
+		move.l	a0,actwkadr(a1)		;ãƒœã‚¹ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã€‚
+		move.w	#50,boss_time(a0)	;æŒ¯å‹•ã™ã‚‹æ™‚é–“ã€‚
 	?no_break:
-		clr.w	yspeed(a0)		;‚à‚¤—‚¿‚½‚ç¢‚éB
-		addq.b	#word,userflag(a0)	;ƒ‚[ƒh‚ği‚ß‚éB
+		clr.w	yspeed(a0)		;ã‚‚ã†è½ã¡ãŸã‚‰å›°ã‚‹ã€‚
+		addq.b	#word,userflag(a0)	;ãƒ¢ãƒ¼ãƒ‰ã‚’é€²ã‚ã‚‹ã€‚
 	?exit:
 		bra.w	boss5move_common2
 
 ;-----------------------
 ;
-;	—‚¿‚½‚Æ‚±‚ë‚Å—h‚ê‚éBuserflag == word*1
+;	è½ã¡ãŸã¨ã“ã‚ã§æºã‚Œã‚‹ã€‚userflag == word*1
 ;
 	atk_wait:
 		subq.w	#01,boss_time(a0)
 		bpl.s	?reguler
 	?end:
-		addq.b	#word,userflag(a0)	;ƒ‚[ƒh‚ği‚ß‚éB
-		move.w	#-rise_V,yspeed(a0)	;Ÿ‚ÌƒAƒNƒVƒ‡ƒ“‚Ì‰Šú‘¬“xB
-		tst.w	b5blkadr(a0)	;ƒuƒƒbƒN‚ğ‚Á‚Ä‚¢‚È‚¯‚ê‚Î
-		bne.s	?no_blk		;‚ä‚Á‚­‚èã‚ª‚éB
+		addq.b	#word,userflag(a0)	;ãƒ¢ãƒ¼ãƒ‰ã‚’é€²ã‚ã‚‹ã€‚
+		move.w	#-rise_V,yspeed(a0)	;æ¬¡ã®ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã®åˆæœŸé€Ÿåº¦ã€‚
+		tst.w	b5blkadr(a0)	;ãƒ–ãƒ­ãƒƒã‚¯ã‚’æŒã£ã¦ã„ãªã‘ã‚Œã°
+		bne.s	?no_blk		;ã‚†ã£ãã‚Šä¸ŠãŒã‚‹ã€‚
 		asr.w	yspeed(a0)	;
 	?no_blk:
-		moveq	#00,d0				;‚à‚¤U“®‚µ‚È‚¢B
+		moveq	#00,d0				;ã‚‚ã†æŒ¯å‹•ã—ãªã„ã€‚
 		bra.s	?pass
 
 	?reguler:
 		moveq	#00,d0
 		cmpi.w	#30,boss_time(a0)	;
 		bgt.s	?pass
-		moveq	#02,d0			;‰¡‚ÌU•B
-		btst.b	#01,boss_time+1(a0)	;U“®‚Ì•ûŒüB
+		moveq	#02,d0			;æ¨ªã®æŒ¯å¹…ã€‚
+		btst.b	#01,boss_time+1(a0)	;æŒ¯å‹•ã®æ–¹å‘ã€‚
 		beq.s	?pass
 		neg.w	d0
 	?pass:
@@ -309,24 +309,24 @@ boss5move:
 
 ;-----------------------
 ;
-;	Œ³‚Ì‚‚³‚É–ß‚éBuserflag == word*2
+;	å…ƒã®é«˜ã•ã«æˆ»ã‚‹ã€‚userflag == word*2
 ;
 	atk_rise:
-		move.w	#yp_top,d0		;Œ³‚Ì‚‚³‚ğæ‚èo‚·B
-		tst.w	b5blkadr(a0)	;ƒuƒƒbƒN‚ª‚ ‚éê‡‚Æ–³‚¢ê‡‚Å‚Í
-		beq.s	?pass0		;‚‚³‚ÌŒÀŠE‚ªˆá‚¤B
+		move.w	#yp_top,d0		;å…ƒã®é«˜ã•ã‚’å–ã‚Šå‡ºã™ã€‚
+		tst.w	b5blkadr(a0)	;ãƒ–ãƒ­ãƒƒã‚¯ãŒã‚ã‚‹å ´åˆã¨ç„¡ã„å ´åˆã§ã¯
+		beq.s	?pass0		;é«˜ã•ã®é™ç•ŒãŒé•ã†ã€‚
 		subi.w	#$18,d0		;
 	?pass0:
 		cmp.w	yposi_m(a0),d0
 		blt.s	?reguler
 	?rised_up:
-		move.w	#08,boss_time(a0)	;ƒuƒƒbƒN‚ª‚È‚¢ê‡‚Ì‘Ò‚¿ŠÔ
+		move.w	#08,boss_time(a0)	;ãƒ–ãƒ­ãƒƒã‚¯ãŒãªã„å ´åˆã®å¾…ã¡æ™‚é–“
 		tst.w	b5blkadr(a0)
 		beq.s	?no_block
-		move.w	#45,boss_time(a0)	;ƒuƒƒbƒN‚ª‚ ‚éê‡‚Ì‘Ò‚¿ŠÔ
+		move.w	#45,boss_time(a0)	;ãƒ–ãƒ­ãƒƒã‚¯ãŒã‚ã‚‹å ´åˆã®å¾…ã¡æ™‚é–“
 	?no_block:
-		addq.b	#word,userflag(a0)	;ƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
-		clr.w	yspeed(a0)		;‚à‚¤ã¸‚µ‚È‚¢B
+		addq.b	#word,userflag(a0)	;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
+		clr.w	yspeed(a0)		;ã‚‚ã†ä¸Šæ˜‡ã—ãªã„ã€‚
 		bra.s	?exit
 	?reguler:
 		cmpi.w	#-$0040,yspeed(a0)	
@@ -336,7 +336,7 @@ boss5move:
 		bra.w	boss5move_common2
 ;-----------------------
 ;
-;	ƒuƒƒbƒN‚ğU‚è—‚Æ‚·Buserflag == word*3
+;	ãƒ–ãƒ­ãƒƒã‚¯ã‚’æŒ¯ã‚Šè½ã¨ã™ã€‚userflag == word*3
 ;
 	atk_drop:
 		subq.w	#01,boss_time(a0)
@@ -346,17 +346,17 @@ boss5move:
 		moveq	#-1,d0
 		move.w	b5blkadr(a0),d0
 		beq.s	?no_block
-		movea.l	d0,a1			;ƒuƒƒbƒN‚ÌƒAƒhƒŒƒXB
-		move.b	#10,userflag+1(a1)	;•ª—ô‚ÌƒXƒCƒbƒ`B
+		movea.l	d0,a1			;ãƒ–ãƒ­ãƒƒã‚¯ã®ã‚¢ãƒ‰ãƒ¬ã‚¹ã€‚
+		move.b	#10,userflag+1(a1)	;åˆ†è£‚ã®ã‚¹ã‚¤ãƒƒãƒã€‚
 	?no_block:
-		clr.w	b5blkadr(a0)		;UŒ‚‚Í‚¨‚í‚Á‚½B
+		clr.w	b5blkadr(a0)		;æ”»æ’ƒã¯ãŠã‚ã£ãŸã€‚
 		bra.s	?reguler
 	?wait:
 		cmpi.w	#-30,boss_time(a0)
 		bne.s	?reguler
-		clr.b	userflag+1(a0)	;ƒuƒƒbƒN‚Á‚Ä‚È‚¢‚¼[B
-		subq.b	#word,r_no1(a0)		;ƒAƒNƒVƒ‡ƒ“‚ğ–ß‚·B
-		move.b	#-1,attack_flag(a0)	;UŒ‚‚µ‚½‚æB
+		clr.b	userflag+1(a0)	;ãƒ–ãƒ­ãƒƒã‚¯æŒã£ã¦ãªã„ããƒ¼ã€‚
+		subq.b	#word,r_no1(a0)		;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’æˆ»ã™ã€‚
+		move.b	#-1,attack_flag(a0)	;æ”»æ’ƒã—ãŸã‚ˆã€‚
 		bra.s	?exit
 	?reguler:
 		moveq	#01,d0			
@@ -364,7 +364,7 @@ boss5move:
 		beq.s	?00
 		moveq	#02,d0
 	?00:
-		cmpi.w	#yp_top,yposi_m(a0)	;Šî–{‚Ì‚‚³‚É–ß‚·B
+		cmpi.w	#yp_top,yposi_m(a0)	;åŸºæœ¬ã®é«˜ã•ã«æˆ»ã™ã€‚
 		beq.s	?y_ok			
 		blt.s	?y_add			
 		neg.w	d0			
@@ -372,10 +372,10 @@ boss5move:
 		tst.w	b5blkadr(a0)		
 		add.w	d0,yposi_m(a0)		
 	?y_ok:
-		moveq	#00,d0			;‰Šú‰»B
+		moveq	#00,d0			;åˆæœŸåŒ–ã€‚
 		tst.w	b5blkadr(a0)
 		beq.s	?pass
-		moveq	#02,d0			;c‚ÌU•B
+		moveq	#02,d0			;ç¸¦ã®æŒ¯å¹…ã€‚
 		btst.b	#00,boss_time+1(a0)
 		beq.s	?pass
 		neg.w	d0
@@ -388,7 +388,7 @@ boss5move:
 		
 ;-------------------------------
 ;
-;	ƒuƒƒbƒN‚ğ‚Ô‚Á‚±‚í‚·B
+;	ãƒ–ãƒ­ãƒƒã‚¯ã‚’ã¶ã£ã“ã‚ã™ã€‚
 ;
 break_block:
 		clr.w	b5blkadr(a0)
@@ -401,7 +401,7 @@ break_block:
 		bne.s	?next
 		cmp.b	userflag(a1),d2
 		bne.s	?next
-		move.w	a1,b5blkadr(a0)	;‚±‚ê‚ª–Ú“IB
+		move.w	a1,b5blkadr(a0)	;ã“ã‚ŒãŒç›®çš„ã€‚
 		bra.s	?jump
 	?next:
 		lea	actwide(a1),a1
@@ -410,28 +410,28 @@ break_block:
 		rts
 ;-------------------------------
 ;
-;	ƒ{ƒX‚T”š”­
+;	ãƒœã‚¹ï¼•çˆ†ç™º
 ;	r_no1 == word*3
 
 boss5_bomb:
-		subq.w	#1,boss_time(a0)	;?die ‚Åİ’è‚µ‚Ä‚ ‚éB
+		subq.w	#1,boss_time(a0)	;?die ã§è¨­å®šã—ã¦ã‚ã‚‹ã€‚
 		bmi.s	?jump
 		bra.w	bossbomb		;in  boss1.asm
 	?jump:
-		addq.b	#word,r_no1(a0)		;ƒ‚[ƒh‚ği‚ß‚éB
-		clr.w	yspeed(a0)		;—‰º‚Ì‚½‚ßB
-		bset.b	#cd_right,cddat(a0)	;‰E‚ğŒü‚­B
+		addq.b	#word,r_no1(a0)		;ãƒ¢ãƒ¼ãƒ‰ã‚’é€²ã‚ã‚‹ã€‚
+		clr.w	yspeed(a0)		;è½ä¸‹ã®ãŸã‚ã€‚
+		bset.b	#cd_right,cddat(a0)	;å³ã‚’å‘ãã€‚
 		bclr.b	#cd_die,cddat(a0)
-		clr.w	xspeed(a0)		;‰¡ˆÚ“®’â~B
-		move.w	#-1,boss_time(a0)	;—‚¿‚éƒ^ƒCƒ}[B
+		clr.w	xspeed(a0)		;æ¨ªç§»å‹•åœæ­¢ã€‚
+		move.w	#-1,boss_time(a0)	;è½ã¡ã‚‹ã‚¿ã‚¤ãƒãƒ¼ã€‚
 		tst.b	bossflag
 		bne.s	?end
-		move.b	#1,bossflag		;‚È‚É‚©‚ğ“`‚¦‚éB
+		move.b	#1,bossflag		;ãªã«ã‹ã‚’ä¼ãˆã‚‹ã€‚
 	?end:
 		bra.w	boss5move_common3
 ;-------------------------------
 ;
-;	ƒ{ƒX‚T—‰º
+;	ãƒœã‚¹ï¼•è½ä¸‹
 ;	r_no1 == word*4
 
 boss5_fall:
@@ -439,26 +439,26 @@ boss5_fall:
 		beq.s	?turn		
 		bpl.s	?rise_up	
 	?falling:
-		addi.w	#$18,yspeed(a0)		;‰Á‘¬‚µ‚È‚ª‚ç—‚¿‚éB
+		addi.w	#$18,yspeed(a0)		;åŠ é€Ÿã—ãªãŒã‚‰è½ã¡ã‚‹ã€‚
 		bra.s	?exit
 	?turn:
 		clr.w	yspeed(a0)	
 		bra.s	?exit
 	?rise_up:
-		cmpi.w	#32,boss_time(a0)	;ã¸I‚í‚è‚©H
-		bcs.s	?go_up			;ã¸’†
-		beq.s	?fire			;ƒAƒtƒ^ƒo[ƒi[“_‰Î
+		cmpi.w	#32,boss_time(a0)	;ä¸Šæ˜‡çµ‚ã‚ã‚Šã‹ï¼Ÿ
+		bcs.s	?go_up			;ä¸Šæ˜‡ä¸­
+		beq.s	?fire			;ã‚¢ãƒ•ã‚¿ãƒãƒ¼ãƒŠãƒ¼ç‚¹ç«
 		cmpi.w	#42,boss_time(a0)
 		bcs.s	?exit
-		addq.b	#word,r_no1(a0)		;ƒ‚[ƒh‚ği‚ß‚éB
+		addq.b	#word,r_no1(a0)		;ãƒ¢ãƒ¼ãƒ‰ã‚’é€²ã‚ã‚‹ã€‚
 		bra.s	?exit
 	?go_up:
-		subi.w	#$08,yspeed(a0)		;‰Á‘¬‚µ‚È‚ª‚çã‚ª‚éB
+		subi.w	#$08,yspeed(a0)		;åŠ é€Ÿã—ãªãŒã‚‰ä¸ŠãŒã‚‹ã€‚
 		bra.s	?exit
 	?fire:
-		clr.w	yspeed(a0)		;ã¸I—¹B
-;		jsr	actwkchk		;ƒAƒtƒ^[ƒo[ƒi[
-;		bne.s	?exit			;ƒ[ƒN‚Ì‹ó‚«‚ª–³‚©‚Á‚½B
+		clr.w	yspeed(a0)		;ä¸Šæ˜‡çµ‚äº†ã€‚
+;		jsr	actwkchk		;ã‚¢ãƒ•ã‚¿ãƒ¼ãƒãƒ¼ãƒŠãƒ¼
+;		bne.s	?exit			;ãƒ¯ãƒ¼ã‚¯ã®ç©ºããŒç„¡ã‹ã£ãŸã€‚
 ;		move.b	#yarare2_act,(a1)	;actno
 ;		move.w	xposi(a0),xposi(a1)
 ;		move.w	yposi(a0),yposi(a1)
@@ -471,58 +471,58 @@ boss5_fall:
 
 ;-------------------------------
 ;
-;	ƒ{ƒX‚T“¦”ğs
+;	ãƒœã‚¹ï¼•é€ƒé¿è¡Œ
 ;	r_no1 == word*5
 
 boss5_runaway:
-		move.w	#$400,xspeed(a0)	;“¦‚°‚ÌƒXƒs[ƒhB
-		move.w	#-$040,yspeed(a0)	;@@@V
-		cmpi.w	#end_scr_limit,scralim_right	;ƒŠƒ~ƒbƒ^[İ’èB
+		move.w	#$400,xspeed(a0)	;é€ƒã’ã®ã‚¹ãƒ”ãƒ¼ãƒ‰ã€‚
+		move.w	#-$040,yspeed(a0)	;ã€€ã€€ã€€ã€ƒ
+		cmpi.w	#end_scr_limit,scralim_right	;ãƒªãƒŸãƒƒã‚¿ãƒ¼è¨­å®šã€‚
 		bcc.s	?jump
-		addq.w	#2,scralim_right	;ƒŠƒ~ƒbƒ^[‚ğæ‚Éi‚ß‚éB
+		addq.w	#2,scralim_right	;ãƒªãƒŸãƒƒã‚¿ãƒ¼ã‚’å…ˆã«é€²ã‚ã‚‹ã€‚
 		bra.s	?jump2
 	?jump:
-		tst.b	actflg(a0)		;‰æ–Ê“à‚É‹‚é‚©H
-		bpl.b	?frameout		;o‚½‚©‚çÁ‚µ‚¿‚á‚¦I
+		tst.b	actflg(a0)		;ç”»é¢å†…ã«å±…ã‚‹ã‹ï¼Ÿ
+		bpl.b	?frameout		;å‡ºãŸã‹ã‚‰æ¶ˆã—ã¡ã‚ƒãˆï¼
 	?jump2:
-		bsr.w	speedset_m		;ˆÚ“®
+		bsr.w	speedset_m		;ç§»å‹•
 		bra.w	boss5move_common
 	?frameout:
 		jmp	frameout
 
 ;------------------------------------------------------------------------------
 ;
-;	”òs‘D‚Éæ‚Á‚Ä‚¢‚é‚l‚’DƒGƒbƒOƒ}ƒ“‚ÌƒAƒNƒVƒ‡ƒ“B
+;	é£›è¡Œèˆ¹ã«ä¹—ã£ã¦ã„ã‚‹ï¼­ï½’ï¼ã‚¨ãƒƒã‚°ãƒãƒ³ã®ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã€‚
 ;
 
 bossoyaji:
-		moveq	#01,d1		;ƒfƒtƒHƒ‹ƒg‚Ìƒ}ƒXƒ^ƒiƒ“ƒo[B
-		movea.l	actwkadr(a0),a1	;–{‘Ì‚Ìƒ[ƒN‚ğ’T‚µo‚·B
+		moveq	#01,d1		;ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã®ãƒã‚¹ã‚¿ãƒŠãƒ³ãƒãƒ¼ã€‚
+		movea.l	actwkadr(a0),a1	;æœ¬ä½“ã®ãƒ¯ãƒ¼ã‚¯ã‚’æ¢ã—å‡ºã™ã€‚
 		moveq	#00,d0
-		move.b	r_no1(a1),d0	;–{‘Ì‚Ìó‘ÔB
+		move.b	r_no1(a1),d0	;æœ¬ä½“ã®çŠ¶æ…‹ã€‚
 		move.w	?jt(pc,d0.w),d0
 		jsr	?jt(pc,d0.w)
-		move.b	d1,mstno(a0)	;ƒ}ƒXƒ^ƒiƒ“ƒo[‚ğƒZƒbƒgB
+		move.b	d1,mstno(a0)	;ãƒã‚¹ã‚¿ãƒŠãƒ³ãƒãƒ¼ã‚’ã‚»ãƒƒãƒˆã€‚
 
 		move.b	(a0),d0
-		cmp.b	(a1),d0		;‰æ–ÊŠO‚Ü‚Å“¦‚°Ø‚Á‚½‚Ì‚©H
+		cmp.b	(a1),d0		;ç”»é¢å¤–ã¾ã§é€ƒã’åˆ‡ã£ãŸã®ã‹ï¼Ÿ
 		bne.b	?frameout
 		bra.b	parts_sub
 	?frameout:
 		jmp	frameout
 	?jt:
-		dc.w	?cutin-?jt	;‰E’[‚©‚ço‚Ä‚­‚éB	00
-		dc.w	?swing-?jt	;¶‰E‚ÉU‚éB		02
-		dc.w	?attack-?jt	;UŒ‚‚·‚éB		04
-		dc.w	?bomb-?jt	;”š”­‚·‚éB		06
-		dc.w	?fall-?jt	;—‚¿‚éB		08
-		dc.w	?runaway-?jt	;“¦‚°‚éB		0a
-	?bomb:	;”š”­’†
-	?fall:	;—‚¿‚é
-		moveq	#10,d1		;•‚±‚°ƒGƒbƒOƒ}ƒ“B
+		dc.w	?cutin-?jt	;å³ç«¯ã‹ã‚‰å‡ºã¦ãã‚‹ã€‚	00
+		dc.w	?swing-?jt	;å·¦å³ã«æŒ¯ã‚‹ã€‚		02
+		dc.w	?attack-?jt	;æ”»æ’ƒã™ã‚‹ã€‚		04
+		dc.w	?bomb-?jt	;çˆ†ç™ºã™ã‚‹ã€‚		06
+		dc.w	?fall-?jt	;è½ã¡ã‚‹ã€‚		08
+		dc.w	?runaway-?jt	;é€ƒã’ã‚‹ã€‚		0a
+	?bomb:	;çˆ†ç™ºä¸­
+	?fall:	;è½ã¡ã‚‹
+		moveq	#10,d1		;é»’ã“ã’ã‚¨ãƒƒã‚°ãƒãƒ³ã€‚
 		rts
 	?runaway:
-		moveq	#06,d1		;Š¾‚©‚«ƒGƒbƒOƒ}ƒ“B
+		moveq	#06,d1		;æ±—ã‹ãã‚¨ãƒƒã‚°ãƒãƒ³ã€‚
 		rts
 	?attack:
 		moveq	#00,d0
@@ -530,49 +530,49 @@ bossoyaji:
 		move.w	?a_jt(pc,d0.w),d0
 		jmp	?a_jt(pc,d0.w)
 	?a_jt:
-		dc.w	?atk_fall-?a_jt	;—‚¿‚é
-		dc.w	?atk_wait-?a_jt	;‘Ò‚Â
-		dc.w	?atk_rise-?a_jt	;ã‚ª‚é
-		dc.w	?atk_drop-?a_jt	;—‚Æ‚·
-	?atk_fall:	;—‚¿‚é
-	?atk_rise:	;ã‚ª‚é
-	?atk_drop:	;—‚Æ‚·
+		dc.w	?atk_fall-?a_jt	;è½ã¡ã‚‹
+		dc.w	?atk_wait-?a_jt	;å¾…ã¤
+		dc.w	?atk_rise-?a_jt	;ä¸ŠãŒã‚‹
+		dc.w	?atk_drop-?a_jt	;è½ã¨ã™
+	?atk_fall:	;è½ã¡ã‚‹
+	?atk_rise:	;ä¸ŠãŒã‚‹
+	?atk_drop:	;è½ã¨ã™
 		bra.s	?reguler
-	?atk_wait:	;‘Ò‚Â
-		moveq	#06,d1		;Š¾‚©‚«ƒGƒbƒOƒ}ƒ“B
+	?atk_wait:	;å¾…ã¤
+		moveq	#06,d1		;æ±—ã‹ãã‚¨ãƒƒã‚°ãƒãƒ³ã€‚
 ;		bra.s	?reguler
 	?reguler:
 	?cutin:
 	?swing:
-		tst.b	colino(a1)	;ƒ_ƒ[ƒWƒ“ƒO‚ÌÅ’†‚©HH
+		tst.b	colino(a1)	;ãƒ€ãƒ¡ãƒ¼ã‚¸ãƒ³ã‚°ã®æœ€ä¸­ã‹ï¼Ÿï¼Ÿ
 		bne.s	?pass2
-		moveq	#05,d1		;‚Ñ‚Á‚­‚èƒGƒbƒOƒ}ƒ“B
+		moveq	#05,d1		;ã³ã£ãã‚Šã‚¨ãƒƒã‚°ãƒãƒ³ã€‚
 		rts
 	?pass2:
-		cmpi.b	#word*2,actwk+r_no0	;ƒ\ƒjƒbƒN‚Íƒ_ƒ[ƒW’†‚©H
+		cmpi.b	#word*2,actwk+r_no0	;ã‚½ãƒ‹ãƒƒã‚¯ã¯ãƒ€ãƒ¡ãƒ¼ã‚¸ä¸­ã‹ï¼Ÿ
 		bcs.s	?jump
-		moveq	#04,d1		;Î‚¤ƒGƒbƒOƒ}ƒ“B
+		moveq	#04,d1		;ç¬‘ã†ã‚¨ãƒƒã‚°ãƒãƒ³ã€‚
 	?jump:
 		rts
 
 ;------------------------------------------------------------------------------
 ;
-;	”òs‘D‚ÌƒoƒbƒNƒtƒ@ƒCƒAB
+;	é£›è¡Œèˆ¹ã®ãƒãƒƒã‚¯ãƒ•ã‚¡ã‚¤ã‚¢ã€‚
 ;
 
 bossfire:
 		move.b	#7,mstno(a0)
 		movea.l	actwkadr(a0),a1
-		cmpi.b	#word*5,r_no1(a1)	;“¦‚°‚Ä‹‚éÅ’†‚©H
+		cmpi.b	#word*5,r_no1(a1)	;é€ƒã’ã¦å±…ã‚‹æœ€ä¸­ã‹ï¼Ÿ
 		bne.b	?jump0
 		move.b	#11,mstno(a0)
-		tst.b	actflg(a0)	;“¦‚°‚Ìˆ—B
-*		bpl.w	frameout	;@@V
+		tst.b	actflg(a0)	;é€ƒã’ã®å‡¦ç†ã€‚
+*		bpl.w	frameout	;ã€€ã€€ã€ƒ
 		bpl.b	?frameout
 		bra.s	?jump
 	?jump0:
-		tst.w	xspeed(a1)	;‰¡‚ÉˆÚ“®‚µ‚È‚¢‚Æ‚«‚ÍA
-		beq.b	?jump		;o‚³‚È‚¢B
+		tst.w	xspeed(a1)	;æ¨ªã«ç§»å‹•ã—ãªã„ã¨ãã¯ã€
+		beq.b	?jump		;å‡ºã•ãªã„ã€‚
 		move.b	#08,mstno(a0)
 	?jump:
 		bra.s	parts_sub
@@ -580,80 +580,80 @@ bossfire:
 		jmp	frameout
 ;-------------------------------
 ;
-;	”òs‘D‚Æ‚l‚’DƒGƒbƒOƒ}ƒ“Ej‚ğ“¯’²‚³‚¹‚éB
+;	é£›è¡Œèˆ¹ã¨ï¼­ï½’ï¼ã‚¨ãƒƒã‚°ãƒãƒ³ãƒ»é‡ã‚’åŒèª¿ã•ã›ã‚‹ã€‚
 ;
 
 parts_sub:
-		lea	boss1chg,a1	;‚l‚’DƒGƒbƒOƒ}ƒ“‚ÆƒoƒbƒNƒtƒ@ƒCƒA‚Í
-		jsr	patchg		;ƒpƒ^[ƒ“ƒ`ƒFƒ“ƒW‚ğ‚·‚éB
-		movea.l	actwkadr(a0),a1		;–{‘Ì‚Ìƒ|ƒWƒVƒ‡ƒ“‚ğ‚à‚ç‚¤B
+		lea	boss1chg,a1	;ï¼­ï½’ï¼ã‚¨ãƒƒã‚°ãƒãƒ³ã¨ãƒãƒƒã‚¯ãƒ•ã‚¡ã‚¤ã‚¢ã¯
+		jsr	patchg		;ãƒ‘ã‚¿ãƒ¼ãƒ³ãƒã‚§ãƒ³ã‚¸ã‚’ã™ã‚‹ã€‚
+		movea.l	actwkadr(a0),a1		;æœ¬ä½“ã®ãƒã‚¸ã‚·ãƒ§ãƒ³ã‚’ã‚‚ã‚‰ã†ã€‚
 		move.w	xposi(a1),xposi(a0)	;
 		move.w	yposi(a1),yposi(a0)	;
 parts_sub2:
 		move.b	cddat(a1),cddat(a0)	;
-		moveq	#03,d0		;–{‘Ì‚ÌƒXƒe[ƒ^ƒX‚ğ‚à‚ç‚¤B
+		moveq	#03,d0		;æœ¬ä½“ã®ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã‚’ã‚‚ã‚‰ã†ã€‚
 		and.b	cddat(a0),d0	;
 		andi.b	#$fc,actflg(a0)	;
 		or.b	d0,actflg(a0)	;
 		jmp	actionsub
 ;-------------------------------
 ;
-;	”òs‘D‚ÌjB
-;	UŒ‚‚Ì–{‘Ì	r_no1 == word * 2
-;	~‰º’†	userflag == word * 0
-;	‘Ò‹@’†			   1
-;	ã¸’†			   2
-;	U“®’†			   3
+;	é£›è¡Œèˆ¹ã®é‡ã€‚
+;	æ”»æ’ƒæ™‚ã®æœ¬ä½“	r_no1 == word * 2
+;	é™ä¸‹ä¸­	userflag == word * 0
+;	å¾…æ©Ÿä¸­			   1
+;	ä¸Šæ˜‡ä¸­			   2
+;	æŒ¯å‹•ä¸­			   3
 
 bossneedle:
-		move.l	#boss2pat,patbase(a0)	;ƒXƒvƒ‰ƒCƒg•\¦—pB
+		move.l	#boss2pat,patbase(a0)	;ã‚¹ãƒ—ãƒ©ã‚¤ãƒˆè¡¨ç¤ºç”¨ã€‚
 		move.w	#$246c,sproffset(a0)	;
-		move.b	#05,patno(a0)		;jB
-		movea.l	actwkadr(a0),a1		;–{‘Ì‚Ìó‘ÔB
-		cmpi.b	#word*5,r_no1(a1)	;“¦‚°‚Ä‹‚éÅ’†‚©H
+		move.b	#05,patno(a0)		;é‡ã€‚
+		movea.l	actwkadr(a0),a1		;æœ¬ä½“ã®çŠ¶æ…‹ã€‚
+		cmpi.b	#word*5,r_no1(a1)	;é€ƒã’ã¦å±…ã‚‹æœ€ä¸­ã‹ï¼Ÿ
 		bne.b	?jump0
-		tst.b	actflg(a0)	;“¦‚°‚Ìˆ—B
-		bpl.b	?frameout	;@@V
+		tst.b	actflg(a0)	;é€ƒã’ã®å‡¦ç†ã€‚
+		bpl.b	?frameout	;ã€€ã€€ã€ƒ
 	?jump0:
 		move.w	xposi(a1),xposi(a0)	;
 		move.w	yposi(a1),yposi(a0)	;
 
-		move.w	needle_offset(a0),d0	;–{‘Ì‚©‚ç‚ÌƒIƒtƒZƒbƒgB
-		cmpi.b	#word*2,r_no1(a1)	;UŒ‚’†‚©H
+		move.w	needle_offset(a0),d0	;æœ¬ä½“ã‹ã‚‰ã®ã‚ªãƒ•ã‚»ãƒƒãƒˆã€‚
+		cmpi.b	#word*2,r_no1(a1)	;æ”»æ’ƒä¸­ã‹ï¼Ÿ
 		bne.s	?go_up2
 	?attack:
-		cmpi.b	#word*3,userflag(a1)	;U“®’†‚©H
-		beq.s	?go_up			;U“®’†B
+		cmpi.b	#word*3,userflag(a1)	;æŒ¯å‹•ä¸­ã‹ï¼Ÿ
+		beq.s	?go_up			;æŒ¯å‹•ä¸­ã€‚
 
-		tst.b	userflag(a1)		;~‰º’†‚©H
-		bne.s	?in_out_common		;‚¿‚ª‚¤B
-	?fall:					;~‰º’†B
-		cmpi.w	#$25*4,d0		;o‚«‚Á‚½‚©H
+		tst.b	userflag(a1)		;é™ä¸‹ä¸­ã‹ï¼Ÿ
+		bne.s	?in_out_common		;ã¡ãŒã†ã€‚
+	?fall:					;é™ä¸‹ä¸­ã€‚
+		cmpi.w	#$25*4,d0		;å‡ºãã£ãŸã‹ï¼Ÿ
 		bge.s	?in_out_common
-		addq.w	#07,d0			;‚Ü‚¾o‚·B
+		addq.w	#07,d0			;ã¾ã å‡ºã™ã€‚
 		bra.s	?in_out_common
 	?go_up:
 		tst.w	boss_time(a1)
 		bpl.s	?in_out_common
 	?go_up2:
-		tst.w	d0			;ˆø‚Á‚İ‚«‚Á‚½‚©H
+		tst.w	d0			;å¼•ã£è¾¼ã¿ãã£ãŸã‹ï¼Ÿ
 		ble.s	?in_out_common		;
-		subq.w	#05,d0			;‚Ü‚¾ˆø‚«‚Ş
+		subq.w	#05,d0			;ã¾ã å¼•ãè¾¼ã‚€
 	?in_out_common:
-		move.w	d0,needle_offset(a0)	;VƒIƒtƒZƒbƒgB
+		move.w	d0,needle_offset(a0)	;æ–°ã‚ªãƒ•ã‚»ãƒƒãƒˆã€‚
 		asr.w	#02,d0
-		add.w	d0,yposi(a0)		;“Ë‚«o‚µˆÊ’uB
+		add.w	d0,yposi(a0)		;çªãå‡ºã—ä½ç½®ã€‚
 	?pass0:
 		move.b	#$10/2,sprhsize(a0)	;
 		move.b	#$18/2,sprvsize(a0)	;
-		clr.b	colino(a0)		;ƒRƒŠƒWƒ‡ƒ“ƒf[ƒ^B
-		movea.l	actwkadr(a0),a1		;–{‘Ì‚Ìƒ|ƒWƒVƒ‡ƒ“‚ğ‚à‚ç‚¤B
+		clr.b	colino(a0)		;ã‚³ãƒªã‚¸ãƒ§ãƒ³ãƒ‡ãƒ¼ã‚¿ã€‚
+		movea.l	actwkadr(a0),a1		;æœ¬ä½“ã®ãƒã‚¸ã‚·ãƒ§ãƒ³ã‚’ã‚‚ã‚‰ã†ã€‚
 
 		tst.b	colino(a1)
 		beq.s	?damaging
 		tst.b	userflag+1(a1)
 		bne.s	?damaging
-		move.b	#$84,colino(a0)		;ƒRƒŠƒWƒ‡ƒ“ƒf[ƒ^B
+		move.b	#$84,colino(a0)		;ã‚³ãƒªã‚¸ãƒ§ãƒ³ãƒ‡ãƒ¼ã‚¿ã€‚
 	?damaging:
 
 		bra.w	parts_sub2
@@ -662,7 +662,7 @@ bossneedle:
 
 ;------------------------------------------------------------------------------
 ;
-;	ƒ{ƒX‚ÌƒAƒ^ƒbƒN‚Å•ö‚ê‚éƒuƒƒbƒNB
+;	ãƒœã‚¹ã®ã‚¢ã‚¿ãƒƒã‚¯ã§å´©ã‚Œã‚‹ãƒ–ãƒ­ãƒƒã‚¯ã€‚
 ;
 
 b5blk:
@@ -677,11 +677,11 @@ b5blk:
 
 ;-----------------------------------------------
 ;
-;	ˆê‹C‚É‚P‚OŒÂƒuƒƒbƒN‚ğ’u‚­‚¼I
+;	ä¸€æ°—ã«ï¼‘ï¼å€‹ãƒ–ãƒ­ãƒƒã‚¯ã‚’ç½®ããï¼
 ;
 	b5blk_init:
-		moveq	#00,d4			;ƒuƒƒbƒN‚Ì”Ô†
-		move.w	#screen_l+$10,d5	;¶’[B
+		moveq	#00,d4			;ãƒ–ãƒ­ãƒƒã‚¯ã®ç•ªå·
+		move.w	#screen_l+$10,d5	;å·¦ç«¯ã€‚
 		moveq	#10-1,d6
 		lea	(a0),a1
 		bra.s	?special
@@ -690,38 +690,38 @@ b5blk:
 		bne.s	?no_work_left
 	?special:
 		move.b	#b5blk_act,(a1)		;actno
-		move.l	#b5blk_pat,patbase(a1)	;ƒXƒvƒ‰ƒCƒg•\¦—pB
-		move.w	#$4000,sproffset(a1)	;	V
-		move.b	#af_scra,actflg(a1)	;ƒXƒNƒ[ƒ‹‚Éæ‚éB
-		move.b	#$20/2,sprhsize(a1)	;‰¡‚Ì‘å‚«‚³B
-		move.b	#$20/2,sprvsize(a1)	;c‚Ì‘å‚«‚³B
-		move.b	#03,sprpri(a1)		;ƒXƒvƒ‰ƒCƒgƒvƒ‰ƒCƒIƒŠƒeƒBB
+		move.l	#b5blk_pat,patbase(a1)	;ã‚¹ãƒ—ãƒ©ã‚¤ãƒˆè¡¨ç¤ºç”¨ã€‚
+		move.w	#$4000,sproffset(a1)	;	ã€ƒ
+		move.b	#af_scra,actflg(a1)	;ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã«ä¹—ã‚‹ã€‚
+		move.b	#$20/2,sprhsize(a1)	;æ¨ªã®å¤§ãã•ã€‚
+		move.b	#$20/2,sprvsize(a1)	;ç¸¦ã®å¤§ãã•ã€‚
+		move.b	#03,sprpri(a1)		;ã‚¹ãƒ—ãƒ©ã‚¤ãƒˆãƒ—ãƒ©ã‚¤ã‚ªãƒªãƒ†ã‚£ã€‚
 
-		move.w	d5,xposi(a1)			;‰¡ˆÊ’uB
-		move.w	#floor_hight+$10,yposi(a1)	;cˆÊ’uB
+		move.w	d5,xposi(a1)			;æ¨ªä½ç½®ã€‚
+		move.w	#floor_hight+$10,yposi(a1)	;ç¸¦ä½ç½®ã€‚
 
-		move.w	d4,userflag(a1)		;“ñŒ…g‚¤‚¼I
-		addi.w	#$0101,d4		;‚¾‚©‚ç$0101‚¾B
-		addi.w	#$20,d5			;Ÿ‚Ì“z‚Ìƒ|ƒWƒVƒ‡ƒ“B
-		addq.b	#word,r_no0(a1)		;ƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
+		move.w	d4,userflag(a1)		;äºŒæ¡ä½¿ã†ãï¼
+		addi.w	#$0101,d4		;ã ã‹ã‚‰$0101ã ã€‚
+		addi.w	#$20,d5			;æ¬¡ã®å¥´ã®ãƒã‚¸ã‚·ãƒ§ãƒ³ã€‚
+		addq.b	#word,r_no0(a1)		;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
 		dbra	d6,?loop
 	?no_work_left:
 		rts
 
 ;---------------------------------------
 ;
-;	’Êí‚ÌƒAƒNƒVƒ‡ƒ“‚¾B
-;	‡@ƒvƒŒƒCƒ„[‚ÆƒRƒŠƒWƒ‡ƒ“‚ğ‚Æ‚éB
-;	‡Aƒ{ƒX‚©‚çƒtƒ‰ƒO‚ğó‚¯æ‚Á‚ÄAƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
+;	é€šå¸¸ã®ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã ã€‚
+;	â‘ ãƒ—ãƒ¬ã‚¤ãƒ¤ãƒ¼ã¨ã‚³ãƒªã‚¸ãƒ§ãƒ³ã‚’ã¨ã‚‹ã€‚
+;	â‘¡ãƒœã‚¹ã‹ã‚‰ãƒ•ãƒ©ã‚°ã‚’å—ã‘å–ã£ã¦ã€ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
 ;
 
 	b5blk_move:
 		move.b	userflag+1(a0),d0	;
-		cmp.b	userflag(a0),d0		;ƒ{ƒX‚É‘€ì‚³‚ê‚½‚©H
+		cmp.b	userflag(a0),d0		;ãƒœã‚¹ã«æ“ä½œã•ã‚ŒãŸã‹ï¼Ÿ
 		beq.s	?reguler		;
 		tst.b	d0
 		bmi.s	?follow
-	?make_break:			;•ªŠ„B
+	?make_break:			;åˆ†å‰²ã€‚
 		bsr	break_work
 		bra.s	?exit
 	?follow:
@@ -730,7 +730,7 @@ b5blk:
 		beq.s	?make_break
 		move.w	xposi(a1),xposi(a0)	;
 		move.w	yposi(a1),yposi(a0)	;
-		addi.w	#8*5+4,yposi(a0)		;ƒIƒtƒZƒbƒgB
+		addi.w	#8*5+4,yposi(a0)		;ã‚ªãƒ•ã‚»ãƒƒãƒˆã€‚
 		cmpa.w	a0,a1		;
 		bcs.s	?exit		;
 		move.w	yspeed(a1),d0	;
@@ -739,7 +739,7 @@ b5blk:
 		add.w	d0,yposi(a0)	;
 		bra.s	?exit		;
 	?reguler:
-		move.w	#($20+22)/2,d1		;ƒRƒŠƒWƒ‡ƒ“‚ğ‚Æ‚éB
+		move.w	#($20+22)/2,d1		;ã‚³ãƒªã‚¸ãƒ§ãƒ³ã‚’ã¨ã‚‹ã€‚
 		move.w	#$20/2,d2		;
 		move.w	#$11,d3			;
 		move.w	xposi(a0),d4		;
@@ -749,11 +749,11 @@ b5blk:
 
 ;---------------------------------------
 ;
-;	•ªŠ„‚³‚ê‚½Œã‚ÌƒAƒNƒVƒ‡ƒ“B
+;	åˆ†å‰²ã•ã‚ŒãŸå¾Œã®ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã€‚
 ;
 
 	b5blk_down:
-		tst.b	actflg(a0)	;‰æ–ÊŠO‚Éo‚é‚Ü‚ÅA—‰º‚ğ‘±‚¯‚éB
+		tst.b	actflg(a0)	;ç”»é¢å¤–ã«å‡ºã‚‹ã¾ã§ã€è½ä¸‹ã‚’ç¶šã‘ã‚‹ã€‚
 		bpl.b	?frameout
 		jsr	speedset	;
 		jmp	actionsub	;
@@ -761,7 +761,7 @@ b5blk:
 		jmp	frameout
 ;---------------------------------------
 ;
-;	•ªŠ„‚µ‚ÄƒXƒe[ƒ^ƒX‚ğ‘‚â‚·B
+;	åˆ†å‰²ã—ã¦ã‚¹ãƒ†ãƒ¼ã‚¿ã‚¹ã‚’å¢—ã‚„ã™ã€‚
 ;
 	break_work:
 		lea	b5blkspdtbl(pc),a4	;
@@ -770,7 +770,7 @@ b5blk:
 		moveq	#04-1,d1	;loop_counter
 		moveq	#$0038,d2	;additional Y speed.
 	;?make_original_status:
-		addq.b	#word,r_no0(a0)	;ƒAƒNƒVƒ‡ƒ“‚ği‚ß‚éB
+		addq.b	#word,r_no0(a0)	;ã‚¢ã‚¯ã‚·ãƒ§ãƒ³ã‚’é€²ã‚ã‚‹ã€‚
 		move.b	#$10/2,sprhsize(a0)
 		move.b	#$10/2,sprvsize(a0)
 		lea	(a0),a1
@@ -797,53 +797,53 @@ b5blk:
 		move.w	(a5)+,d3		;
 		add.w	d3,yposi(a1)		;
 		move.b	d4,patno(a1)		;
-		addq.w	#01,d4			;ƒpƒ^[ƒ“ƒiƒ“ƒo[‚ği‚ß‚é
+		addq.w	#01,d4			;ãƒ‘ã‚¿ãƒ¼ãƒ³ãƒŠãƒ³ãƒãƒ¼ã‚’é€²ã‚ã‚‹
 		dbra	d1,?loop
 	?no_work_left:
 		move.w	#$cb,d0			*b9,d0
 		jmp	soundset
 ;---------------------------------------
-;	ƒoƒ‰‚¯‚éƒXƒs[ƒhB		
+;	ãƒãƒ©ã‘ã‚‹ã‚¹ãƒ”ãƒ¼ãƒ‰ã€‚		
 
 b5blkspdtbl:	;  h0    v0    h1    v1    h2    v2   h3     h3
 	dc.w	-$180,-$200,$0180,-$200,-$100,-$100,$0100,-$100
 ;	dc.w	-$200,-$200,$0200,-$200,-$100,-$100,$0100,-$100
 ;---------------------------------------
-;	ƒIƒŠƒWƒiƒ‹‚©‚ç‚ÌƒIƒtƒZƒbƒgB
+;	ã‚ªãƒªã‚¸ãƒŠãƒ«ã‹ã‚‰ã®ã‚ªãƒ•ã‚»ãƒƒãƒˆã€‚
 b5blk_offset:	;  h    v    h    v    h    v    h    v
 	dc.w	00-8,00-8,08+8,08-8,08-8,08+8,08+8,08+8
 
 ;------------------------------------------------------------------------------
 ;
-;	ƒ}ƒbƒv@ƒe[ƒuƒ‹
+;	ãƒãƒƒãƒ—ã€€ãƒ†ãƒ¼ãƒ–ãƒ«
 ;
 
 b5blk_pat:
-	dc.w	b5blk_big-b5blk_pat	;Š®‘S	0
-	dc.w	b5blk_small0-b5blk_pat	;¶ã	1
-	dc.w	b5blk_small1-b5blk_pat	;‰Eã	2
-	dc.w	b5blk_small2-b5blk_pat	;¶‰º	3
-	dc.w	b5blk_small3-b5blk_pat	;‰E‰º	4
+	dc.w	b5blk_big-b5blk_pat	;å®Œå…¨	0
+	dc.w	b5blk_small0-b5blk_pat	;å·¦ä¸Š	1
+	dc.w	b5blk_small1-b5blk_pat	;å³ä¸Š	2
+	dc.w	b5blk_small2-b5blk_pat	;å·¦ä¸‹	3
+	dc.w	b5blk_small3-b5blk_pat	;å³ä¸‹	4
 
 
-b5blk_big:	; BROCK            ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 032
+b5blk_big:	; BROCK            ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$02
 	dc.b	$f0,$0d,$00,$71,$f0
 	dc.b	$00,$0d,$00,$79,$f0
 
-b5blk_small0:	;H16,V16	;¶ã
+b5blk_small0:	;H16,V16	;å·¦ä¸Š
 	dc.b	$01
 	dc.b	$f8,$05,$00,$71,$f8
 
-b5blk_small1:	;H16,V16	;‰Eã
+b5blk_small1:	;H16,V16	;å³ä¸Š
 	dc.b	$01
 	dc.b	$f8,$05,$00,$75,$f8
 
-b5blk_small2:	;H16,V16	;¶‰º
+b5blk_small2:	;H16,V16	;å·¦ä¸‹
 	dc.b	$01
 	dc.b	$f8,$05,$00,$79,$f8
 
-b5blk_small3:	;H16,V16	;‰E‰º
+b5blk_small3:	;H16,V16	;å³ä¸‹
 	dc.b	$01
 	dc.b	$f8,$05,$00,$7d,$f8
 

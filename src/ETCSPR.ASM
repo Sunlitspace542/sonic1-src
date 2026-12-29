@@ -45,7 +45,7 @@ hashirapat:
 	dc.w	hashirasp0-hashirapat
 
 hashirasp0	equ	$
-; HASHIRA          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; HASHIRA          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$09
 
 	dc.b	$80,$0f,$00,$00,$f0
@@ -122,7 +122,7 @@ waterpat:
 	dc.w	watersp5-waterpat
 
 watersp0	equ	$
-; SUIMEN1          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; SUIMEN1          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$03
 
 	dc.b	$f8+5,$0d,$00,$00,$a0
@@ -130,7 +130,7 @@ watersp0	equ	$
 	dc.b	$f8+5,$0d,$00,$00,$20
 
 watersp1	equ	$
-; SUIMEN2          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; SUIMEN2          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$03
 
 	dc.b	$f8+5,$0d,$00,$08,$a0
@@ -138,7 +138,7 @@ watersp1	equ	$
 	dc.b	$f8+5,$0d,$00,$08,$20
 
 watersp2	equ	$
-; SUIMEN3          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; SUIMEN3          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$03
 
 	dc.b	$f8+5,$0d,$08,$00,$a0
@@ -146,7 +146,7 @@ watersp2	equ	$
 	dc.b	$f8+5,$0d,$08,$00,$20
 
 watersp3	equ	$
-; SUIMEN1          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; SUIMEN1          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$06
 
 	dc.b	$f8+5,$0d,$00,$00,$a0
@@ -157,7 +157,7 @@ watersp3	equ	$
 	dc.b	$f8+5,$0d,$00,$00,$40
 
 watersp4	equ	$
-; SUIMEN2          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; SUIMEN2          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$06
 
 	dc.b	$f8+5,$0d,$00,$08,$a0
@@ -168,7 +168,7 @@ watersp4	equ	$
 	dc.b	$f8+5,$0d,$00,$08,$40
 
 watersp5	equ	$
-; SUIMEN3          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; SUIMEN3          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$06
 
 	dc.b	$f8+5,$0d,$08,$00,$a0
@@ -272,14 +272,14 @@ boupat:
 	dc.w	bousp1-boupat
 
 bousp0	equ	$
-; BOU1             ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; BOU1             Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$e0,$03,$00,$00,$fc
 	dc.b	$00,$03,$10,$00,$fc
 
 bousp1	equ	$
-; BOU2             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; BOU2             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$e0,$01,$00,$00,$fc
@@ -352,21 +352,21 @@ benpat:
 	dc.w	bensp2-benpat
 
 bensp0	equ	$
-; BEN1             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+; BEN1             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$e0,$07,$00,$00,$f8
 	dc.b	$00,$07,$10,$00,$f8
 
 bensp1	equ	$
-; BEN2             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BEN2             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$da,$0f,$00,$08,$f8+3
 	dc.b	$06,$0f,$10,$08,$f8+3
 
 bensp2	equ	$
-; BEN3             ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; BEN3             Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$d8,$0d,$00,$18,$00

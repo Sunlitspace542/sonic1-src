@@ -63,7 +63,7 @@ sound:
 	bne	pause_chk		; pause check
 ;------------< delay check >------------;
 	subq.b	#1,rcunt(a6)		; rcunt -1
-	bne.s	?next1			; if rcunt · 0 then end
+	bne.s	?next1			; if rcunt ï½· 0 then end
 	jsr	delcont(pc)		; delay counter check
 ?next1:
 ;-----------< faid out check >----------;
@@ -235,7 +235,7 @@ rythm_end:
 ;	      TIMP DELAY SET		;
 ;---------------------------------------;
 rythm_timp_set:
-	subi.b	#$88,d0			; 88h->0  89h->1  8A->2 ¥¥¥
+	subi.b	#$88,d0			; 88h->0  89h->1  8A->2 ï½¥ï½¥ï½¥
 	move.b	timp_dl_tb(pc,d0.w),d0	; d0 = timp delay data
 	move.b	d0,z80timp_dl_str	; data -> z80 timp delay addr
 	move.b	#$83,z80kyflag		; rythm req no. set
@@ -258,7 +258,7 @@ timp_dl_tb:
 	public	fm_cnt
 fm_cnt:
 	subq.b	#1,lcont(a5)		; length counter -1
-	bne.s	fm_cnt1			; if lcont · 0 then jump
+	bne.s	fm_cnt1			; if lcont ï½· 0 then jump
 fm_cnt0:
 	bclr.b	#_tie,(a5)		; tie flag off
 	jsr	fm_nextd(pc)		; table data get & flag set
@@ -692,7 +692,7 @@ z80_voice_set:
 ; in d7 = key no.
 	public	songscan
 songscan:
-	cmpi.b	#item_sound_no,d7	; if request · item sound no.
+	cmpi.b	#item_sound_no,d7	; if request ï½· item sound no.
 	bne.s	?jump0
 ;=======================================;
 ;	     ITEM SOUND SET		;
@@ -797,7 +797,7 @@ songscan:
 	dbra	d7,?loop_fm
 
 ;--------------< ch6 scan >-------------;
-	cmpi.b	#7,hd_fmch_no(a3)	; if FM channel total · 7
+	cmpi.b	#7,hd_fmch_no(a3)	; if FM channel total ï½· 7
 	bne.s	?pcm_use		; then jump (pcm use)
 
 ;--------------< ch6 = FM >-------------;
@@ -932,7 +932,7 @@ sescan:
 	tst.b	fin_flg(a6)		; if faid in flag on
 	bne	sescan_pass		; then end
 
-	cmpi.b	#$B5,d7			; if se · ring 1
+	cmpi.b	#$B5,d7			; if se ï½· ring 1
 	bne.s	?jump0_2		; then jump
 	tst.b	ring_flg(a6)		; if ring flag on
 	bne.s	?jump0_1		; then jump
@@ -983,7 +983,7 @@ sescan:
 	lea	se_song_tb(pc),a5	; a5 = song channel table
 	movea.l	(a5,d3.w),a5		; song channel off ram
 	bset.b	#_wr,(a5)		; write protect on
-	cmpi.b	#$c0,d4			; if channel · $c0
+	cmpi.b	#$c0,d4			; if channel ï½· $c0
 	bne.s	?header			; then jump
 	move.b	d4,d0			; channel data
 	ori.b	#$1f,d0			; PSG off data
@@ -1170,7 +1170,7 @@ secut:
 ;--------------< key off >--------------;
 	jsr	key_off(pc)		;
 ;----------< channel enable >-----------;
-	cmpi.b	#4,d3			; if channel · 4
+	cmpi.b	#4,d3			; if channel ï½· 4
 	bne.s	?jump1
 	tst.b	back_se_wk(a6)		; if back s.e enable off
 	bpl.s	?jump1
@@ -1199,9 +1199,9 @@ secut:
 	jsr	psg_off(pc)		;
 ;----------< channel enable >-----------;
 	lea	back_se2_wk(a6),a0	; a0 = back s.e2 ram
-	cmpi.b	#$e0,d3			; if channel · $e0
+	cmpi.b	#$e0,d3			; if channel ï½· $e0
 	beq.s	?jump3			; then jump
-	cmpi.b	#$c0,d3			; if channel · $c0
+	cmpi.b	#$c0,d3			; if channel ï½· $c0
 	beq.s	?jump3			; then jump
 	lsr.b	#3,d3			; $80->$10 , $A0->$14 , $C0->$18
 	lea	se_song_tb(pc),a0	; a0 = song channel table
@@ -1210,7 +1210,7 @@ secut:
 ;-------------< flag set >--------------;
 	bclr.b	#_wr,(a0)		; write protect off
 	bset.b	#_null,(a0)		; null flag set
-	cmpi.b	#$e0,chian(a0)		; if channel · $e0 (noise mode)
+	cmpi.b	#$e0,chian(a0)		; if channel ï½· $e0 (noise mode)
 	bne.s	?next			; then jump
 	move.b	ntype(a0),psg68k	; noise mode recover
 ?next:
@@ -1255,7 +1255,7 @@ backcut:
 	bset.b	#_null,(a5)		; song PSG C0ch null set
 	tst.b	(a5)			; if song PSG C0ch enable off
 	bpl.s	?end			; then jump
-	cmpi.b	#$e0,chian(a5)		; if channel · $e0 (noise mode)
+	cmpi.b	#$e0,chian(a5)		; if channel ï½· $e0 (noise mode)
 	bne.s	?end			; then jump
 	move.b	ntype(a5),psg68k	; noise mode write
 ?end:

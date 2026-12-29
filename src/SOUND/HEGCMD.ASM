@@ -394,12 +394,12 @@ voice_set:
 ?end:
 jfenv_end:
 	rts
-vol_flg_tbl:				; ��ر / Ӽޭڰ� � �ް�
+vol_flg_tbl:				; ｷｬﾘｱ / ﾓｼﾞｭﾚｰﾀ ﾉ ﾃﾞｰﾀ
 	DB	08H			;
-	DB	08H			; �� �ޯ� �� ��ر/Ӽޭڰ� � ��ܽ
+	DB	08H			; ｶｸ ﾋﾞｯﾄ ｶﾞ ｷｬﾘｱ/ﾓｼﾞｭﾚｰﾀ ｦ ｱﾗﾜｽ
 	DB	08H			;
-	DB	08H			; Bit=1 �� ��ر
-	DB	0AH			;      0 �� Ӽޭڰ�
+	DB	08H			; Bit=1 ｶﾞ ｷｬﾘｱ
+	DB	0AH			;      0 ｶﾞ ﾓｼﾞｭﾚｰﾀ
 	DB	0EH			;
 	DB	0EH			; Bit0=OP 1 , Bit1=OP 2 ... etc
 	DB	0FH			;
@@ -524,7 +524,7 @@ jend:
 ?fmse:
 	lea	se_song_tb(pc),a0	; a0 = song channel table
 	movea.l	a5,a3			; a5 store
-	cmpi.b	#4,d0			; if channel � 4
+	cmpi.b	#4,d0			; if channel ｷ 4
 	bne.s	?jump_se1		; then jump to set
 	tst.b	back_se_wk(a6)		; if back s.e enable off
 	bpl.s	?jump_se1		; then jump to set
@@ -552,9 +552,9 @@ jend:
 	lea	back_se2_wk(a6),a0	; a0 = back s.e2 ram
 	tst.b	(a0)			; if back s.e2 enable off
 	bpl.s	?jump_se4		; then jump
-	cmpi.b	#$e0,d0			; if channel � $e0
+	cmpi.b	#$e0,d0			; if channel ｷ $e0
 	beq.s	?jump_se5		; then jump
-	cmpi.b	#$c0,d0			; if channel � $c0
+	cmpi.b	#$c0,d0			; if channel ｷ $c0
 	beq.s	?jump_se5		; then jump
 ?jump_se4:
 	lea	se_song_tb(pc),a0	; a0 = song channel table
@@ -563,7 +563,7 @@ jend:
 ?jump_se5:
 	bclr.b	#_wr,(a0)		; write protect bit off
 	bset.b	#_null,(a0)		; null flag set
-	cmpi.b	#$e0,chian(a0)		; if channel � $e0 (noise mode)
+	cmpi.b	#$e0,chian(a0)		; if channel ｷ $e0 (noise mode)
 	bne.s	?jump_se6		; then jump
 	move.b	ntype(a0),psg68k	; noise mode write
 ?jump_se6:

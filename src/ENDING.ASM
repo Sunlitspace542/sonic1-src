@@ -257,7 +257,7 @@ endplwait:
 ?jump:
 	rts
 endplwait2:
-*ƒJƒIƒXƒGƒƒ‰ƒ‹ƒh‚ªŠJ‚«‚«‚Á‚½‚çƒtƒ‰ƒbƒVƒ…ƒAƒEƒg‚·‚é
+*ã‚«ã‚ªã‚¹ã‚¨ãƒ¡ãƒ©ãƒ«ãƒ‰ãŒé–‹ããã£ãŸã‚‰ãƒ•ãƒ©ãƒƒã‚·ãƒ¥ã‚¢ã‚¦ãƒˆã™ã‚‹
 	cmpi.w	#$2000,actwk10+length
 	bne.b	?jump2
 	move.w	#1,gameflag
@@ -266,7 +266,7 @@ endplwait2:
 ?jump2:
 	rts
 endplwait3:
-*ƒtƒ‰ƒbƒVƒ…ƒAƒEƒg‚ªI‚í‚Á‚½‚ç‰æ–Ê‚ğ‘‚«Š·‚¦‚é
+*ãƒ•ãƒ©ãƒƒã‚·ãƒ¥ã‚¢ã‚¦ãƒˆãŒçµ‚ã‚ã£ãŸã‚‰ç”»é¢ã‚’æ›¸ãæ›ãˆã‚‹
 	subq.w	#1,endpl_timer(a0)
 	bne.b	?jump
 	lea	actwk10,a1
@@ -293,7 +293,7 @@ endplmove:
 	lea	endplchg,a1
 	jmp	patchg
 
-*ƒJƒIƒXƒGƒƒ‰ƒ‹ƒh‚ğ‚UŒÂ‚Á‚Ä‚¢‚È‚¢‚Æ‚«
+*ã‚«ã‚ªã‚¹ã‚¨ãƒ¡ãƒ©ãƒ«ãƒ‰ã‚’ï¼–å€‹æŒã£ã¦ã„ãªã„ã¨ã
 endplwait5:
 	subq.w	#1,endpl_timer(a0)
 	bne.b	?jump
@@ -473,44 +473,44 @@ endplpat:
 	dc.w	endplsp6-endplpat
 	dc.w	endplsp7-endplpat
 endplsp0	equ	$
-; E01              ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 040
+; E01              ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 040
 	dc.b	$02
 
 	dc.b	$ec,$0b,$00,$00,$f8
 	dc.b	$0c,$0c,$00,$0c,$f0
 
 endplsp1	equ	$
-; E02              ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 016
+; E02              ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01+2
 
 	dc.b	$fc,$0d,$00,$10,$f0
-; E01              ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 040
+; E01              ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 040
 	dc.b	$ec,$0b,$00,$00,$f8
 	dc.b	$0c,$0c,$00,$0c,$f0
 
 endplsp2	equ	$
-; E03              ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 040
+; E03              ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 040
 	dc.b	$02
 
 	dc.b	$ec,$09,$00,$18,$f8
 	dc.b	$fc,$0e,$00,$1e,$f0
 
 endplsp3	equ	$
-; E04              ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 040
+; E04              ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 040
 	dc.b	$02
 
 	dc.b	$ec,$09,$00,$2a,$f8
 	dc.b	$fc,$0e,$00,$30,$f0
 
 endplsp4	equ	$
-; E05              ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 040
+; E05              ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 040
 	dc.b	$02
 
 	dc.b	$ec,$09,$08,$2a,$f0
 	dc.b	$fc,$0e,$08,$30,$f0
 
 endplsp5	equ	$
-; E06              ‚gƒTƒCƒY 032 ‚uƒTƒCƒY 040
+; E06              ï¼¨ã‚µã‚¤ã‚º 032 ï¼¶ã‚µã‚¤ã‚º 040
 	dc.b	$03
 
 	dc.b	$ec,$06,$00,$3c,$f0
@@ -518,7 +518,7 @@ endplsp5	equ	$
 	dc.b	$04,$0d,$00,$42,$f0
 
 endplsp6	equ	$
-; E07              ‚gƒTƒCƒY 048 ‚uƒTƒCƒY 072
+; E07              ï¼¨ã‚µã‚¤ã‚º 048 ï¼¶ã‚µã‚¤ã‚º 072
 	dc.b	$07
 
 	dc.b	$dc-42,$0c,$00,$4a,$f0+8
@@ -530,7 +530,7 @@ endplsp6	equ	$
 	dc.b	$14-42+$100,$05,$00,$6c,$f0+8
 
 endplsp7	equ	$
-; E08              ‚gƒTƒCƒY 176 ‚uƒTƒCƒY 136
+; E08              ï¼¨ã‚µã‚¤ã‚º 176 ï¼¶ã‚µã‚¤ã‚º 136
 	dc.b	$18
 
 	dc.b	$bc-60,$0f,$00,$70,$d8+32
@@ -568,43 +568,43 @@ edchaospat:
 	dc.w	edchaossp5-edchaospat
 	dc.w	edchaossp6-edchaospat
 edchaossp0	equ	$
-; FH01             ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; FH01             ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$00,$f8
 
 edchaossp1	equ	$
-; H01              ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; H01              ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$04,$f8
 
 edchaossp2	equ	$
-; H04              ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; H04              ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$40,$10,$f8
 
 edchaossp3	equ	$
-; H06              ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; H06              ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$20,$18,$f8
 
 edchaossp4	equ	$
-; H05              ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; H05              ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$40,$14,$f8
 
 edchaossp5	equ	$
-; H02              ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; H02              ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$08,$f8
 
 edchaossp6	equ	$
-; H03              ‚gƒTƒCƒY 016 ‚uƒTƒCƒY 016
+; H03              ï¼¨ã‚µã‚¤ã‚º 016 ï¼¶ã‚µã‚¤ã‚º 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$0c,$f8
@@ -613,7 +613,7 @@ edchaossp6	equ	$
 rogopat:
 	dc.w	rogosp0-rogopat
 rogosp0	equ	$
-; ROGO             ‚gƒTƒCƒY 096 ‚uƒTƒCƒY 032
+; ROGO             ï¼¨ã‚µã‚¤ã‚º 096 ï¼¶ã‚µã‚¤ã‚º 032
 	dc.b	$03
 
 	dc.b	$f0,$0f,$00,$00,$d0

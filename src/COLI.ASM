@@ -23,7 +23,7 @@ pcol:
 	move.b	sprvs(a0),d5
 	subq.b	#3,d5
 	sub.w	d5,d3
-	cmpi.b	#57,patno(a0)		*しゃがみパターン
+	cmpi.b	#57,patno(a0)		*縺励ｃ縺後∩繝代ち繝ｼ繝ｳ
 	bne.b	?jump0
 	addi.w	#12,d3
 	moveq	#10,d5
@@ -120,12 +120,12 @@ pcol:
 	bhi.w	?jump
 ?atari:
 *$00
-*エネミー死ぬし　プレイヤーも死ぬ
+*繧ｨ繝阪Α繝ｼ豁ｻ縺ｬ縺励繝励Ξ繧､繝､繝ｼ繧よｭｻ縺ｬ
 *$80
-*プレイヤーのみ死ぬ
+*繝励Ξ繧､繝､繝ｼ縺ｮ縺ｿ豁ｻ縺ｬ
 *$40
-*アイテム取る
-*リング取る
+*繧｢繧､繝�繝蜿悶ｋ
+*繝ｪ繝ｳ繧ｰ蜿悶ｋ
 	move.b	colino(a1),d1
 	andi.b	#$c0,d1
 	beq.w	pcolnomal

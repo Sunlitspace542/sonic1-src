@@ -320,8 +320,8 @@ gameloop:
 ;	rts				;Origin 1991/06/12
 ;%X
 
-		cmpi.b	#gamemd,gmmode	;@ƒ‚[ƒh‚ª•Ï‚í‚Á‚Ä‚¢‚ê‚ÎA
-		bne.s	?exit		;ƒ‹[ƒv‚Ìƒgƒbƒv‚É‚Í–ß‚ç‚È‚¢
+		cmpi.b	#gamemd,gmmode	;ã€€ãƒ¢ãƒ¼ãƒ‰ãŒå¤‰ã‚ã£ã¦ã„ã‚Œã°ã€
+		bne.s	?exit		;ãƒ«ãƒ¼ãƒ—ã®ãƒˆãƒƒãƒ—ã«ã¯æˆ»ã‚‰ãªã„
 		tst.b	three_timer_flag	;
 		bne.s	?3work			;
 	;?make_edge:

@@ -87,7 +87,7 @@ beltsub:
 *	dc.w	beltsp0-beltpat
 *
 *beltsp0	equ	$
-*; KAGE             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+*; KAGE             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 *	dc.b	$01
 *
 *	dc.b	$f8,$05,$00,$00,$f8

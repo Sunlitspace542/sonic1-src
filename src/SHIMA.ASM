@@ -329,14 +329,14 @@ shimapat:
 	dc.w	shimasp-shimapat
 	dc.w	shimasp2-shimapat
 shimasp	equ	$
-; UKISHIMA         ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 032
+; UKISHIMA         Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f4,$0b,$00,$3c,$e8
 	dc.b	$f4,$0b,$00,$48,$00
 
 shimasp2 equ	$
-; YUKA_A           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; YUKA_A           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$0a
 
 	dc.b	$f4,$0f,$00,$ca,$e0
@@ -356,7 +356,7 @@ shimapat2:
 	dc.w	shimasp4-shimapat2
 
 shimasp3 equ	$
-; UKISHIMA         ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 032
+; UKISHIMA         Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$f4,$0b,$00,$3b,$e0
@@ -365,7 +365,7 @@ shimasp3 equ	$
 	dc.b	$f4,$03,$00,$47,$18
 
 shimasp4 equ	$
-; YUKA_A           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; YUKA_A           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$0a
 
 	dc.b	$f4,$0f,$00,$c5,$e0
@@ -384,7 +384,7 @@ z5daipat:
 	dc.w	z5daisp0-z5daipat
 
 z5daisp0 equ	$
-; Z5DAI01          ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 032
+; Z5DAI01          Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$f4+2,$0b,$00,$49,$e0
@@ -395,7 +395,7 @@ z4daipat:
 	dc.w	z4daisp0-z4daipat
 
 z4daisp0 equ	$
-; UP_DOWN          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; UP_DOWN          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f8,$0f,$00,$21,$e0

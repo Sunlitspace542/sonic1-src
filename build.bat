@@ -267,7 +267,7 @@ del /q ac.hex
 %cf% -zb ac.sym ac.evt
 
 if exist ..\sonic_merged.srec del /q ..\sonic_merged.srec
-if exist ..\sonic.md del \q	..\sonic.md
+if exist ..\sonic.md del /q	..\sonic.md
 %srec_cat% ac.s28 tbl.s28 acttbl.s28 data\data.s28 sound\HEGBNK.s28 sound\HEGVDT.s28 -O ..\sonic_merged.srec
 %srec_cat% ..\sonic_merged.srec -fill 0xFF 0x0 0x80000 -O ..\sonic.md -Binary
 del /q ..\sonic_merged.srec

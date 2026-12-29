@@ -41,8 +41,8 @@ logo:
 	move.w	#$0000,d0
 	bsr.w	mapdevr
 
-*SEGABACK         ÇgÉTÉCÉY 192 ÇuÉTÉCÉY 064
-*SEGA             ÇgÉTÉCÉY 320 ÇuÉTÉCÉY 224
+*SEGABACK         Ôº®„Çµ„Ç§„Ç∫ 192 Ôº∂„Çµ„Ç§„Ç∫ 064
+*SEGA             Ôº®„Çµ„Ç§„Ç∫ 320 Ôº∂„Çµ„Ç§„Ç∫ 224
 	boxset	workram,scrbbase+10*64*2+08*2,24,08
 	boxset	workram+24*8*2,scrabase+00*64*2+00*2,40,28
 	IFTRUE REV_JPN

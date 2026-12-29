@@ -5,5 +5,5 @@
 	"editor.insertSpaces": false,
 	"editor.tabSize": 4,
 	"files.eol": "\r\n",
-	"files.encoding": "shiftjis"
+	"files.encoding": "utf8"
 }

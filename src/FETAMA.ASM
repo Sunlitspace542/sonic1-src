@@ -121,7 +121,7 @@ fetamapat:
 	dc.w	fetamasp2-fetamapat
 
 fetamasp0	equ	$
-; FE_TAMA          ÇgÉTÉCÉY 048 ÇuÉTÉCÉY 048
+; FE_TAMA          Ôº®„Çµ„Ç§„Ç∫ 048 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$05
 
 	dc.b	$e8,$04,$00,$00,$f8
@@ -131,13 +131,13 @@ fetamasp0	equ	$
 	dc.b	$10,$04,$00,$16,$f8
 
 fetamasp1	equ	$
-; WA               ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; WA               Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$20,$f8
 
 fetamasp2	equ	$
-; NEMOTO           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; NEMOTO           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$0d,$00,$18,$f0

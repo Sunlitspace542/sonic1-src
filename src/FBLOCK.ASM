@@ -150,7 +150,7 @@ fblock_mv2:
 fblockpat:
 	dc.w	fblocksp0-fblockpat
 fblocksp0	equ	$
-;                  ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+;                  Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$01,$f0

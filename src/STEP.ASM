@@ -177,7 +177,7 @@ step_up:
 steppat:
 	dc.w	stepsp0-steppat
 stepsp0	equ	$
-; UP_DOWN          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; UP_DOWN          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$21,$f0

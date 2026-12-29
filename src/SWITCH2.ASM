@@ -54,7 +54,7 @@ switch2move:
 	bsr.w	boxcol
 	bne.b	?jump1
 ?jump:
-	tst.b	r_no1(a0)		*èÊÇ¡ÇΩÇ©Ç«Ç§Ç©ÇÃÉ`ÉFÉbÉN
+	tst.b	r_no1(a0)		*‰πó„Å£„Åü„Åã„Å©„ÅÜ„Åã„ÅÆ„ÉÅ„Çß„ÉÉ„ÇØ
 	bne.b	?jump1
 	bclr.b	d3,(a3)
 	bra.b	?jump4
@@ -161,21 +161,21 @@ switch2pat:
 	dc.w	switch2sp1-switch2pat
 
 switch2sp0	equ	$
-; SWICH_1          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; SWICH_1          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$00,$f0
 	dc.b	$f5,$05,$08,$00,$00
 
 switch2sp1	equ	$
-; SWICH_2          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; SWICH_2          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$00,$04,$f0
 	dc.b	$f5,$05,$08,$04,$00
 
 switch2sp2	equ	$
-; S03              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; S03              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f5,$05,$ff,$fc,$f0

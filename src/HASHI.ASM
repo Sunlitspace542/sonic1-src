@@ -433,20 +433,20 @@ hashipat:
 	dc.w	hashisp3-hashipat
 
 hashisp	equ	$
-; HASHI_A          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; HASHI_A          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$00,$f8
 
 hashisp2	equ	$
-; HASHI_B          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; HASHI_B          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$02
 
 	dc.b	$f8,$04,$00,$04,$f0
 	dc.b	$00,$0c,$00,$06,$f0
 
 hashisp3	equ	$
-; HASHI_C          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 008
+; HASHI_C          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$01
 
 	dc.b	$fc,$04,$00,$08,$f8

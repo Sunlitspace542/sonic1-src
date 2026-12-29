@@ -576,7 +576,7 @@ bgsprpat:
 	dc.w	sakai1spr-bgsprpat
 	dc.w	sakai2spr-bgsprpat
 shimasp	equ	$
-; B_SHIMA          ÇgÉTÉCÉY 144 ÇuÉTÉCÉY 088
+; B_SHIMA          Ôº®„Çµ„Ç§„Ç∫ 144 Ôº∂„Çµ„Ç§„Ç∫ 088
 	dc.b	$30
 
 	dc.b	$d4,$04,$60,$01,$c8
@@ -629,13 +629,13 @@ shimasp	equ	$
 	dc.b	$1c,$05,$68,$37,$28
 
 sakai1sp	equ	$
-; SAKAI1           ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; SAKAI1           Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$00,$03,$60,$43,$00
 
 sakai2sp	equ	$
-; SAKAI2           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 064
+; SAKAI2           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$00,$05,$60,$05,$f8
@@ -644,13 +644,13 @@ sakai2sp	equ	$
 	dc.b	$30,$01,$60,$35,$00
 
 sakai1spr	equ	$
-; SAKAI1           ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; SAKAI1           Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$00,$03,$68,$43,$00
 
 sakai2spr	equ	$
-; SAKAI2           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 064
+; SAKAI2           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$04
 
 	dc.b	$00,$05,$68,$05,$00
@@ -672,7 +672,7 @@ sakai2spr	equ	$
 *	dc.w	iwa-bgsprpat
 *
 *kumosp	equ	$
-*; KUMO1            ÇgÉTÉCÉY 088 ÇuÉTÉCÉY 048
+*; KUMO1            Ôº®„Çµ„Ç§„Ç∫ 088 Ôº∂„Çµ„Ç§„Ç∫ 048
 *	dc.b	$05
 *
 *	dc.b	$f0,$0f,$00,$a5,$d4
@@ -682,7 +682,7 @@ sakai2spr	equ	$
 *	dc.b	$10,$00,$00,$d3,$14
 *
 *treesp	equ	$
-*; TREE             ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 048
+*; TREE             Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 048
 *	dc.b	$04
 *
 *	dc.b	$f0,$09,$20,$7d,$f0
@@ -691,31 +691,31 @@ sakai2spr	equ	$
 *	dc.b	$00,$0f,$20,$95,$00
 *
 *boo1	equ	$
-*; BOO              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; BOO              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$00,$00,$20,$d4,$00
 *
 *boo2	equ	$
-*; BOO              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; BOO              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$00,$01,$20,$d4,$00
 *
 *boo22	equ	$
-*; BOO              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; BOO              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$00,$01,$20,$d5,$00
 *
 *boo4	equ	$
-*; BOO              ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 032
+*; BOO              Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 032
 *	dc.b	$01
 *
 *	dc.b	$00,$03,$20,$d4,$00
 *
 *yashi	equ	$
-*; YASHI            ÇgÉTÉCÉY 080 ÇuÉTÉCÉY 080
+*; YASHI            Ôº®„Çµ„Ç§„Ç∫ 080 Ôº∂„Çµ„Ç§„Ç∫ 080
 *	dc.b	$0b
 *
 *	dc.b	$e0,$0f,$20,$01,$d8
@@ -736,7 +736,7 @@ sakai2spr	equ	$
 *	dc.b	$00,$01,$00,$3b,$00
 *
 *iwa	equ	$
-*; IWA              ÇgÉTÉCÉY 080 ÇuÉTÉCÉY 064
+*; IWA              Ôº®„Çµ„Ç§„Ç∫ 080 Ôº∂„Çµ„Ç§„Ç∫ 064
 *	dc.b	$05
 *
 *	dc.b	$e8,$0e,$00,$3d,$e0
@@ -750,7 +750,7 @@ td1991pat:
 	dc.w	td1991sp-td1991pat
 	dc.w	td1991sp2-td1991pat
 td1991sp	equ	$
-; DE               ÇgÉTÉCÉY 128 ÇuÉTÉCÉY 088
+; DE               Ôº®„Çµ„Ç§„Ç∫ 128 Ôº∂„Çµ„Ç§„Ç∫ 088
 	dc.b	$0a
 
 	dc.b	$d4,$0e,$00,$00,$c0+$20
@@ -765,7 +765,7 @@ td1991sp	equ	$
 	dc.b	$14,$0e,$00,$66,$00+$20
 
 td1991sp2	equ	$
-; SEKKIN           ÇgÉTÉCÉY 128 ÇuÉTÉCÉY 088
+; SEKKIN           Ôº®„Çµ„Ç§„Ç∫ 128 Ôº∂„Çµ„Ç§„Ç∫ 088
 	dc.b	$0c
 
 	dc.b	$d4,$0f,$00,$72,$c0+$20

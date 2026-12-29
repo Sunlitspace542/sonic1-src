@@ -648,13 +648,13 @@ golepat:
 	dc.w	golesp1-golepat
 	dc.w	derusp2-derupat
 golesp0	equ	$
-; GOAL_B1          ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+; GOAL_B1          Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$00,$f4
 
 golesp1	equ	$
-; GOAL_B1          ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+; GOAL_B1          Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$09,$f4
@@ -671,26 +671,26 @@ koukapat:
 	dc.w	koukasp3-sphashpat
 sphashsp0	equ	$
 koukasp0	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$00,$f4
 
 sphashsp1	equ	$
 koukasp1	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$08,$00,$f4
 
 koukasp2	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$18,$00,$f4
 
 koukasp3	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$10,$00,$f4
@@ -699,13 +699,13 @@ spuppat:
 	dc.w	spupsp0-spuppat
 	dc.w	spupsp1-spuppat
 spupsp0	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$00,$f4
 
 spupsp1	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$12,$f4
@@ -714,13 +714,13 @@ spdownpat:
 	dc.w	spdownsp0-spdownpat
 	dc.w	spdownsp1-spdownpat
 spdownsp0	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$09,$f4
 
 spdownsp1	equ	$
-;                  ÇgÉTÉCÉY 024 ÇuÉTÉCÉY 024
+;                  Ôº®„Çµ„Ç§„Ç∫ 024 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$01
 
 	dc.b	$f4,$0a,$00,$12,$f4
@@ -737,25 +737,25 @@ hous2pat:
 	dc.w	sphoussp3-hous2pat
 
 sphoussp0	equ	$
-; BH02             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; BH02             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$00,$f8
 
 sphoussp1	equ	$
-; BH03             ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; BH03             Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$04,$f8
 
 sphoussp2	equ	$
-; HOUSEKI          ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; HOUSEKI          Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$08,$f8
 
 sphoussp3	equ	$
-; FBH01            ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 016
+; FBH01            Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$05,$00,$0c,$f8

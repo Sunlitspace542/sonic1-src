@@ -237,7 +237,7 @@ elevmaster:
 elevpat:
 	dc.w	elevsp0-elevpat
 elevsp0	equ	$
-; EL               ÇgÉTÉCÉY 080 ÇuÉTÉCÉY 032
+; EL               Ôº®„Çµ„Ç§„Ç∫ 080 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$f8,$0f,$00,$41,$d8

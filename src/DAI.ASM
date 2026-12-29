@@ -232,20 +232,20 @@ daipat:
 	dc.w	daisp3-daipat
 	dc.w	daisp4-daipat
 daisp0	equ	$
-; BLOCK2           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BLOCK2           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f8,$0f,$00,$08,$f0
 
 daisp1	equ	$
-; BLOCK2           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BLOCK2           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$f8,$0f,$00,$08,$e0
 	dc.b	$f8,$0f,$00,$08,$00
 
 daisp2	equ	$
-; YUKA_A           ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 024
+; YUKA_A           Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$04
 
 	dc.b	$f8,$0c,$20,$00,$e0
@@ -254,7 +254,7 @@ daisp2	equ	$
 	dc.b	$00,$0d,$00,$04,$00
 
 daisp3	equ	$
-; YUKA_G           ÇgÉTÉCÉY 064 ÇuÉTÉCÉY 024
+; YUKA_G           Ôº®„Çµ„Ç§„Ç∫ 064 Ôº∂„Çµ„Ç§„Ç∫ 024
 	dc.b	$04
 
 	dc.b	$f8,$0e,$00,$00,$c0
@@ -263,7 +263,7 @@ daisp3	equ	$
 	dc.b	$f8,$0e,$08,$00,$20
 
 daisp4	equ	$
-; BLOCK2           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; BLOCK2           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$f8,$0f,$00,$08,$d0
@@ -273,7 +273,7 @@ daisp4	equ	$
 udaipat:
 	dc.w	udaisp0-udaipat
 udaisp0	equ	$
-; UGOKUDAI         ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 016
+; UGOKUDAI         Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 016
 	dc.b	$01
 
 	dc.b	$f8,$0d,$00,$00,$f0

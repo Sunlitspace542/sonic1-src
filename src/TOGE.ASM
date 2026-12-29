@@ -58,7 +58,7 @@ togemove:
 	bne.b	?jump
 	move.w	#$28/2,d2
 ?jump0:
-*â°ÇÃÇ∆Ç∞
+*Ê®™„ÅÆ„Å®„Åí
 	move.w	#($20+22)/2,d1
 	move.w	d2,d3
 	addq.w	#1,d3
@@ -70,7 +70,7 @@ togemove:
 	beq.b	?jump1
 	bra.b	?jump2
 ?jump:
-*ècÇÃÇ∆Ç∞
+*Á∏¶„ÅÆ„Å®„Åí
 	moveq	#0,d1
 	move.b	sprhsize(a0),d1
 	addi.w	#22/2,d1
@@ -83,7 +83,7 @@ togemove:
 	tst.w	d4
 	bpl.b	?jump2
 ?jump1:
-*ÉvÉåÉCÉÑÅ[É_ÉÅÅ[ÉW
+*„Éó„É¨„Ç§„É§„Éº„ÉÄ„É°„Éº„Ç∏
 	tst.b	plpower_m		*player power muteki
 	bne.b	?jump2
 	move.l	a0,-(sp)
@@ -179,7 +179,7 @@ togepat:
 	dc.w	togesp5-togepat
 
 togesp0	equ	$
-; TOGE_B           ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; TOGE_B           Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$f0,$03,$00,$04,$ec
@@ -187,7 +187,7 @@ togesp0	equ	$
 	dc.b	$f0,$03,$00,$04,$0c
 
 togesp1	equ	$
-; TOGE_A           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 008
+; TOGE_A           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$03
 
 	dc.b	$ec,$0c,$00,$00,$f0
@@ -195,13 +195,13 @@ togesp1	equ	$
 	dc.b	$0c,$0c,$00,$00,$f0
 
 togesp2	equ	$
-; TOGE_B           ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; TOGE_B           Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$03,$00,$04,$fc
 
 togesp3	equ	$
-; TOGE_B           ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; TOGE_B           Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$f0,$03,$00,$04,$e4
@@ -209,7 +209,7 @@ togesp3	equ	$
 	dc.b	$f0,$03,$00,$04,$14
 
 togesp4	equ	$
-; TOGE_B           ÇgÉTÉCÉY 008 ÇuÉTÉCÉY 032
+; TOGE_B           Ôº®„Çµ„Ç§„Ç∫ 008 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$06
 
 	dc.b	$f0,$03,$00,$04,$c0
@@ -220,7 +220,7 @@ togesp4	equ	$
 	dc.b	$f0,$03,$00,$04,$38
 
 togesp5	equ	$
-; TOGE_A           ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 008
+; TOGE_A           Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 008
 	dc.b	$01
 
 	dc.b	$fc,$0c,$00,$00,$f0

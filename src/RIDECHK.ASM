@@ -250,7 +250,7 @@ atari_y:
 	cmp.w	d2,d1
 *	bcc.w	atari_x
 	bcc.b	?end
-*æ‚Á‚½
+*ä¹—ã£ãŸ
 	tst.w	yspeed(a1)
 	bmi.b	?end
 	sub.w	d3,yposi(a1)

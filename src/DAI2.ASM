@@ -490,13 +490,13 @@ dai2pat:
 	dc.w	dai2sp6-dai2pat
 	dc.w	dai2sp7-dai2pat
 dai2sp0	equ	$
-; Z5DAI02          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; Z5DAI02          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$61,$f0
 
 dai2sp1	equ	$
-; Z5DAI02          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; Z5DAI02          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$e0,$0f,$00,$61,$e0
@@ -505,14 +505,14 @@ dai2sp1	equ	$
 	dc.b	$00,$0f,$00,$61,$00
 
 dai2sp2	equ	$
-; Z5DAI02          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; Z5DAI02          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$02
 
 	dc.b	$e0,$0f,$00,$61,$f0
 	dc.b	$00,$0f,$00,$61,$f0
 
 dai2sp3	equ	$
-; Z5DAI03          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; Z5DAI03          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$e6,$0f,$00,$81,$e0
@@ -521,7 +521,7 @@ dai2sp3	equ	$
 	dc.b	$00,$0f,$00,$81,$00
 
 dai2sp4	equ	$
-; Z5DAI03          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; Z5DAI03          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$03
 
 	dc.b	$d9,$0f,$00,$81,$f0
@@ -529,20 +529,20 @@ dai2sp4	equ	$
 	dc.b	$0d,$0f,$00,$81,$f0
 
 dai2sp5	equ	$
-; UP_DOWN          ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+; UP_DOWN          Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$01
 
 	dc.b	$f0,$0f,$00,$21,$f0
 
 dai2sp6	equ	$
-; TOBIRA           ÇgÉTÉCÉY 016 ÇuÉTÉCÉY 064
+; TOBIRA           Ôº®„Çµ„Ç§„Ç∫ 016 Ôº∂„Çµ„Ç§„Ç∫ 064
 	dc.b	$02
 
 	dc.b	$e0,$07,$00,$00,$f8
 	dc.b	$00,$07,$10,$00,$f8
 
 dai2sp7	equ	$
-;                  ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 032
+;                  Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 032
 	dc.b	$04
 
 	dc.b	$f0,$0f,$00,$22,$c0

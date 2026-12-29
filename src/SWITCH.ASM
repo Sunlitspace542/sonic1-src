@@ -84,7 +84,7 @@ switchpat:
 	dc.w	switchsp0-switchpat
 
 switchsp0	equ	$
-; SWICH            ÇgÉTÉCÉY 032 ÇuÉTÉCÉY 048
+; SWICH            Ôº®„Çµ„Ç§„Ç∫ 032 Ôº∂„Çµ„Ç§„Ç∫ 048
 	dc.b	$04
 
 	dc.b	$e8,$07,$00,$54,$f0

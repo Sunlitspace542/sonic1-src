@@ -204,7 +204,7 @@ zone23chk:
 		bsr.w	actwkchk
 		bne.b	?worknai		;z=0:ok	z=1:no
 		move.b	#boss2_act,actno(a1)
-;		move.w	#$1e24,xposi(a1)	;boss2.asm‚ÅƒZƒbƒgB
+;		move.w	#$1e24,xposi(a1)	;boss2.asmã§ã‚»ãƒƒãƒˆã€‚
 ;		move.w	#$05a0,yposi(a1)
 	?worknai:
 		move.w	#$8c,d0			; boss bgm set
@@ -404,7 +404,7 @@ zone43chk:
 		dc.w	zone43chk2-zone43tbl
 ;------------------------------------------------------
 	zone43chk0:
-		cmpi.w	#$1e70,scra_h_posit	;cƒXƒNƒ[ƒ‹‚ÌƒŠƒ~ƒbƒgB
+		cmpi.w	#$1e70,scra_h_posit	;ç¸¦ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã®ãƒªãƒŸãƒƒãƒˆã€‚
 		bcs.b	?exit			;
 		move.w	#$0210,scralim_n_down	;
 		addq.b	#word,zone_flag		;
@@ -412,7 +412,7 @@ zone43chk:
 		rts				;
 
 	zone43chk1:
-		cmpi.w	#$2000,scra_h_posit	;ƒ{ƒX‚ğo‚µ‚Ä‚à‚¢‚¢‚©H
+		cmpi.w	#$2000,scra_h_posit	;ãƒœã‚¹ã‚’å‡ºã—ã¦ã‚‚ã„ã„ã‹ï¼Ÿ
 		bcs.b	?exit			;
 		bsr.w	actwkchk
 		bne.b	?worknai		;z=0:ok	z=1:no
@@ -529,12 +529,12 @@ zone6chk:
 		move.w	?jt(pc,d0.w),d0
 		jmp	?jt(pc,d0.w)
 	?jt:
-		dc.w	zone62chk_0-?jt	;‚uƒXƒNƒ[ƒ‹‚ğŒÅ’èB
-		dc.w	zone62chk_1-?jt	;•ö‚ê‚é°‚ğƒZƒbƒgB
-		dc.w	zone62chk_2-?jt	;ƒ{ƒX‚ğƒZƒbƒgB
-		dc.w	zone62chk_3-?jt	;‚gƒXƒNƒ[ƒ‹‚ğ~‚ß‚éB
+		dc.w	zone62chk_0-?jt	;ï¼¶ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã‚’å›ºå®šã€‚
+		dc.w	zone62chk_1-?jt	;å´©ã‚Œã‚‹åºŠã‚’ã‚»ãƒƒãƒˆã€‚
+		dc.w	zone62chk_2-?jt	;ãƒœã‚¹ã‚’ã‚»ãƒƒãƒˆã€‚
+		dc.w	zone62chk_3-?jt	;ï¼¨ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã‚’æ­¢ã‚ã‚‹ã€‚
 ;-------------------------------
-	zone62chk_0:	;‚uƒXƒNƒ[ƒ‹‚ğŒÅ’èB
+	zone62chk_0:	;ï¼¶ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã‚’å›ºå®šã€‚
 		move.w	#$800,scralim_n_down
 		cmpi.w	#$1800,scra_h_posit
 		bcs.b	?exit
@@ -545,7 +545,7 @@ zone6chk:
 	?exit:
 		rts
 ;-------------------------------
-	zone62chk_1:	;•ö‚ê‚é°‚ğƒZƒbƒgB
+	zone62chk_1:	;å´©ã‚Œã‚‹åºŠã‚’ã‚»ãƒƒãƒˆã€‚
 		cmpi.w	#$1eb0,scra_h_posit	
 		bcs.s	?exit			
 		bsr.w	actwkchk		
@@ -557,7 +557,7 @@ zone6chk:
 	?exit:
 		rts
 ;-------------------------------
-	zone62chk_2:	;ƒ{ƒX‚ğƒZƒbƒgB
+	zone62chk_2:	;ãƒœã‚¹ã‚’ã‚»ãƒƒãƒˆã€‚
 		cmpi.w	#$1f60,scra_h_posit	
 		bcs.s	?exit			
 		bsr.w	actwkchk
@@ -571,7 +571,7 @@ zone6chk:
 	?exit:
 		bra.s	cannot_back		
 ;-------------------------------
-	zone62chk_3:	;ƒXƒNƒ[ƒ‹‚Ìƒ^ƒK‚ğŠO‚·B
+	zone62chk_3:	;ã‚¹ã‚¯ãƒ­ãƒ¼ãƒ«ã®ã‚¿ã‚¬ã‚’å¤–ã™ã€‚
 		cmpi.w	#$2050,scra_h_posit	
 		bcs.s	cannot_back
 		rts
@@ -592,7 +592,7 @@ zone6chk:
 		dc.w	zone63chk_3-?jt	;
 		dc.w	zone63chk_4-?jt	;
 ;-------------------------------
-	zone63chk_0:		;–ß‚ê‚È‚­‚·‚éB
+	zone63chk_0:		;æˆ»ã‚Œãªãã™ã‚‹ã€‚
 		cmpi.w	#$2148,scra_h_posit
 		bcs.s	?exit
 
