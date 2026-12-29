@@ -1,0 +1,18 @@
+{
+	// Sonic 1 VSCode Build Tasks
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Assemble ROM",
+			"type": "shell",
+			"command": "make",
+			"windows": {
+				"command": "build.bat"
+			},
+			"group": {
+				"kind":"build",
+				"isDefault": true
+			}
+		}
+	]
+}

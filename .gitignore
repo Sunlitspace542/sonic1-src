@@ -1,0 +1,7 @@
+*.obj
+*.evt
+*.equ
+*.sym
+*.s28
+*.lst
+sonic.md
