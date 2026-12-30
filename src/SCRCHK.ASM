@@ -80,6 +80,11 @@ zone1tbl:
 	dc.w	zone13chk-zone1tbl
 ;------------------------------------------------------
 zone11chk:
+	IFTRUE	FIX_BUGS
+	; Prevent the title screen from using GHZ1's DLE logic
+	cmpi.b	#$04,(gmmode).w	; Is this the title screen?
+	beq.s	?end			; If so, get out of here
+	ENDIF
 	move.w	#$300,scralim_n_down
 	cmpi.w	#$1780,scra_h_posit
 	bcs.b	?end

@@ -116,7 +116,9 @@ ringmove:
 *	move.b	d1,patno(a0)
 *?jump:
 	move.b	sys_patno2,patno(a0)
+	IFNTRUE	FIX_BUGS
 	bsr.w	actionsub
+	ENDIF
 	move.w	xposi_m(a0),d0
 	andi.w	#$ff80,d0
 	move.w	scra_h_posit,d1
@@ -125,6 +127,9 @@ ringmove:
 	sub.w	d1,d0
 	cmpi.w	#$280,d0
 	bhi.b	ringerase
+	IFTRUE	FIX_BUGS
+	bsr.w	actionsub	;SUNLITFIX don't display ring before delete
+	ENDIF
 	rts
 ringget:
 	addq.b	#word,r_no0(a0)
@@ -266,7 +271,11 @@ flyringmove:
 	move.w	scralim_down,d0
 	addi.w	#$00e0,d0
 	cmp.w	yposi(a0),d0
+	IFTRUE	FIX_BUGS
+	blt.s	flyringerase	;SUNLITFIX accidental delete of rings at top of screen
+	ELSE
 	bcs.b	flyringerase
+	ENDIF
 	bra.w	actionsub
 flyringget:
 	addq.b	#word,r_no0(a0)

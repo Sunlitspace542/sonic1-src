@@ -71,7 +71,11 @@ btenfoutchk:
 ?frameout:
 	jmp	frameout
 btentbl:
+	IFNTRUE	FIX_BUGS
 	dc.w	0,10000/10,1000/10,10/10
+	ELSE
+	dc.w	0,10000/10,1000/10,10 ;SUNLITFIX wrong bonus points
+	ENDIF
 btenmove:
 	subq.w	#1,btentimer(a0)
 	bmi.b	?frameout

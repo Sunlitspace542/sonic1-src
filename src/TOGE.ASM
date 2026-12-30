@@ -86,6 +86,11 @@ togemove:
 *プレイヤーダメージ
 	tst.b	plpower_m		*player power muteki
 	bne.b	?jump2
+	IFTRUE	FIX_BUGS
+; SUNLITFIX spike bug
+	tst.w	(playerwk+$30).w ; is Sonic flashing after being hurt? (+$30 is nocolitimer)
+	bne.s	?jump2 ; if so, skip getting hurt
+	ENDIF
 	move.l	a0,-(sp)
 	movea.l	a0,a2
 	lea	playerwk,a0

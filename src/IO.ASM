@@ -685,7 +685,9 @@ divdevcnt:
 	adda.w	#10,a3
 ?10:
 	andi.w	#$7fff,d2
-	move.w	d2,bitdevcnt
+	IFNTRUE FIX_BUGS
+	move.w	d2,bitdevcnt ;SUNLITFIX PLC race condition
+	ENDIF
 	bsr.w	setupinterptab
 	move.b	(a0)+,d5
 	asl.w	#8,d5
@@ -699,6 +701,9 @@ divdevcnt:
 	move.l	d0,bitdev_d2
 	move.l	d5,bitdev_d5
 	move.l	d6,bitdev_d6
+	IFTRUE	FIX_BUGS
+	move.w	d2,bitdevcnt ;SUNLITFIX PLC race condition
+	ENDIF
 ?end:
 	rts
 

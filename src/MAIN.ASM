@@ -113,15 +113,15 @@ mainloop:
 	jsr	gmtbl(pc,d0.w)
 	bra.b	mainloop
 gmtbl:
-	bra.w	logo
-	bra.w	adva
+	bra.w	logo		;$00
+	bra.w	adva		;$04
 *	bra.w	demo
-	bra.w	game
-	bra.w	game
-	bra.w	spgame
-	bra.w	continue
-	bra.w	ending
-	bra.w	enddemo
+	bra.w	game		;$08
+	bra.w	game		;$0C
+	bra.w	spgame		;$10
+	bra.w	continue	;$14
+	bra.w	ending		;$18
+	bra.w	enddemo		;$1C
 demo:
 	rts
 ;------------------------------------------------------------------------------

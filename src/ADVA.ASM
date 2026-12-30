@@ -115,7 +115,11 @@ adva:
 	lea	titlemap,a0
 	move.w	#$0000,d0
 	bsr.w	mapdevr
+	IFNTRUE	FIX_BUGS
 	boxset	workram,scrabase+04*64*2+03*2,34,22
+	ELSE
+	boxset	workram,scrabase+518+2,34,22	; SUNLITFIX title logo centering part 4
+	ENDIF
 
 	svram	$000*$20
 	lea	enkeicg,a0
@@ -131,7 +135,11 @@ adva:
 
 	move.w	#$178,waittimer		; 6.26 sec
 
+	IFNTRUE	FIX_BUGS
 	memclr	actwk02,$20/4-1
+	ELSE
+	memclr	actwk02,$40/4-1	;SUNLITFIX missing PRESS START BUTTON
+	ENDIF
 	move.b	#advasp0_act,actwk01
 	move.b	#advasp1_act,actwk02
 	IFTRUE REV_JPN

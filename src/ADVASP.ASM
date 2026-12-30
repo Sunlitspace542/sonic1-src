@@ -20,7 +20,11 @@ advasp00_move_tbl:
 	dc.w	advasp00erase-advasp00_move_tbl
 advasp00init:
 	addq.b	#word,r_no0(a0)
+	IFNTRUE	FIX_BUGS
 	move.w	#$0f0,hposi(a0)
+	ELSE
+	move.w	#$0f8,hposi(a0)	; SUNLITFIX title logo centering part 1
+	ENDIF
 	move.w	#$096+09*8,vposi(a0)
 	move.l	#sonicsppat,patbase(a0)
 	move.w	#$2300,sproffset(a0)
@@ -62,7 +66,11 @@ advasp1_move_tbl:
 	dc.w	advasp1move2-advasp1_move_tbl
 advasp1init:
 	addq.b	#word,r_no0(a0)
+	IFNTRUE	FIX_BUGS
 	move.w	#$0d0,hposi(a0)
+	ELSE
+	move.w	#$0d8,hposi(a0)	; SUNLITFIX title logo centering part 2
+	ENDIF
 	move.w	#$130,vposi(a0)
 	move.l	#advasppat,patbase(a0)
 	move.w	#$0200,sproffset(a0)
@@ -72,7 +80,11 @@ advasp1init:
 	cmpi.b	#3,patno(a0)
 	bne.b	advasp1move2
 	move.w	#$2510,sproffset(a0)
+	IFNTRUE	FIX_BUGS
 	move.w	#$170,hposi(a0)
+	ELSE
+	move.w	#$178,hposi(a0)	; SUNLITFIX title logo centering part 3
+	ENDIF
 	move.w	#$0f8,vposi(a0)
 advasp1move2:
 	rts

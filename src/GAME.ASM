@@ -831,12 +831,16 @@ replay:
 	move.b	(a1),d0
 	lea	swdata1,a0
 	move.b	d0,d1
+	IFNTRUE	FIX_BUGS
 	IFTRUE REV_JPN
 *	move.b	(a0),d2			; switch data read (old)
 	moveq	#0,d2
 	else
 	move.b	(a0),d2			; switch data read (old)
 	endif
+	ELSE	;SUNLITFIX incorrect demo playback button behavior
+	move.b	swdata-swdata2(a0),d2
+	ENDIF
 	eor.b	d2,d0
 	move.b	d1,(a0)+		; switch data set
 	and.b	d1,d0

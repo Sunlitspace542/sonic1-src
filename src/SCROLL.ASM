@@ -30,6 +30,9 @@ scr_set:
 	move.b	d0,scr_timer
 	move.b	d0,zone_flag
 	move.w	stageno,d0
+	IFTRUE	FIX_BUGS ; Fix title screen not always scrolling after a game over
+	move.b	d0,(scroll_start).w
+	ENDIF
 ;0000_0111
 ;0000_0001
 	lsl.b	#6,d0
@@ -128,6 +131,18 @@ playposiset:
 	move.w	playerwk+yposi,d0
 	bra.b	?jump2
 ?jump:
+	IFTRUE	FIX_BUGS
+	; Fix title screen position to specific position to avoid
+	; conflicts when GHZ1's start location gets changed.
+	cmpi.b	#$04,(gmmode).w			; is this the title screen?
+	bne.s	?getStartLocEntry		; if not, branch
+	move.w	#$0050,d1				; X coordinate (this also dictates the little delay before the title screen starts scrolling)
+	move.w	#$03B0,d0				; Y coordinate
+	move.w	d1,(playerwk+xposi).w	; set X coordinate
+	move.w	d0,(playerwk+yposi).w	; set Y coordinate
+	bra.s	?jump2					; skip normal Sonic's start location logic
+	ENDIF
+?getStartLocEntry:
 	move.w	stageno,d0
 	lsl.b	#6,d0
 	lsr.w	#4,d0

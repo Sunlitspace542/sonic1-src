@@ -29,6 +29,15 @@ score_init:
 	move.b	#af_nomal,actflg(a0)
 	move.b	#0,sprpri(a0)
 score_move:
+	IFTRUE	FIX_BUGS			; SUNLITFIX collecting ring when time running out resets blinking
+	moveq	#0,d0				; use all-yellow frame by default
+	btst	#3,(gametimer+1).w	; flash every 8 frames
+	bne.s	?jump2				; branch on other frames
+	tst.w	(plring).w			; do you have any rings?
+	bne.s	?norings			; if so, branch
+	addq.w	#1,d0				; make ring counter flash red
+?norings
+	ELSE
 	tst.w	plring
 	beq.b	?jump
 	clr.b	patno(a0)
@@ -38,6 +47,7 @@ score_move:
 	btst.b	#3,gametimer+1
 	bne.b	?jump2
 	addq.w	#1,d0
+	ENDIF
 	cmpi.b	#$09,pltime+1
 	bne.b	?jump2
 	addq.w	#2,d0
