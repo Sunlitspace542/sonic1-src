@@ -6,7 +6,7 @@ cls
 set "VER=JPN"
 
 :: build tools
-set az80="..\..\..\bin\az80.exe"
+set az80="..\bin\az80.exe"
 set lze="..\..\..\bin\kosinski_compress_asm.exe"
 set x68k="..\bin\x68k.exe"
 set l68k="..\bin\l68k.exe"
@@ -18,7 +18,7 @@ set cf="..\bin\cf.exe"
 cd SRC\SOUND\PCM
 
 echo "Now assemble... [ HEGDR.SRC ]"
-%az80% HEGDR.SRC -l HEGDR.LST -o HEGDR.hex
+..\..\%az80% HEGDR.SRC -l HEGDR.LST -o HEGDR.hex
 echo "Now compress... [ HEGDR.TBL ]"
 ..\..\%srec_cat% HEGDR.hex -intel -o HEGDR.bin -binary
 %lze% HEGDR.bin HEGDR.TBL
@@ -147,6 +147,12 @@ del /q data.hex
 :: Directory is now SRC\
 cd ..
 
+:: Assemble z80 portion of ICD_BLK4.PRG and convert to DC.B statements with cf to include inside ICD_BLK4.PRG
+%az80% ICD_BLK4_Z80.PRG -l ICD_BLK4_Z80.lst -O ICD_BLK4_Z80.hex
+%cf% -D ICD_BLK4_Z80.hex ICD_BLK4_Z80.TBL
+del /q ICD_BLK4_Z80.hex
+
+:: Assemble main game program
 echo "Now assemble... [ AC.s28 ]"
 %x68k% -q main.ASM
 %x68k% -q int.ASM
