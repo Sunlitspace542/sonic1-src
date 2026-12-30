@@ -109,31 +109,7 @@ dma_fill_data:
 	dl	$40000080		;dma fill(VDP_VRAM clear)
 
 z80_prg:
-	DB	$AF			;XOR	A
-	DB	$01,$D9,$1F		;LD	BC,1FD9H
-	DB	$11,$27,$00		;LD	DE,0027H
-	DB	$21,$26,$00		;LD	HL,0026H
-	DB	$F9			;LD	SP,HL
-	DB	$77			;LD	(HL),A
-	DB	$ED,$B0			;LDIR
-	DB	$DD,$E1			;POP	IX
-	DB	$FD,$E1			;POP	IY
-	DB	$ED,$47			;LD	I,A
-	DB	$ED,$4F			;LD	R,A
-	DB	$D1			;POP	DE
-	DB	$E1			;POP	HL
-	DB	$F1			;POP	AF
-	DB	$08			;EX	AF,AF'
-	DB	$D9			;EXX
-	DB	$C1			;POP	BC
-	DB	$D1			;POP	DE
-	DB	$E1			;POP	HL
-	DB	$F1			;POP	AF
-	DB	$F9			;LD	SP,HL
-	DB	$F3			;DI
-	DB	$ED,$56			;IM1
-	DB	$36,$E9			;LD	(HL),$E9='JP (HL)'
-	DB	$E9			;JP	(HL)
+	include ICD_BLK4_Z80.TBL	; z80 portion assembled separately and included here
 new_reg_data:
 	dl	$81048f02		;VDP REG#1=04,#15=02
 clr_col_data:

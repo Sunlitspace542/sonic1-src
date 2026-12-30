@@ -522,8 +522,8 @@ static int convert_hex_records(FILE *input, FILE *output,
     writer.output = output;
     writer.mode = mode;
     writer.column = 0;
-    if (mode == CONVERT_HEX_ASM && fputs("label:\n", output) == EOF)
-        return 0;
+//    if (mode == CONVERT_HEX_ASM && fputs("label:\n", output) == EOF)  // sunlit remove 2026.12.30 so output of -D can be used as-is without duplicate labels
+//        return 0;
 
     for (;;) {
         char *start;
