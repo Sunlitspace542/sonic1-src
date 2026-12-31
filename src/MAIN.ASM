@@ -6,10 +6,15 @@
 
 	.extern	logo,adva,game,spgame,continue,ending,enddemo
 	.extern	vdpinit,v_int,h_int,ioinit,soundinit
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	.public start
 	else
 	.public start,cs_error
+	endif
+
+	IFTRUE	(REVISION=2)
+	.public Rev02_SpikeBugFix
+	.extern	Rev02_SpikeBugFix_Return ; import from TOGE.ASM
 	endif
 
 cs_endadr	equ	$1a4
@@ -28,7 +33,20 @@ cs_startadr	equ	$200
 
 	dc.l	nouse_int,nouse_int,nouse_int,h_int,nouse_int,v_int,nouse_int
 	blkl	16,trap
+	IFNTRUE	(REVISION=2)
 	blkl	16,error
+	ELSE
+	blkl	8,error
+Rev02_SpikeBugFix:
+	; Relocated code from TOGE.ASM, label togemove, sublabel ?jump1.
+	move.l	yposi(a0),d3				; get Sonic's Y-position (with subpixels)
+	move.w	yspeed(a0),d0				; get Sonic's Y-velocity
+	ext.l	d0							; extend velocity to longword
+	asl.l	#8,d0						; shift velocity to upper word (16.16 fixed point)
+	jmp	(Rev02_SpikeBugFix_Return).l	; return to main spikes logic
+	dc.w	error
+	blkl	3,error
+	ENDIF
 ;------------------------------------------------------------------------------
 	dc.b	'SEGA MEGA DRIVE '	;100
 	dc.b	'(C)SEGA 1991.APR'	;110
@@ -39,12 +57,20 @@ cs_startadr	equ	$200
 	dc.b	'        HEDGEHOG'	;160
 	dc.b	'                '	;170
 	IFTRUE CONTEST
+;Contest version (modified REV00)
 ;for Event
 	dc.b	'GM 00001009-00',$8e,$f3	;180 good number & check sum
 	else
-	IFTRUE REV_JPN
-	dc.b	'GM 00004049-01',$af,$c7	;180 good number & check sum
+	IFNZ REVISION
+	IFTRUE	(REVISION=2)
+;REVXB (Sonic Mega Collection)
+	dc.b	'GM 00004049-01',$2f,$9c	;180 good number & check sum
 	else
+;REV01 (JPN)
+	dc.b	'GM 00004049-01',$af,$c7	;180 good number & check sum
+	endif
+	else
+;REV00 (USA)
 	dc.b	'GM 00001009-00',$26,$4a	;180 good number & check sum
 	endif
 	endif

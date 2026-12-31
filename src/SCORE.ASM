@@ -5,7 +5,7 @@
 	list	on
 
 	.public	scoreup,scoreset,score,scoreinit,contwrt
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	.extern	actionsub,ascii,playdieset,bgmset
 	else
 	.extern	actionsub,ascii,playdieset
@@ -141,25 +141,25 @@ scoresp3:
 
 scoreup:
 	move.b	#1,plscore_f
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	lea	hiscore,a2
 	endif
 	lea	plscore,a3
 	add.l	d0,(a3)		;score
 	move.l	#999999,d1
 	cmp.l	(a3),d1		;score
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bhi.b	?jump
 	else
 	bhi	?jump
 	endif
 	move.l	d1,(a3)		;score
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	move.l	d1,(a2)
 	endif
 ?jump:
 	move.l	(a3),d0		;score
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	cmp.l	extrascore,d0
 	bcs.b	?jump0
 	addi.l	#5000,extrascore
@@ -339,7 +339,7 @@ posiwrt:
 *	move.w	actwk00+xspeed,d1
 	swap	d1
 	move.w	actwk00+xposi,d1
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.w	scrb_h_posit,d1
 	endif
 *	move.w	scralim_down,d1
@@ -349,7 +349,7 @@ posiwrt:
 *	move.w	actwk00+yspeed,d1
 	swap	d1
 	move.w	actwk00+yposi,d1
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.w	scrb_v_posit,d1
 	endif
 *	move.w	scralim_n_down,d1

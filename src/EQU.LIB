@@ -721,7 +721,7 @@ mizuflag	equ	ramf7+$ca	;1:
 sekichyuflag	equ	ramf7+$cb	;1:
 plautoflag	equ	ramf7+$cc	;1:
 specflag	equ	ramf7+$cd	;1:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 dai2rmvflag	equ	ramf7+$ce	;1:
 	endif
 
@@ -730,7 +730,7 @@ timebonus	equ	ramf7+$d2	;2: time bonus
 ringbonus	equ	ramf7+$d4	;2: ring bonus
 bonus_f		equ	ramf7+$d6	;1: bonus flag
 edplayflag	equ	ramf7+$d7	;1: ending player controle flag
-	IFTRUE REV_JPN
+	IFNZ REVISION
 waterdirec	equ	ramf7+$d8	;2:
 	endif
 
@@ -889,7 +889,7 @@ advatimer	equ	ramff+$80	;2: adva timer
 advacnt		equ	ramff+$82	;2: adva counter
 soundcnt	equ	ramff+$84	;2: sound counter
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *hiscore	equ	ramff+$c0	;4: high score
 extrascore	equ	ramff+$c0	;4: extra score
 	else

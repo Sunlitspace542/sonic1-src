@@ -330,7 +330,7 @@ boss2move:
 ;		subi.w	#34,xposi(a1)
 		move.w	#$82,d0
 		jsr	bgmset
-	IFTRUE REV_JPN
+	IFNZ REVISION
 		clr.b	bossstart
 	endif
 		bset.b	#cd_right,cddat(a0)	;右を向く。

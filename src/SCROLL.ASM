@@ -9,7 +9,7 @@
 ;-------------------------------------------------------
 
 	.extern	bitdev,bitdevr,colorset,colorset2,soundset,boxwrt,bgmset
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	.extern	alldevset,divdevset,divdevset2,playload,awasintbl
 	else
 	.extern	alldevset,divdevset,divdevset2,playload
@@ -187,12 +187,12 @@ playposiset:
 	move.b	stageno,d0
 	lsl.b	#2,d0
 	move.l	playmapnotbl(pc,d0.w),loopmapno
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	rts
 *	bra.w	hscrollset
 	endif
 
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	bra.w	hscrollset
 
 	endif
@@ -214,7 +214,7 @@ playmapnotbl:
 	dc.b	$7f,$7f,$7f,$7f
 	dc.b	$7f,$7f,$7f,$7f
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	comment				@
 *hscrollset:
 *	moveq	#0,d0
@@ -278,7 +278,7 @@ scrbinittbl:
 	dc.w	zone7init-scrbinittbl
 ;------------------------------------------------------------------------------
 zone1init:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	clr.l	scrb_h_posit
 	clr.l	scrb_v_posit
 	clr.l	scrc_v_posit
@@ -294,7 +294,7 @@ zone1init:
 	endif
 zone2init:
 	asr.l	#1,d0
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 *	addi.w	#$c0,d0
 	endif
 	move.w	d0,scrb_v_posit
@@ -305,7 +305,7 @@ zone4init:
 	asr.l	#1,d0
 	addi.w	#$c0,d0
 	move.w	d0,scrb_v_posit
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	clr.l	scrb_h_posit
 	endif
 	rts
@@ -315,20 +315,20 @@ zone5init:
 	asl.l	#1,d0		*32
 	add.l	d2,d0
 	asr.l	#8,d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	andi.w	#$fffe,d0
 *	addq.w	#2,d0
 	addq.w	#1,d0
 	endif
 	move.w	d0,scrb_v_posit
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	clr.l	scrb_h_posit
 	else
 	move.w	d0,scrc_v_posit
 	endif
 	rts
 zone6init:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	andi.w	#$7f8,d0
 	asr.w	#3,d0
 	addq.w	#1,d0
@@ -342,7 +342,7 @@ zone6init:
 	move.w	d0,scrb_v_posit
 	rts
 zone7init:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	scra_h_posit,d0
 	asr.w	#1,d0
 	move.w	d0,scrb_h_posit
@@ -365,7 +365,7 @@ zone7init:
 	move.w	#$001e,scrc_v_posit
 	endif
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 **	move.w	#$001e,scrb_v_posit
 **	move.w	#$001e,scrc_v_posit
 **	move.w	#$001e,scrz_v_posit
@@ -408,19 +408,19 @@ scroll1:
 scroll2:
 	bsr.w	scrchk
 scroll_end:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.w	scra_h_posit,hscroll
 	else
 	move.w	scra_h_posit,hscroll
 	endif
 	move.w	scra_v_posit,vscroll
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.w	scrb_h_posit,hscroll+2
 	else
 	move.w	scrb_h_posit,hscroll+2
 	endif
 	move.w	scrb_v_posit,vscroll+2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.w	scrz_h_posit,hscroll3
 *	move.w	scrz_v_posit,vscroll3
 	else
@@ -449,7 +449,7 @@ zone1set:
 	move.l	d4,d1
 	asl.l	#1,d4
 	add.l	d1,d4
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	moveq	#0,d6
 	bsr.w	scrollz_h		*山１
 	move.w	scra_hz,d4
@@ -471,7 +471,7 @@ zone1set:
 	andi.w	#$07ff,d0
 	lsr.w	#5,d0
 	neg.w	d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	addi.w	#$20,d0
 	bpl.b	?jump2
 	moveq	#0,d0
@@ -483,7 +483,7 @@ zone1set:
 	move.w	d0,scrc_v_posit
 	endif
 	move.w	d0,d4
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	d0,vscroll+2
 
 	else
@@ -493,11 +493,11 @@ zone1set:
 	sub.w	d4,d1
 	endif
 	move.w	scra_h_posit,d0
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 
 	endif
 	cmpi.b	#advamd,gmmode
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bne.b	?jump3
 	else
 	bne.b	?jump
@@ -505,14 +505,14 @@ zone1set:
 *	beq.b	?jump
 	endif
 	moveq	#0,d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jump3:
 	else
 ?jump:
 	endif
 	neg.w	d0
 	swap	d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 
 	lea	hscrollwork,a2
 	addi.l	#$10000,(a2)+
@@ -525,7 +525,7 @@ zone1set:
 	move.w	scrb_h_posit,d0
 	endif
 	neg.w	d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	#2*16-1,d1
 	sub.w	d4,d1
 	bcs.b	?jump4
@@ -534,7 +534,7 @@ zone1set:
 ?loop:
 	endif
 	move.l	d0,(a1)+
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dbra	d1,?loop00
 ?jump4:
 	move.w	hscrollwork+4,d0
@@ -567,11 +567,11 @@ zone1set:
 	move.l	d0,(a1)+
 	dbra	d1,?loop2
 	move.w	scrc_h_posit,d0
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	addi.w	#$0000,d0
 	endif
 	move.w	scra_h_posit,d2
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	addi.w	#$fe00,d2
 	endif
 	sub.w	d0,d2			*$0000~$2000
@@ -597,25 +597,25 @@ zone1set:
 zone2set:
 	move.w	scra_hz,d4
 	ext.l	d4
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 *	asl.l	#6,d4
 	endif
 	asl.l	#7,d4
 	move.w	scra_vz,d5
 	ext.l	d5
 	asl.l	#7,d5
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 *	asl.l	#4,d5		*16
 *	move.l	d5,d1
 *	asl.l	#1,d5		*32
 *	add.l	d1,d5
 	endif
 	bsr.w	scrollb_hv
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 *	andi.w	#$03ff,scrb_v_posit
 	endif
 	move.w	scrb_v_posit,vscroll+2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 
 	lea	zone2settbl,a3
 	lea	awasintbl,a2
@@ -632,29 +632,29 @@ zone2set:
 	move.w	#28*8-1,d1
 	move.w	scra_h_posit,d0
 	neg.w	d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	d0,d6
 	endif
 	swap	d0
 	move.w	scrb_h_posit,d0
 	neg.w	d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	waterposi,d4
 	move.w	scra_v_posit,d5
 	endif
 ?loop:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	cmp.w	d4,d5
 	bge.b	?loop2
 	endif
 	move.l	d0,(a1)+
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	addq.w	#1,d5
 	addq.b	#1,d2
 	addq.b	#1,d3
 	endif
 	dbra	d1,?loop
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	rts
 ?loop2:
 	move.b	(a3,d3.w),d4
@@ -674,7 +674,7 @@ zone2set:
 	endif
 	rts
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 zone2settbl:
 	dc.b	$01,$01,$02,$02,$03,$03,$03,$03,$02,$02,$01,$01,$00,$00,$00,$00
 	dc.b	$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00,$00
@@ -738,7 +738,7 @@ zone3set:
 	move.l	d4,d1
 	asl.l	#1,d4
 	add.l	d1,d4
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	moveq	#2,d6
 	bsr.w	scrollb_h		*壁＆雲
 
@@ -775,12 +775,12 @@ zone3set:
 	add.w	d1,d0
 ?jump:
 	move.w	d0,scrc_v_posit
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	d0,scrz_v_posit
 	endif
 	bsr.w	scrollb_v
 	move.w	scrb_v_posit,vscroll+2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 
 	move.b	scrflagb,d0
 	or.b	scrflagc,d0
@@ -822,7 +822,7 @@ zone3set:
 	move.w	scra_h_posit,d0
 	endif
 	neg.w	d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	#2-1,d1
 ?loop2:
 	move.w	d0,(a1)+
@@ -840,7 +840,7 @@ zone3set:
 	endif
 	move.w	scrb_h_posit,d0
 	neg.w	d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	#16-1,d1
 ?loop4:
 	move.w	d0,(a1)+
@@ -866,7 +866,7 @@ zone3set:
 	endif
 ;------------------------------------------------------------------------------
 zone4set:
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#7,d4
@@ -876,7 +876,7 @@ zone4set:
 	asl.l	#7,d5		*16
 	bsr.w	scrollb_hv2
 	move.w	scrb_v_posit,vscroll+2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 
 	lea	hscrollwork,a1
 	move.w	scra_h_posit,d2
@@ -941,7 +941,7 @@ zone4set:
 	andi.w	#$3f0,d0
 	lsr.w	#3,d0
 	lea	(a2,d0.w),a2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 zonescrsetsub:
 	endif
 	lea	hscrollbuff,a1
@@ -974,7 +974,7 @@ zonescrsetsub:
 	move.l	d0,(a1)+
 	dbra	d1,?loop
 	rts
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 ?sub:
 	lea	hscrollwork,a1
 	move.w	scra_h_posit,d2
@@ -1020,7 +1020,7 @@ zonescrsetsub:
 
 ;------------------------------------------------------------------------------
 zone5set:
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#6,d4
@@ -1031,13 +1031,13 @@ zone5set:
 	move.l	d5,d1
 	asl.l	#1,d5		*32
 	add.l	d1,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	scrollb_hv2
 	else
 	bsr.w	scrollb_hv
 	endif
 	move.w	scrb_v_posit,vscroll+2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 
 	lea	hscrollwork,a1
 	move.w	scra_h_posit,d2
@@ -1117,7 +1117,7 @@ zone5set:
 	endif
 ;------------------------------------------------------------------------------
 zone6set:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	stageno+1
 	bne.w	zone6set_2
 
@@ -1217,7 +1217,7 @@ zone6set_2:
 	asl.l	#6,d4
 	move.w	scra_vz,d5
 	ext.l	d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	asl.l	#5,d5		*16
 	else
 	asl.l	#4,d5		*16
@@ -1239,7 +1239,7 @@ zone6set_2:
 	dbra	d1,?loop
 	rts
 ;------------------------------------------------------------------------------
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 
 *	comment				@
 *	lea	hscrollbuff,a1
@@ -1551,7 +1551,7 @@ scrollb_hv:
 ?jump:
 	bset.b	#3,scrflagb	; scroll write flag set
 ?jump2:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 scrollb_hvv:
 	endif
 	move.l	scrb_v_posit,d3
@@ -1573,11 +1573,11 @@ scrollb_hvv:
 	bset.b	#1,scrflagb	; scroll write flag set
 ?jump4:
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;------------------------------------------------------------------------------
 	endif
 scrollb_hv2:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.l	scrb_h_posit,d2
 *	move.l	d2,d0
 *	add.l	d4,d0
@@ -1601,21 +1601,21 @@ scrollb_hv2:
 	eori.b	#$0010,scrb_v_count
 	sub.l	d3,d0
 	bpl.b	?jump3
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bset.b	#4,scrflagb	; scroll write flag set
 	else
 	bset.b	#0,scrflagb	; scroll write flag set
 	endif
 	rts
 ?jump3:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bset.b	#5,scrflagb	; scroll write flag set
 	else
 	bset.b	#1,scrflagb	; scroll write flag set
 	endif
 ?jump4:
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;------------------------------------------------------------------------------
 	endif
 scrollb_v:
@@ -1635,7 +1635,7 @@ scrollb_v:
 	bset.b	#1,scrflagb	; scroll write flag set
 ?jump4:
 	rts
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 
 *	comment				@
 *scrollb_hv:
@@ -1686,7 +1686,7 @@ scrollb_v:
 *					@
 	endif
 ;------------------------------------------------------------------------------
-	IFTRUE REV_JPN
+	IFNZ REVISION
 scrollb_h:
 	move.l	scrb_h_posit,d2
 	move.l	d2,d0
@@ -1712,7 +1712,7 @@ scrollc_hv:
 	eor.b	d1,d0
 	endif
 	bne.b	?jump2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	eori.b	#$0010,scrb_h_count
 	sub.l	d2,d0
 	else
@@ -1721,14 +1721,14 @@ scrollc_hv:
 	sub.w	d2,d0
 	endif
 	bpl.b	?jump
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bset.b	d6,scrflagb	; scroll write flag set
 	else
 	bset.b	#2,scrflagc	; scroll write flag set
 	endif
 	bra.b	?jump2
 ?jump:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	addq.b	#1,d6
 	bset.b	d6,scrflagb	; scroll write flag set
 	else
@@ -1737,7 +1737,7 @@ scrollc_hv:
 ?jump2:
 	rts
 ;------------------------------------------------------------------------------
-	IFTRUE REV_JPN
+	IFNZ REVISION
 scrollc_h:
 	move.l	scrc_h_posit,d2
 	move.l	d2,d0
@@ -1843,7 +1843,7 @@ scrollwrt:
 *	move.w	#$6000,d2		; scroll c vram address set
 	bsr.w	scrollwrtc
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	lea	scrflagzw,a2		; scroll write flag
 	lea	scrz_h_posiw,a3
 *	lea	mapwkb,a4
@@ -1853,7 +1853,7 @@ scrollwrt:
 *	lea	mapwkz,a4
 	endif
 **	move.w	#$6000,d2		; scroll z vram address set
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	scrollwrtz
 	else
 *	bsr.w	scrollwrtz
@@ -1863,12 +1863,12 @@ scrollwrt:
 	lea	scra_h_posiw,a3
 	lea	mapwka,a4
 	move.w	#$4000,d2		; scroll a vram address set
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;---------------------------------------
 	endif
 scrollwrt2:
 	tst.b	(a2)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	beq.b	?end
 	else
 	beq.b	?jump4
@@ -1876,7 +1876,7 @@ scrollwrt2:
 
 	bclr.b	#0,(a2)			; scroll write flag check
 	beq.b	?jump1
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *up write
 	else
 *	bsr.w	scrollupwrt
@@ -1891,7 +1891,7 @@ scrollwrt2:
 ?jump1:
 	bclr.b	#1,(a2)			; scroll write flag check
 	beq.b	?jump2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *down write
 	else
 *	bsr.w	scrolldowrt
@@ -1905,7 +1905,7 @@ scrollwrt2:
 ?jump2:
 	bclr.b	#2,(a2)			; scroll write flag check
 	beq.b	?jump3
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *left write
 	else
 *	bsr.w	scrolllewrt
@@ -1919,7 +1919,7 @@ scrollwrt2:
 ?jump3:
 	bclr.b	#3,(a2)			; scroll write flag check
 	beq.b	?jump4
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *right write
 	else
 *	bsr.w	scrollriwrt
@@ -1931,16 +1931,16 @@ scrollwrt2:
 	move.w	#$140,d5
 	bsr.w	vblockwrt
 ?jump4:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?end:
 	endif
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;---------------------------------------
 	endif
 scrollwrtb:
 	tst.b	(a2)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	beq.w	?end
 	else
 	beq.w	?jump4
@@ -1948,7 +1948,7 @@ scrollwrtb:
 
 	bclr.b	#0,(a2)			; scroll write flag check
 	beq.b	?jump1
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *up write
 	endif
 	moveq	#-$10,d4
@@ -1956,7 +1956,7 @@ scrollwrtb:
 	bsr.w	vramadrset
 	moveq	#-$10,d4
 	moveq	#-$10,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	hblockwrt
 	else
 	moveq	#32-1,d6
@@ -1965,7 +1965,7 @@ scrollwrtb:
 ?jump1:
 	bclr.b	#1,(a2)			; scroll write flag check
 	beq.b	?jump2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *down write
 	endif
 	move.w	#$0e0,d4
@@ -1973,7 +1973,7 @@ scrollwrtb:
 	bsr.w	vramadrset
 	move.w	#$0e0,d4
 	moveq	#-$10,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	hblockwrt
 	else
 	moveq	#32-1,d6
@@ -1982,7 +1982,7 @@ scrollwrtb:
 ?jump2:
 	bclr.b	#2,(a2)			; scroll write flag check
 	beq.b	?jump3
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *left write
 	endif
 	moveq	#-$10,d4
@@ -1990,7 +1990,7 @@ scrollwrtb:
 	bsr.w	vramadrset
 	moveq	#-$10,d4
 	moveq	#-$10,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	vblockwrt
 	else
 *	moveq	#10-1,d6
@@ -2009,7 +2009,7 @@ scrollwrtb:
 ?jump3:
 	bclr.b	#3,(a2)			; scroll write flag check
 	beq.b	?jump4
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *right write
 	endif
 	moveq	#-$10,d4
@@ -2017,7 +2017,7 @@ scrollwrtb:
 	bsr.w	vramadrset
 	moveq	#-$10,d4
 	move.w	#$140,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	vblockwrt
 	else
 *	moveq	#10-1,d6
@@ -2034,7 +2034,7 @@ scrollwrtb:
 	bsr.w	vblockwrt2
 	endif
 ?jump4:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *ＺＯＮＥ４＆ＺＯＮＥ５
 	bclr.b	#4,(a2)			; scroll write flag check
 	beq.b	?jump5
@@ -2113,12 +2113,12 @@ scrollwrtb:
 ?end:
 	endif
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;---------------------------------------
 	endif
 scrollwrtc:
 	tst.b	(a2)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	beq.w	?end
 	cmpi.b	#6-1,stageno
 	beq.w	scrollwrtc2
@@ -2144,13 +2144,13 @@ scrollwrtc:
 	endif
 	moveq	#-$10,d5
 	bsr.w	vramadrset
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	#$70,d4
 	else
 	move.w	(sp)+,d4
 	endif
 	moveq	#-$10,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	moveq	#03-1,d6
 	else
 	move.w	hscrollwk,d6
@@ -2164,7 +2164,7 @@ scrollwrtc:
 	neg.w	d6
 	endif
 	bsr.w	vblockwrt2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jump1:
 	bclr.b	#1,(a2)			; scroll write flag check
 	beq.b	?jump2
@@ -2182,13 +2182,13 @@ scrollwrtc:
 	endif
 	move.w	#$140,d5
 	bsr.w	vramadrset
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	#$70,d4
 	else
 	move.w	(sp)+,d4
 	endif
 	move.w	#$140,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	moveq	#03-1,d6
 	else
 	move.w	hscrollwk,d6
@@ -2202,7 +2202,7 @@ scrollwrtc:
 	neg.w	d6
 	endif
 	bsr.w	vblockwrt2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jump2:
 *ＺＯＮＥ３　森
 *	comment				@
@@ -2299,12 +2299,12 @@ scrollwrtc2:
 	bsr.w	hblockwrt1
 	endif
 ?jump4:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	(a2)
 	bne.b	?jump5
 	endif
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jump5:
 scrollwrtc3:
 *left & right write
@@ -2327,7 +2327,7 @@ scrollwrtc3:
 	endif
 scrollwrtz:
 	tst.b	(a2)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	beq.w	?end
 	cmpi.b	#3-1,stageno
 	beq.w	scrollwrtz2
@@ -2350,7 +2350,7 @@ scrollwrtz:
 	move.w	d4,-(sp)
 	endif
 	moveq	#-$10,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	vramadrset
 	move.w	#$40,d4
 	else
@@ -2360,7 +2360,7 @@ scrollwrtz:
 	moveq	#-$10,d5
 	moveq	#03-1,d6
 	bsr.w	vblockwrt2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jump1:
 	bclr.b	#1,(a2)			; scroll write flag check
 	beq.b	?jump2
@@ -2377,7 +2377,7 @@ scrollwrtz:
 	move.w	d4,-(sp)
 	endif
 	move.w	#$140,d5
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bsr.w	vramadrset
 	move.w	#$40,d4
 	else
@@ -2387,7 +2387,7 @@ scrollwrtz:
 	move.w	#$140,d5
 	moveq	#03-1,d6
 	bsr.w	vblockwrt2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jump2:
 *ＺＯＮＥ３　山
 *	comment				@
@@ -2492,12 +2492,12 @@ scrollwrtz2:
 	bsr.w	hblockwrt1
 	endif
 ?jump4:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	(a2)
 	bne.b	?jump5
 	endif
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jump5:
 scrollwrtz3:
 *left & right write
@@ -2554,7 +2554,7 @@ scrolllewrt:
 scrollriwrt:
 	endif
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;------------------------------------------------------------------------------
 	endif
 hblockwrt:
@@ -2573,7 +2573,7 @@ hblockwrt2:
 	addi.w	#$10,d5
 	dbra	d6,?loop
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 hblockwrt1:
 	move.l	#(32*2*2)*$10000,d7
 	move.l	d0,d1
@@ -2605,7 +2605,7 @@ vblockwrt2:
 	addi.w	#$10,d4
 	dbra	d6,?loop
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;------------------------------------------------------------------------------
 	else
 
@@ -2669,7 +2669,7 @@ blkwrt_ul:
 	move.l	d5,(a6)			;h_write
 	rts
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	comment				@
 *blkwrt_pr:
 *	rts
@@ -2715,18 +2715,18 @@ blkwrt_pr:
 	endif
 
 mapadrset:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	add.w	(a3),d5			; h scroll position
 mapadrset1:
 	else
 	lea	blockwk,a1		; block map work
 	endif
 	add.w	4(a3),d4		; v scroll position
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	add.w	(a3),d5			; h scroll position
 	endif
 mapadrset2:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	lea	blockwk,a1		; block map work
 	endif
 	move.w	d4,d3
@@ -2758,16 +2758,16 @@ mapadrset2:
 	adda.w	d3,a1
 ?end:
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;------------------------------------------------------------------------------
 	endif
 vramadrset:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	add.w	(a3),d5			; h scroll position
 vramadrset1:
 	endif
 	add.w	4(a3),d4		; v scroll position
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	add.w	(a3),d5			; h scroll position
 	endif
 	andi.w	#%0000000011110000,d4	; $0010~$00f0
@@ -2791,7 +2791,7 @@ vramadrset2:
 	swap	d0
 	move.w	d4,d0		; $0208~$0e78
 	rts
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ;------------------------------------------------------------------------------
 	else
 
@@ -2806,7 +2806,7 @@ mapwrt:
 	lea	scrb_h_posit,a3
 	lea	mapwkb,a4
 	move.w	#$6000,d2		; scroll b vram address set
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	stageno
 	beq.w	mapwrt_z1
 	cmpi.b	#3-1,stageno
@@ -2820,7 +2820,7 @@ mapwrt:
 *	bra.w	mapwrt4
 	endif
 mapwrt2:
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 *	moveq	#0,d4
 	endif
 	moveq	#-$10,d4
@@ -2838,7 +2838,7 @@ mapwrt3:
 	movem.l	(sp)+,d4-d6		;reg. pop
 	addi.w	#$10,d4
 	dbra	d6,?loop
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	rts
 
 mapwrt_z1:

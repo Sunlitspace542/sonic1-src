@@ -50,7 +50,7 @@ fblockmove:
 	move.w	xposi(a0),d4
 	bsr.w	atariridesub
 ?jump:
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	bsr.w	actionsub
 	endif
 	move.w	xposi(a0),d0
@@ -61,7 +61,7 @@ fblockmove:
 	sub.w	d1,d0
 	cmpi.w	#$280,d0
 	bhi.w	frameout
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bra.w	actionsub
 	else
 	rts
@@ -127,7 +127,7 @@ fblock_down:
 	move.b	#4,userflag(a0)
 	move.w	(a1),d0
 	andi.w	#$3ff,d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	cmpi.w	#$16a,d0		*#744,d0
 	else
 	cmpi.w	#744,d0

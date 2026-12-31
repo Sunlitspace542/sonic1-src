@@ -70,7 +70,7 @@ asettbl60:
 	dc.w	$0650,$0407+norv
 	dc.b	pata_act+nflag,$80
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$0660,$05f8+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -78,7 +78,7 @@ asettbl60:
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$0660,$0678+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -86,7 +86,7 @@ asettbl60:
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$0660,$06f8+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -145,7 +145,7 @@ asettbl60:
 	dc.w	$0850,$034c+norv
 	dc.b	imo_act+sflag,$00
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$0860,$04f8+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -153,7 +153,7 @@ asettbl60:
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$0860,$0578+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -161,7 +161,7 @@ asettbl60:
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$0860,$05f8+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -682,7 +682,7 @@ asettbl60:
 	dc.w	$174b,$06a8+lrrv
 	dc.b	fire6_act+nflag,$43
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$1760,$02f8+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -690,7 +690,7 @@ asettbl60:
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$1760,$0378+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -698,7 +698,7 @@ asettbl60:
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$1760,$03f8+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -814,7 +814,7 @@ pata
 	dc.w	$1a5c,$060d+norv
 	dc.b	ring_act+sflag,ring_18_00+3
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$1a60,$01f8+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -822,7 +822,7 @@ pata
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$1a60,$0278+norv
 	dc.b	scoli_act+nflag,$70
 	else
@@ -830,7 +830,7 @@ pata
 	dc.b	scoli_act+nflag,$71
 	endif
 ;scoli
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$1a60,$02f8+norv
 	dc.b	scoli_act+nflag,$70
 	else

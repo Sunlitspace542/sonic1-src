@@ -441,7 +441,7 @@ ringpat:
 	dc.w	ringsp5-ringpat
 	dc.w	ringsp6-ringpat
 	dc.w	ringsp7-ringpat
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	ringsp8-ringpat
 	endif
 ringsp0	equ	$
@@ -492,7 +492,7 @@ ringsp7	equ	$
 
 	dc.b	$f8,$05,$10,$0a,$f8
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ringsp8	equ	$
 	dc.b	$00
 	endif

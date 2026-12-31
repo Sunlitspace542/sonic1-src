@@ -4,7 +4,7 @@
 	include macro.lib
 	list on
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	.public sync,random,sinset,atan		*,sqr
 	else
 	.public sync,random,sinset,sqr,atan
@@ -274,7 +274,7 @@ costable:
 *	movem.l	(sp)+,d1-d2
 *	rts
 *					@
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	comment				@
 *;-------------------------------------------------------------
 *;	sqr

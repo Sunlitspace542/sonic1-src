@@ -64,7 +64,7 @@ dai2init:
 	move.b	(a2),d0
 	add.w	d0,d0
 	move.w	d0,moveoffset(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 
 	cmpi.b	#$37,userflag(a0)
 	bne.b	?jump1
@@ -141,14 +141,14 @@ dai2move:
 	andi.w	#$ff80,d1
 	sub.w	d1,d0
 	cmpi.w	#$280,d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bhi.b	?frameout
 ?jump2:
 	else
 	bhi.w	frameout
 	endif
 	bra.w	actionsub
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?frameout:
 	cmpi.b	#$37,userflag(a0)
 	bne.b	?frameout2
@@ -322,7 +322,7 @@ dai2_rmv:
 	addq.w	#1,moveoffset(a0)
 	cmpi.w	#56*16,moveoffset(a0)
 	bne.b	?end
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.b	#1,dai2rmvflag
 	clr.b	dai2flag(a0)
 	endif

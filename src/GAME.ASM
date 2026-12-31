@@ -284,7 +284,7 @@ gameloop:
 
 	bsr.w	watercnt
 	jsr	action
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.w	gameflag
 	bne.w	game
 	endif
@@ -305,7 +305,7 @@ gameloop:
 
 	cmpi.b	#demomd,gmmode
 	beq.b	?demo
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	tst.w	gameflag
 	bne.w	game
 	endif
@@ -390,7 +390,7 @@ gameloop2:
 watercnt:
 	cmpi.b	#2-1,stageno
 	bne.b	?end
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	scroll_start
 	bne.b	?plydie
 	endif
@@ -826,7 +826,7 @@ replay:
 	lea	swdata1,a0
 	move.b	d0,d1
 	IFNTRUE	FIX_BUGS
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.b	(a0),d2			; switch data read (old)
 	moveq	#0,d2
 	else

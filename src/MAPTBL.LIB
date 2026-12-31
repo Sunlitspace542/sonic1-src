@@ -648,7 +648,7 @@ zone5_2b:
 zone5_3b:
 	dc.b	28-1,02-1	;h & v
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e
 	dc.b	$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e,$3f,$3e
 	dc.b	$41,$3b,$41,$3b,$41,$3b,$41,$3b,$41,$3b,$41,$3b,$41,$3b
@@ -660,7 +660,7 @@ zone5_3b:
 	dc.b	$3B,$41,$3C,$41,$3B,$3C,$3C,$3B,$41,$3C,$41,$3B,$3C,$3C
 	endif
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	dc.b	$3F,$3D,$3E,$3F,$3D,$3D,$3E,$3F,$3D,$3E,$3F,$3D,$3D,$3E
 *	dc.b	$3F,$3D,$3E,$3F,$3D,$3D,$3E,$3F,$3D,$3E,$3F,$3D,$3D,$3E
 *	dc.b	$3B,$41,$3C,$41,$3B,$3C,$3C,$3B,$41,$3C,$41,$3B,$3C,$3C

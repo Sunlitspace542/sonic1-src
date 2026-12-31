@@ -1,12 +1,12 @@
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	.public	bariacg,mutekicg
 *	.public	kemuricg,kiraricg,bariacg,mutekicg
 	else
 	.public	kemuricg,kiraricg,bariacg,mutekicg
 	endif
 *	.public	kemuricg,mizuhanecg,kiraricg,bariacg,mutekicg
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	.public	mogakicg,diefirecg,backtocg,akuacg
 	else
 	.public	mogakicg,diefirecg,backtocg,akuacg
@@ -41,7 +41,7 @@ kemuricg:
 	endif
 
 *	comment				@
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *kemuricg:
 *	dc.w	$0010
 *	dc.b	$80
@@ -103,7 +103,7 @@ kemuricg:
 *	dc.b	$2d,$77,$2c,$db,$fd,$b2,$fb,$00,$00,$80,$95,$2a,$54,$c5,$2a,$f3
 *	dc.b	$5a,$8d,$27,$ea,$4e,$31,$38,$da,$c5,$4b,$16,$d7,$17,$23,$71,$2a
 *	dc.b	$57,$10,$03,$87,$87,$9d,$8d,$00
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *
 *kiraricg:
 *	dc.w	$0003
@@ -124,7 +124,7 @@ kemuricg:
 *	dc.b	$d8,$0b,$f2,$c0
 	endif
 *					@
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 kiraricg:
 	dc.w	$0003
 	dc.b	$80
@@ -214,7 +214,7 @@ mutekicg:
 	dc.b	$94,$aa,$aa,$94,$b8,$6a,$18,$2a,$f3,$ce,$95,$ca,$d1,$a9,$84,$2c
 	dc.b	$fa,$28
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	comment				@
 *mogakicg:
 *	dc.w	$800f

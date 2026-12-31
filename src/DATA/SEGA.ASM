@@ -2,13 +2,13 @@
 	.public	logocg,logomap
 
 logocg:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$807d
 	else
 	dc.w	$807b
 	endif
 	dc.b	$80
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$05,$16,$15,$1b,$26,$3a,$35,$1c,$45,$19,$54,$09,$64,$07,$72,$00
 	else
 	dc.b	$04,$0a,$15,$1b,$26,$3a,$35,$1c,$45,$19,$54,$09,$64,$07,$72,$00
@@ -16,7 +16,7 @@ logocg:
 	dc.b	$81
 	dc.b	$05,$18,$15,$1a,$27,$77,$37,$76,$47,$78,$58,$f8,$77,$79
 	dc.b	$82
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$04,$0a
 	else
 	dc.b	$05,$16
@@ -24,13 +24,13 @@ logocg:
 	dc.b	$83
 	dc.b	$04,$08
 	dc.b	$84
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$04,$06,$17,$7a
 	else
 	dc.b	$04,$05,$17,$7a
 	endif
 	dc.b	$85
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$04,$05
 	else
 	dc.b	$04,$06
@@ -47,7 +47,7 @@ logocg:
 	dc.b	$b2,$00,$03,$f6,$5f,$be,$00,$03,$f7,$df,$b2,$00,$03,$f6,$5f,$b6
 	dc.b	$00,$03,$f6,$df,$b2,$00,$03,$f6,$5d,$80,$00,$fd,$9f,$ec,$80,$03
 	dc.b	$3f,$a3,$fe,$16,$bf,$1e,$ff,$8e,$00,$0f,$df,$fe,$f8,$00,$00,$00
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$1d,$9d,$80,$e5,$35,$f1,$68,$ab,$c2,$a5,$95,$a1,$39,$49,$37,$ff
 	dc.b	$08,$52,$b5,$fb,$43,$2a,$01,$cf,$21,$e4,$03,$c8,$03,$d4,$d2,$ca
 	dc.b	$a4,$df,$01,$d5,$35,$f5,$66,$c4,$2a,$6e,$eb,$28,$3f,$90,$f8,$00
@@ -193,7 +193,7 @@ logomap:
 	dc.b	$38,$27,$06,$00,$51,$02,$08,$27,$02,$88,$54,$7f,$89,$63,$22,$e1
 	dc.b	$51,$23,$10,$88,$bd,$22,$35,$0c,$8b,$83,$0c,$8b,$80,$fb,$ef,$be
 	dc.b	$fb,$ef,$be,$fb,$ef,$be,$fb,$ef,$be,$fb,$ef,$be,$fb,$ef,$be,$fa
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$e0,$22,$02,$3f,$c0
 
 	else

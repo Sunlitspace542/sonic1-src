@@ -2,12 +2,12 @@
 
 .DEFAULT_GOAL := all
 
-# Revision to build (USA,JPN)
+# Revision to build (USA,JPN,XB)
 # (For other build options, see CONFIG.LIB)
-REV ?= JPN
+REV ?= XB
 
 # Check selected revision
-ifneq ($(filter $(REV),JPN USA),)
+ifneq ($(filter $(REV),JPN USA XB),)
 else
     $(error Invalid revision selected)
 endif
@@ -40,9 +40,10 @@ DEL = del /q
 # Segment Addresses
 # Main program segment (AC.S28)
 AC_ORG = 000000
-# Data segment, Start differs between REV00 (USA) and REV01 (JPN)
+# Data segment, Start differs between REV00 (USA), REV01 (JPN), and REVXB
 DATA_ORG_USA = 01DC00
 DATA_ORG_JPN = 01E700
+DATA_ORG_XB = 01E700
 # Action/data tables
 TBL_ORG = 062900 # This should match TBL.ASM's org directive
 ACTTBL_ORG = 06B000 # This should match ACTTBL.ASM's org directive
@@ -280,11 +281,14 @@ clean:
 # Only modify these files if the makefile's and CONFIG.LIB's revision setting do not match
 # so we don't accidentally rebuild everything unnecessarily
 setup:
-ifeq ($(REV),JPN)
-	@findstr /R /C:"^REV_JPN.*EQU.*1[	 ]*;" CONFIG.LIB >NUL || $(SED) -i -E "1s/^(REV_JPN[[:space:]]+EQU[[:space:]]+)[0-9]/\11/" CONFIG.LIB
+ifeq ($(REV),XB)
+	@findstr /R /C:"^REVISION.*EQU.*2[	 ]*;" CONFIG.LIB >NUL || $(SED) -i -E "1s/^(REVISION[[:space:]]+EQU[[:space:]]+)[0-9]/\12/" CONFIG.LIB
+	@findstr /X /C:"$(DATA_ORG_XB)" DATA\DATA.LNK >NUL || $(SED) -i "2c\$(DATA_ORG_XB)" DATA\DATA.LNK
+else ifeq ($(REV),JPN)
+	@findstr /R /C:"^REVISION.*EQU.*1[	 ]*;" CONFIG.LIB >NUL || $(SED) -i -E "1s/^(REVISION[[:space:]]+EQU[[:space:]]+)[0-9]/\11/" CONFIG.LIB
 	@findstr /X /C:"$(DATA_ORG_JPN)" DATA\DATA.LNK >NUL || $(SED) -i "2c\$(DATA_ORG_JPN)" DATA\DATA.LNK
-else
-	@findstr /R /C:"^REV_JPN.*EQU.*0[	 ]*;" CONFIG.LIB >NUL || $(SED) -i -E "1s/^(REV_JPN[[:space:]]+EQU[[:space:]]+)[0-9]/\10/" CONFIG.LIB
+else #($(REV),USA)
+	@findstr /R /C:"^REVISION.*EQU.*0[	 ]*;" CONFIG.LIB >NUL || $(SED) -i -E "1s/^(REVISION[[:space:]]+EQU[[:space:]]+)[0-9]/\10/" CONFIG.LIB
 	@findstr /X /C:"$(DATA_ORG_USA)" DATA\DATA.LNK >NUL || $(SED) -i "2c\$(DATA_ORG_USA)" DATA\DATA.LNK
 endif
 

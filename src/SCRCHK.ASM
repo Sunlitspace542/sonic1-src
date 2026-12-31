@@ -301,7 +301,7 @@ zone31chk3:
 ?jump:
 	cmpi.w	#$0500,scra_v_posit
 	bcs.b	?end
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	cmpi.w	#$0b80,scra_h_posit
 	bcs.b	?end
 	endif
@@ -310,7 +310,7 @@ zone31chk3:
 ?end:
 	rts
 zone31chk4:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	cmpi.w	#$0b80,scra_h_posit
 	bcc.b	?jump
 	cmpi.w	#$340,scralim_up

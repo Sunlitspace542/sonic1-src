@@ -260,7 +260,7 @@ item2move:
 	move.b	#4,actwk0b+mstno
 	tst.b	bossstart
 	bne.b	?jump55
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	cmpi.w	#10+2,pl_air
 	bls.b	?jump55
 	endif

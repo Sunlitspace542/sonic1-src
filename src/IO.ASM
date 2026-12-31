@@ -140,7 +140,7 @@ regtble:
 scrinit:
 	filldma	$c000,$1000,$0000,1
 	filldma	$e000,$1000,$0000,1
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	clr.l	vscroll
 	clr.l	hscroll
 	else

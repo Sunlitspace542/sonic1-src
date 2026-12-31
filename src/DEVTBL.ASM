@@ -44,7 +44,7 @@
 	.extern	spzon1cg,spzon2cg,spzon3cg,spzon4cg,spzon5cg,spzon6cg,spupcg
 	.extern	sphouscg,breakcg,chaoscg,sdsoniccg
 ;ending
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	.extern	edchaoscg,endplaycg,endbosscg,endblkcg,staffcg,rogocg
 	else
 	.extern	edchaoscg,endplaycg,endbosscg,lbosscg,endblkcg,staffcg,rogocg
@@ -205,7 +205,7 @@ ddev06	equ	$	; zone 2 stage 1 init
 *	dco	boucg    ,$390*$20	;$08
 *	dco	yukabcg  ,$398*$20	;$10
 ddev07	equ	$	; zone 2 stage 1 start
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	12-1		; counter
 	else
 	dc.w	13-1		; counter
@@ -216,7 +216,7 @@ ddev07	equ	$	; zone 2 stage 1 start
 	dco	kassyacg ,$3f6*$20	;$48
 	dco	kazaricg ,$2e9*$20	;$11
 *$02
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	dco	mogakicg ,$440*$20	;$0f
 	else
 	dco	mogakicg ,$440*$20	;$0f
@@ -372,13 +372,13 @@ ddev18	equ	$	; gole cg set
 	dco	ebigringcg,$462*$20	;$54
 
 ddev19	equ	$	; back to cg set
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	dc.w	01-1		; counter
 	else
 	dc.w	01-1		; counter
 	endif
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	dco	backtocg ,$541*$20	;$3b
 	else
 	dco	backtocg ,$541*$20	;$3b
@@ -469,7 +469,7 @@ ddev27	equ	$	; chaos emeralds cg
 	dco	sdsoniccg,$551*$20	;$1e
 
 ddev28	equ	$	; ending cg
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	14-1		; counter
 	else
 	dc.w	15-1		; counter
@@ -486,7 +486,7 @@ ddev28	equ	$	; ending cg
 
 	dco	edchaoscg,$3c5*$20	;$1c
 	dco	endplaycg,$3e1*$20	;$143
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	dco	lbosscg  ,$524*$20	;$2f
 	else
 	dco	lbosscg  ,$524*$20	;$2f
