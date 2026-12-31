@@ -96,7 +96,7 @@ togemove:
 	bne.b	toge_show
 	IFTRUE	FIX_BUGS
 ; SUNLITFIX spike bug
-	tst.w	(playerwk+$30).w	; is Sonic flashing after being hurt? (+$30 is nocolitimer)
+	tst.w	(playerwk+nocolitimer).w	; is Sonic flashing after being hurt? (+$30 is nocolitimer)
 	bne.s	toge_nodamage		; if so, skip getting hurt
 	ENDIF
 	move.l	a0,-(sp)
