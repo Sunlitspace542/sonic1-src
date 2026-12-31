@@ -124,7 +124,7 @@ kemuricg:
 *	dc.b	$d8,$0b,$f2,$c0
 	endif
 *					@
-	IFNTRUE REVISION
+	IFZ REVISION
 kiraricg:
 	dc.w	$0003
 	dc.b	$80

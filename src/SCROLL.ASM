@@ -177,7 +177,7 @@ playposiset:
 *	bra.w	hscrollset
 	endif
 
-	IFNTRUE REVISION
+	IFZ REVISION
 	bra.w	hscrollset
 
 	endif
@@ -279,7 +279,7 @@ zone1init:
 	endif
 zone2init:
 	asr.l	#1,d0
-	IFNTRUE REVISION
+	IFZ REVISION
 *	addi.w	#$c0,d0
 	endif
 	move.w	d0,scrb_v_posit
@@ -478,7 +478,7 @@ zone1set:
 	sub.w	d4,d1
 	endif
 	move.w	scra_h_posit,d0
-	IFNTRUE REVISION
+	IFZ REVISION
 
 	endif
 	cmpi.b	#advamd,gmmode
@@ -552,11 +552,11 @@ zone1set:
 	move.l	d0,(a1)+
 	dbra	d1,?loop2
 	move.w	scrc_h_posit,d0
-	IFNTRUE REVISION
+	IFZ REVISION
 	addi.w	#$0000,d0
 	endif
 	move.w	scra_h_posit,d2
-	IFNTRUE REVISION
+	IFZ REVISION
 	addi.w	#$fe00,d2
 	endif
 	sub.w	d0,d2			*$0000~$2000
@@ -582,21 +582,21 @@ zone1set:
 zone2set:
 	move.w	scra_hz,d4
 	ext.l	d4
-	IFNTRUE REVISION
+	IFZ REVISION
 *	asl.l	#6,d4
 	endif
 	asl.l	#7,d4
 	move.w	scra_vz,d5
 	ext.l	d5
 	asl.l	#7,d5
-	IFNTRUE REVISION
+	IFZ REVISION
 *	asl.l	#4,d5		*16
 *	move.l	d5,d1
 *	asl.l	#1,d5		*32
 *	add.l	d1,d5
 	endif
 	bsr.w	scrollb_hv
-	IFNTRUE REVISION
+	IFZ REVISION
 *	andi.w	#$03ff,scrb_v_posit
 	endif
 	move.w	scrb_v_posit,vscroll+2
@@ -851,7 +851,7 @@ zone3set:
 	endif
 ;------------------------------------------------------------------------------
 zone4set:
-	IFNTRUE REVISION
+	IFZ REVISION
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#7,d4
@@ -959,7 +959,7 @@ zonescrsetsub:
 	move.l	d0,(a1)+
 	dbra	d1,?loop
 	rts
-	IFNTRUE REVISION
+	IFZ REVISION
 ?sub:
 	lea	hscrollwork,a1
 	move.w	scra_h_posit,d2
@@ -1005,7 +1005,7 @@ zonescrsetsub:
 
 ;------------------------------------------------------------------------------
 zone5set:
-	IFNTRUE REVISION
+	IFZ REVISION
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#6,d4
@@ -1224,7 +1224,7 @@ zone6set_2:
 	dbra	d1,?loop
 	rts
 ;------------------------------------------------------------------------------
-	IFNTRUE REVISION
+	IFZ REVISION
 
 *	comment				@
 *	lea	hscrollbuff,a1
@@ -1620,7 +1620,7 @@ scrollb_v:
 	bset.b	#1,scrflagb	; scroll write flag set
 ?jump4:
 	rts
-	IFNTRUE REVISION
+	IFZ REVISION
 
 *	comment				@
 *scrollb_hv:
@@ -2707,7 +2707,7 @@ mapadrset1:
 	lea	blockwk,a1		; block map work
 	endif
 	add.w	4(a3),d4		; v scroll position
-	IFNTRUE REVISION
+	IFZ REVISION
 	add.w	(a3),d5			; h scroll position
 	endif
 mapadrset2:
@@ -2752,7 +2752,7 @@ vramadrset:
 vramadrset1:
 	endif
 	add.w	4(a3),d4		; v scroll position
-	IFNTRUE REVISION
+	IFZ REVISION
 	add.w	(a3),d5			; h scroll position
 	endif
 	andi.w	#%0000000011110000,d4	; $0010~$00f0
@@ -2805,7 +2805,7 @@ mapwrt:
 *	bra.w	mapwrt4
 	endif
 mapwrt2:
-	IFNTRUE REVISION
+	IFZ REVISION
 *	moveq	#0,d4
 	endif
 	moveq	#-$10,d4
