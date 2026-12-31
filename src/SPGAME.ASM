@@ -111,7 +111,7 @@ spgameloop:
 	beq.w	spgameloop
 spgameend:
 	tst.w	demoflag
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bne.w	spgameend3
 	else
 	bne.w	spgameend2
@@ -186,7 +186,7 @@ spgameloop3:
 	rts
 spgameend2:
 	move.b	#logomd,gmmode
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	rts
 spgameend3:
 	cmpi.b	#gamemd,gmmode

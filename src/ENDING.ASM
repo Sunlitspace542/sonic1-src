@@ -412,7 +412,7 @@ rogo:
 	moveq	#0,d0
 	move.b	r_no0(a0),d0
 	move.w	rogo_move_tbl(pc,d0.w),d1
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	jsr	rogo_move_tbl(pc,d1.w)
 	jmp	actionsub
 	else
@@ -433,7 +433,7 @@ rogo_init:
 rogo_move:
 	cmpi.w	#$0c0,hposi(a0)
 	beq.b	?jump2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	addi.w	#$10,hposi(a0)
 	rts
 	else
@@ -442,7 +442,7 @@ rogo_move:
 	endif
 ?jump2:
 	addq.b	#word,r_no0(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.w	#5*60,rogotimer(a0)
 	else
 	move.w	#2*60,rogotimer(a0)
@@ -455,7 +455,7 @@ rogo_die:
 *	beq.b	?jump
 	move.b	#enddemomd,gmmode
 ?jump:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	rts
 	else
 	bra.w	actionsub

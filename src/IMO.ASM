@@ -68,7 +68,7 @@ imoinit:
 	moveq	#3-1,d1
 ?loop:
 	jsr	actwkchk2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	bne.b	?worknai		;z=0:ok	z=1:no
 	bne.w	imoframeout
 	else
@@ -92,7 +92,7 @@ imoinit:
 	move.b	d4,yposibufcnt(a1)
 	addq.b	#4,d4
 	movea.l	a1,a2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *?worknai:
 	else
 ?worknai:
@@ -165,7 +165,7 @@ imo_0:	;wait
 	bset.b	#7,imo_flag(a0)
 *0c0 080 040 000
 *000 040 080 0c0
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 *	btst.b	#cd_right,cddat(a0)
 *	beq.b	?jump2
 *	neg.w	xspeed(a0)
@@ -176,7 +176,7 @@ imo_0:	;wait
 imo_1:	;move
 	subq.b	#1,imo_time(a0)
 	bmi.b	?jump
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.w	xspeed(a0)
 	beq.b	?end
 ?loop:
@@ -186,7 +186,7 @@ imo_1:	;move
 	move.l	xposi(a0),-(sp)
 	endif
 	move.l	xposi(a0),d2
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.l	d2,d3
 	endif
 	move.w	xspeed(a0),d0
@@ -198,13 +198,13 @@ imo_1:	;move
 	asl.l	#8,d0
 	add.l	d0,d2
 	move.l	d2,xposi(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	swap	d3
 	cmp.w	xposi(a0),d3
 	beq.b	?end
 	endif
 	jsr	emycol_d
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	move.l	(sp)+,d2
 	else
 	move.l	(sp)+,d2
@@ -214,7 +214,7 @@ imo_1:	;move
 	cmpi.w	#12,d1
 	bge.b	?jump2
 	add.w	d1,yposi(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	swap	d2
 *	cmp.w	xposi(a0),d2
 *	beq.b	?end
@@ -233,7 +233,7 @@ imo_1:	;move
 ?jump:
 	subq.b	#word,r_no1(a0)
 	move.b	#8-1,imo_time(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	clr.w	xspeed(a0)
 	clr.w	mspeed(a0)
 	else
@@ -241,7 +241,7 @@ imo_1:	;move
 	endif
 	rts
 ?jump2:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	swap	d2
 *	cmp.w	xposi(a0),d2
 *	beq.b	?jump3
@@ -255,7 +255,7 @@ imo_1:	;move
 	moveq	#0,d0
 	move.b	yposibufcnt(a0),d0
 	move.b	#$80,yposibuf(a0,d0.w)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	neg.w	xposi+2(a0)
 	beq.b	?jump4
 	btst.b	#cd_right,cddat(a0)
@@ -274,12 +274,12 @@ imo_1:	;move
 	endif
 	addq.b	#1,yposibufcnt(a0)
 	andi.b	#15,yposibufcnt(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	rts
 *	bra.w	?loop
 	endif
 *	addq.b	#1,imo_time(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *?jump3:
 *	rts
 	else
@@ -307,7 +307,7 @@ imokarada2:
 	move.l	actwkadr(a0),a1
 	tst.b	cddat(a0)
 	bmi.w	imohajikesub
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 *	tst.b	cddat(a1)
 *	bmi.w	imoframeout
 	endif
@@ -316,13 +316,13 @@ imokarada2:
 	beq.w	?jump3
 	move.w	mspeed(a1),mspeed(a0)
 	move.w	xspeed(a1),d0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	add.w	mspeed(a0),d0
 	else
 	add.w	mspeed(a1),d0
 	endif
 	move.w	d0,xspeed(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?loop:
 	else
 *	jsr	speedset2
@@ -346,7 +346,7 @@ imokarada2:
 	move.b	yposibuf(a1,d0.w),d1
 	cmpi.b	#$80,d1
 	bne.b	?jump1
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	swap	d3
 *	move.l	d3,xposi(a0)
 	else
@@ -355,7 +355,7 @@ imokarada2:
 	endif
 *	clr.b	yposibuf(a1,d0.w)
 	move.b	d1,yposibuf(a0,d0.w)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	neg.w	xposi+2(a0)
 	beq.b	?jump5
 	btst.b	#cd_right,cddat(a0)
@@ -373,12 +373,12 @@ imokarada2:
 	move.b	cddat(a0),actflg(a0)
 	addq.b	#1,yposibufcnt(a0)
 	andi.b	#15,yposibufcnt(a0)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	bra.b	?loop
 	endif
 	bra.b	?jump3
 ?jump1:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	swap	d3
 *	cmp.w	xposi(a0),d3
 *	beq.b	?jump3

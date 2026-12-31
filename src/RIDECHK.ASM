@@ -139,7 +139,7 @@ atari_ridechk:
 	tst.b	playerflag
 	bmi.w	atariridechk_e
 	cmpi.b	#word*3,playerwk+r_no0
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	bcc.w	atariridechk_e3
 	else
 	bcc.w	atariridechk_e

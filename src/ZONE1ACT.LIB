@@ -1897,7 +1897,7 @@ asettbl12:
 	dc.w	$1378,$0478+norv
 	dc.b	toge_act+nflag,$00
 ;sjump
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$1404,$036e+lrrv
 	else
 	dc.w	$1404,$036f+lrrv

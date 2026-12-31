@@ -8,6 +8,14 @@
 	.extern	frameout,speedset2,playdieset,playdamageset,soundset
 	.extern	actionsub,actwkchk2,atarichksub,atariridesub
 
+	IFTRUE	(REVISION=2)
+	.public	Rev02_SpikeBugFix_Return
+	.extern	Rev02_SpikeBugFix ; import from MAIN.ASM
+	endif
+
+; Player flags
+nocolitimer	equ	$30
+
 xposi_m		equ	$30
 yposi_m		equ	$32
 ylength		equ	$34
@@ -65,10 +73,10 @@ togemove:
 	move.w	xposi(a0),d4
 	bsr.w	atariridesub
 	btst.b	#cd_rideon,cddat(a0)
-	bne.b	?jump2
+	bne.b	toge_show
 	cmpi.w	#1,d4
 	beq.b	?jump1
-	bra.b	?jump2
+	bra.b	toge_show
 ?jump:
 *縦のとげ
 	moveq	#0,d1
@@ -81,26 +89,33 @@ togemove:
 	btst.b	#cd_rideon,cddat(a0)
 	bne.b	?jump1
 	tst.w	d4
-	bpl.b	?jump2
+	bpl.b	toge_show
 ?jump1:
 *プレイヤーダメージ
 	tst.b	plpower_m		*player power muteki
-	bne.b	?jump2
+	bne.b	toge_show
 	move.l	a0,-(sp)
 	movea.l	a0,a2
 	lea	playerwk,a0
 	cmpi.b	#word*2,r_no0(a0)
-	bcc.b	?jump3
+	bcc.b	toge_nodamage
+	IFTRUE	(REVISION=2)
+	tst.w	nocolitimer(a0)		; is Sonic flashing after being hurt?
+	bne.b	toge_nodamage		; if so, skip getting hurt
+	jmp	(Rev02_SpikeBugFix).l	; this is a copy of the below code that was pushed aside for this
+Rev02_SpikeBugFix_Return:
+	else
 	move.l	yposi(a0),d3
 	move.w	yspeed(a0),d0
 	ext.l	d0
 	asl.l	#8,d0
+	endif
 	sub.l	d0,d3
 	move.l	d3,yposi(a0)
 	jsr	playdamageset
-?jump3:
+toge_nodamage: ;?jump3
 	move.l	(sp)+,a0
-?jump2:
+toge_show: ;?jump2
 	bsr.w	actionsub
 *	bra.w	togefoutchk
 togefoutchk:

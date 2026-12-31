@@ -349,13 +349,13 @@ edit6tbl:
 *	dcblw	mawaru_act,mawarupat,$4348,16,$00	;7:
 
 edit7tbl:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	02	*13
 	else
 	dc.w	13
 	endif
 	dcblw	ring_act,ringpat,$27b2,0,$00		;1:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dcblw	ring_act,ringpat,$27b2,8,$00		;2:
 *	dcblw	bobin_act,bobinpat,$0380,0,$00		;2:
 *	dcblw	usagi_act,flicpat,$05a0,0,$0a		;3

@@ -45,7 +45,7 @@ logo:
 *SEGA             Ｈサイズ 320 Ｖサイズ 224
 	boxset	workram,scrbbase+10*64*2+08*2,24,08
 	boxset	workram+24*8*2,scrabase+00*64*2+00*2,40,28
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	mdstatus		; mega drive status (Japan or Us)
 	bmi.b	?jumpus
 	boxset	workram+24*8*2+40*28*2,scrabase+10*64*2+29*2,03,02

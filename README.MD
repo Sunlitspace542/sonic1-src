@@ -1,12 +1,12 @@
 # Sonic the Hedgehog Source Code (Ported to Win32 2500AD 68k)
 
 This repository contains the Sonic the Hedgehog source code, ported to a more recent version of 2500AD 68k, with revisional changes merged.  
-When configured correctly (see below), this codebase will produce identical ROMs for REV00 (USA), REV01 (JPN), and the unreleased post-final contest version based on REV00, dated 1991-06-13.  
+When configured correctly (see below), this codebase will produce identical ROMs for REV00 (USA), REV01 (JPN), REVXB (Sonic Mega Collection), and the unreleased post-final contest version based on REV00, dated 1991-06-13.  
 
 ## Usage
 Make sure you have Python 3.xx installed.  
 `REV` in `SRC\Makefile` is the main revision switch for REV00 (USA) or REV01 (JPN).  
-`SRC\CONFIG.LIB` contains the game configuration. Don't touch `REV_JPN` as it is managed by the makefile.  
+`SRC\CONFIG.LIB` contains the game configuration. Don't touch `REVISION` as it is managed by the makefile.  
 To assemble, run `BUILD.BAT`. The version setting and/or number of jobs can also be passed to `BUILD.BAT` on the command line, e.g. `build "REV=USA" -j2`  or `build -j2`, etc.  
 `CLEAN.BAT` clears all build artifacts.  
   

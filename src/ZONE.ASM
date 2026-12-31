@@ -215,7 +215,7 @@ gameover_die:
 	move.b	#logomd,gmmode
 	bra.b	?end
 ?jump2:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	clr.l	pltime_s
 	endif
 	move.w	#1,gameflag

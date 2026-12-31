@@ -156,7 +156,7 @@ plawasub:
 awasintbl:
 	dc.b	$00,$00,$00,$00,$00,$00,$01,$01,$01,$01,$01,$02,$02,$02,$02,$02
 	dc.b	$02,$02,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$02
 *	dc.b	$04,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$02
 	else
@@ -167,7 +167,7 @@ awasintbl:
 	dc.b	$FD,$FD,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC
 	dc.b	$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FC,$FD
 	dc.b	$FD,$FD,$FD,$FD,$FD,$FD,$FE,$FE,$FE,$FE,$FE,$FF,$FF,$FF,$FF,$FF
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *91/05/15 y.naka
 	dc.b	$00,$00,$00,$00,$00,$00,$01,$01,$01,$01,$01,$02,$02,$02,$02,$02
 	dc.b	$02,$02,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03,$03
@@ -357,7 +357,7 @@ plairset:
 	bne.b	?jump
 	move.w	#$86,d0
 ?jump:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	plpower_m		*player power muteki
 	beq.b	?jump1
 	move.w	#$87,d0

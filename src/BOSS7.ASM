@@ -87,7 +87,7 @@ boss7:
 		dc.w	wait_x,wait_y,$0400	;5:b7fire		OK
 		dc.l	boss1pat
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	b7init_byte:	;r_no0 mstno sprpri sprhsize sprvsize
 	else
 	b7init_byte:	;r_no0 mstno sprpri sprhs sprvs
@@ -117,7 +117,7 @@ boss7:
 		move.b	(a3)+,r_no0(a1)
 		move.b	(a3)+,mstno(a1)
 		move.b	(a3)+,sprpri(a1)
-	IFTRUE REV_JPN
+	IFNZ REVISION
 		move.b	(a3)+,sprhsize(a1)
 		move.b	(a3)+,sprvsize(a1)
 	else
@@ -289,14 +289,14 @@ boss7:
 		clr.w	b7flag1(a0)	;
 		rts
 	?out:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 		moveq	#1000/10,d0
 		bsr.w	scoreup
 	endif
 		move.b	#word*03,subr(a0)	;やられた。
 		move.w	#$25c0,xposi(a0)	;初期位置。
 		move.w	#$053c,yposi(a0)	;
-	IFTRUE REV_JPN
+	IFNZ REVISION
 		move.b	#40/2,sprvsize(a0)	;縦コリジョン用。
 	else
 		move.b	#40/2,sprvs(a0)		;縦コリジョン用。
@@ -346,7 +346,7 @@ boss7:
 ;	ＯＨ　ＭＹ　ＧＯＤ！！		subr==word*3
 ;
 	b7m_giveup:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 		move.b	#$60/2,sprhsize(a0)
 	else
 		move.b	#$60/2,sprhs(a0)
@@ -359,7 +359,7 @@ boss7:
 		bcs.s	?exit
 		move.w	#$05b0-20,yposi(a0)
 		addq.b	#word,subr(a0)	;モードチェンジ。
-	IFTRUE REV_JPN
+	IFNZ REVISION
 		move.b	#$40/2,sprhsize(a0)
 	else
 		move.b	#$40/2,sprhs(a0)

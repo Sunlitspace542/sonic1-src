@@ -1,5 +1,5 @@
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	.public	edchaoscg,endplaycg,endbosscg,endhanacg,endblkcg
 *	.public	edchaoscg,endplaycg,endbosscg,lbosscg,endhanacg,endblkcg
 	else
@@ -560,7 +560,7 @@ endbosscg:
 	dc.b	$7f,$a9,$8f,$fd,$fa,$c8,$bf,$65,$2f,$0e,$7b,$17,$96,$80,$f6,$2f
 	dc.b	$2d,$01,$ec,$5e,$5e,$1f,$a6,$5e,$40
 
-	IFTRUE REV_JPN
+	IFNZ REVISION
 *	comment				@
 *lbosscg:
 *	dc.w	$002f

@@ -2,7 +2,7 @@
 	.public	zone6map
 
 zone6map:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ; 圧縮前 $a400  圧縮後 $2a60  圧縮率 25.8%  セル数 1312
 	else
 ; 圧縮前 $a400  圧縮後 $2a50  圧縮率 25.8%  セル数 1312
@@ -412,7 +412,7 @@ zone6map:
 	dc.b	$09,$ac,$f8,$09,$02,$37,$eb,$f5,$50,$f8,$10,$12,$ac,$f8,$12,$e0
 	dc.b	$f8,$0b,$0a,$01,$0b,$ac,$f8,$0f,$e0,$f8,$0c,$14,$01,$aa,$42,$15
 	dc.b	$bd,$d8,$fc,$ff,$f8,$b7,$20,$e8,$fc,$00,$50,$14,$1e,$d2,$fe,$bd
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$15,$0a,$ec,$f8,$0a,$00,$52,$f2,$fc,$f6,$ec,$e0,$ff,$7f,$a1,$ec
 	dc.b	$d0,$70,$ed,$70,$f2,$70,$f3,$00,$53,$fe,$7c,$a8,$56,$7c,$0a,$fe
 	dc.b	$d4,$66,$24,$3a,$34,$6a,$f7,$20,$db,$fe,$76,$2b,$49,$e0,$f8,$0b

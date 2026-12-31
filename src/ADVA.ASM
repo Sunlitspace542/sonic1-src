@@ -134,13 +134,13 @@ adva:
 	memclr	actwk02,$20/4-1
 	move.b	#advasp0_act,actwk01
 	move.b	#advasp1_act,actwk02
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	tst.b	mdstatus		; mega drive status (Japan or Us)
 	bpl.b	?jumpjp
 	endif
 	move.b	#advasp1_act,actwk03
 	move.b	#3,actwk03+patno
-	IFTRUE REV_JPN
+	IFNZ REVISION
 ?jumpjp:
 	endif
 	move.b	#advasp1_act,actwk04
@@ -297,7 +297,7 @@ advaloop2:
 	move.w	d0,plring
 	move.l	d0,pltime
 	move.l	d0,plscore
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.l	#5000,extrascore
 	endif
 	rts
@@ -316,7 +316,7 @@ advaend1:
 	move.l	d0,chaosflag+0
 	move.l	d0,chaosflag+4
 	move.b	d0,continue_suu
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.l	#5000,extrascore
 	endif
 
@@ -331,22 +331,22 @@ advaend1:
 	rts
 opselecttbl:
 	dc.w	$0000,$0001,$0002
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.w	$0200,$0201,$0202
 	dc.w	$0400,$0401,$0402
 	endif
 	dc.w	$0100,$0101,$0102
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	dc.w	$0200,$0201,$0202
 	endif
 	dc.w	$0300,$0301,$0302
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
 	dc.w	$0400,$0401,$0402
 	endif
 	dc.w	$0500,$0501,$0103
 	dc.w	$0502,$0700,$8000
 kakuretable:
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	$01,$02,$02,$02,$04,$08,$00,$ff
 	else
 	dc.b	$01,$02,$04,$08,$00,$ff
@@ -406,7 +406,7 @@ advaloop3:
 	move.w	d0,plring
 	move.l	d0,pltime
 	move.l	d0,plscore
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	move.l	#5000,extrascore
 	endif
 	rts
@@ -575,7 +575,7 @@ zz		equ	$10
 
 optionmsg:
  dc.b	gg,rr,ee,ee,nn,sc,hh,ii,ll,ll,sc,zz,oo,nn,ee,sc,sc,ss,tt,aa,gg,ee,sc,s1
-	IFTRUE REV_JPN
+	IFNZ REVISION
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
  dc.b	mm,aa,rr,bb,ll,ee,sc,zz,oo,nn,ee,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
@@ -589,13 +589,13 @@ optionmsg:
  dc.b	ll,aa,bb,yy,rr,ii,nn,tt,hh,sc,zz,oo,nn,ee,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
  dc.b	mm,aa,rr,bb,ll,ee,sc,zz,oo,nn,ee,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
 	endif
  dc.b	ss,tt,aa,rr,sc,ll,ii,gg,hh,tt,sc,zz,oo,nn,ee,sc,sc,ss,tt,aa,gg,ee,sc,s1
-	IFNTRUE REV_JPN
+	IFNTRUE REVISION
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
 * dc.b	ss,pp,aa,rr,kk,ll,ii,nn,gg,sc,zz,oo,nn,ee,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1

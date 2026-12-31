@@ -356,7 +356,7 @@ asettbl30:
 	dc.b	turi_act+nflag,$02
 ;scoli
 	dc.w	$1110,$0440+norv
-	IFTRUE REV_JPN
+	IFNZ REVISION
 	dc.b	scoli_act+nflag,$11
 	else
 	dc.b	scoli_act+nflag,$00
