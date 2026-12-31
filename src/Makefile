@@ -4,7 +4,7 @@
 
 # Revision to build (USA,JPN,XB)
 # (For other build options, see CONFIG.LIB)
-REV ?= XB
+REV ?= JPN
 
 # Check selected revision
 ifneq ($(filter $(REV),JPN USA XB),)
