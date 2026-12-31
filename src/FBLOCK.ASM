@@ -50,8 +50,7 @@ fblockmove:
 	move.w	xposi(a0),d4
 	bsr.w	atariridesub
 ?jump:
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	bsr.w	actionsub
 	endif
 	move.w	xposi(a0),d0

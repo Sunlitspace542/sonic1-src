@@ -332,7 +332,6 @@ boss2move:
 		jsr	bgmset
 	IFTRUE REV_JPN
 		clr.b	bossstart
-	else
 	endif
 		bset.b	#cd_right,cddat(a0)	;右を向く。
 		addq.b	#word,r_no1(a0)		;アクションを進める。

@@ -292,7 +292,6 @@ boss7:
 	IFTRUE REV_JPN
 		moveq	#1000/10,d0
 		bsr.w	scoreup
-	else
 	endif
 		move.b	#word*03,subr(a0)	;やられた。
 		move.w	#$25c0,xposi(a0)	;初期位置。

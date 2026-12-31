@@ -131,8 +131,7 @@ scoresp3:
 
 scoreup:
 	move.b	#1,plscore_f
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	lea	hiscore,a2
 	endif
 	lea	plscore,a3
@@ -145,8 +144,7 @@ scoreup:
 	bhi	?jump
 	endif
 	move.l	d1,(a3)		;score
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	move.l	d1,(a2)
 	endif
 ?jump:
@@ -333,7 +331,6 @@ posiwrt:
 	move.w	actwk00+xposi,d1
 	IFTRUE REV_JPN
 *	move.w	scrb_h_posit,d1
-	else
 	endif
 *	move.w	scralim_down,d1
 	bsr.b	hexwrtw
@@ -344,7 +341,6 @@ posiwrt:
 	move.w	actwk00+yposi,d1
 	IFTRUE REV_JPN
 *	move.w	scrb_v_posit,d1
-	else
 	endif
 *	move.w	scralim_n_down,d1
 hexwrtw:

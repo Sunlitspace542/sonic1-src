@@ -70,7 +70,6 @@ kemuricg:
 *	dc.b	$2c,$16,$9a,$a5,$05,$cd,$bc,$79,$69,$cf,$87,$e3,$7a,$56,$59,$56
 *	dc.b	$59,$96,$9f,$5c,$24,$93,$dc,$2e,$d4,$92,$6e
 *
-	else
 	endif
 *mizuhanecg:
 *	dc.w	$8023
@@ -123,11 +122,9 @@ kemuricg:
 *	dc.b	$92,$49,$8e,$17,$e4,$06,$bf,$4d,$21,$9e,$5a,$ea,$75,$47,$f0,$08
 *	dc.b	$8e,$2b,$e7,$59,$fc,$07,$53,$3f,$40,$2b,$f9,$5f,$d8,$35,$f9,$6f
 *	dc.b	$d8,$0b,$f2,$c0
-	else
 	endif
 *					@
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 kiraricg:
 	dc.w	$0003
 	dc.b	$80

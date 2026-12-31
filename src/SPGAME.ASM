@@ -191,7 +191,6 @@ spgameend2:
 spgameend3:
 	cmpi.b	#gamemd,gmmode
 	beq.b	spgameend2
-	else
 	endif
 	rts
 ;------------------------------------------------------------------------------

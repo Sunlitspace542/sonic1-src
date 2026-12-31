@@ -212,7 +212,6 @@ asettbl20:
 ;ring
 	dc.w	$0e90,$0054+norv
 	dc.b	ring_act+sflag,ring_18_00+0
-	else
 	endif
 ;ring
 	dc.w	$0ec8,$03f0+norv
@@ -1551,8 +1550,7 @@ asettbl22:
 ;toge tate
 	dc.w	$1570,$0668+norv
 	dc.b	toge_act+nflag,$10
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 ;fish2
 	dc.w	$1580,$0550+norv
 	dc.b	fish2_act+sflag,$0c
@@ -1627,13 +1625,11 @@ asettbl22:
 ;toge tate
 	dc.w	$1720,$0270+udrv
 	dc.b	toge_act+nflag,$30
-	else
 	endif
 ;awa
 	dc.w	$1720,$07f8+norv
 	dc.b	awa_act+nflag,$80
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 ;toge tate
 	dc.w	$1720,$0270+udrv
 	dc.b	toge_act+nflag,$30
@@ -1740,8 +1736,7 @@ asettbl22:
 ;dai2
 	dc.w	$1bc0,$0810+norv
 	dc.b	dai2_act+sflag,$f8	*switch 08
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 ;dai3
 	dc.w	$1bc0,$0030+norv
 	dc.b	dai3_act+nflag,$30

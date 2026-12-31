@@ -263,7 +263,6 @@ item2move:
 	IFTRUE REV_JPN
 	cmpi.w	#10+2,pl_air
 	bls.b	?jump55
-	else
 	endif
 	move.w	#$87,d0
 	jmp	bgmset

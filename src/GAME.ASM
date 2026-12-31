@@ -1,10 +1,7 @@
 	include CONFIG.LIB
-	IFTRUE CONTEST
 ;%X
 
 
-	else
-	endif
 	list	off
 	include	equ.lib
 	include	macro.lib
@@ -290,7 +287,6 @@ gameloop:
 	IFTRUE REV_JPN
 	tst.w	gameflag
 	bne.w	game
-	else
 	endif
 	tst.w	editmode
 	bne.b	?jump
@@ -309,8 +305,7 @@ gameloop:
 
 	cmpi.b	#demomd,gmmode
 	beq.b	?demo
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	tst.w	gameflag
 	bne.w	game
 	endif
@@ -398,7 +393,6 @@ watercnt:
 	IFTRUE REV_JPN
 	tst.b	scroll_start
 	bne.b	?plydie
-	else
 	endif
 	cmpi.b	#word*3,playerwk+r_no0
 	bcc.b	?plydie

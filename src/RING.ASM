@@ -434,7 +434,6 @@ ringpat:
 	dc.w	ringsp7-ringpat
 	IFTRUE REV_JPN
 	dc.w	ringsp8-ringpat
-	else
 	endif
 ringsp0	equ	$
 ; 1                Ｈサイズ 016 Ｖサイズ 016
@@ -487,7 +486,6 @@ ringsp7	equ	$
 	IFTRUE REV_JPN
 ringsp8	equ	$
 	dc.b	$00
-	else
 	endif
 ;------------------------------------------------------------------------------
 bigringpat:
