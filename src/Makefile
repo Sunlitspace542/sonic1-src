@@ -31,6 +31,8 @@ HEX2SREC = ..\bin\hex_to_srec.py
 SREC_CAT = ..\bin\srec_cat
 # Mega Drive checksum fixer (Python)
 MDCKSUM = ..\bin\mdcksum.py
+# ZAX event to no$sns symbol converter (Python)
+EVT2NOCASH = ..\bin\evt_to_nocash.py
 # Delete command
 DEL = del /q
 
@@ -273,7 +275,7 @@ clean:
 	$(DEL) *.obj *.SYM *.evt *.equ *.s28
 	$(DEL) DATA\*.obj DATA\*.SYM DATA\*.evt DATA\*.EQU DATA\*.s28
 	$(DEL) SOUND\*.obj SOUND\*.SYM SOUND\*.evt SOUND\*.s28
-	$(DEL) ..\sonic.md
+	$(DEL) ..\sonic.md ..\sonic.sym
 	$(DEL) SOUND\PCM\HEGDR.TBL SOUND\PCM\HEGDR.LST
 	$(DEL) ICD_BLK4_Z80.TBL ICD_BLK4_Z80.LST
 
@@ -354,3 +356,4 @@ main: icd_z80 $(MAIN_68K_OBJECTS)
 	@$(SREC_CAT) sonic_merged.srec -fill 0xFF 0x0 $(ROM_SIZE) -O ..\sonic.md -Binary
 	@$(DEL) sonic_merged.srec
 	@$(PYTHON) $(MDCKSUM) ..\sonic.md
+	@$(PYTHON) $(EVT2NOCASH) AC.evt SOUND\HEGBNK.evt SOUND\HEGVDT.evt --output ..\sonic.sym
