@@ -366,7 +366,6 @@ plairset:
 	beq.b	?jump3
 	move.w	#$8c,d0			; boss bgm set
 ?jump3:
-	else
 	endif
 	jsr	bgmset
 ?jump2:

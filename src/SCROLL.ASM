@@ -190,11 +190,9 @@ playposiset:
 	IFTRUE REV_JPN
 	rts
 *	bra.w	hscrollset
-	else
 	endif
 
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	bra.w	hscrollset
 
 	endif
@@ -296,8 +294,7 @@ zone1init:
 	endif
 zone2init:
 	asr.l	#1,d0
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 *	addi.w	#$c0,d0
 	endif
 	move.w	d0,scrb_v_posit
@@ -310,7 +307,6 @@ zone4init:
 	move.w	d0,scrb_v_posit
 	IFTRUE REV_JPN
 	clr.l	scrb_h_posit
-	else
 	endif
 	rts
 zone5init:
@@ -323,7 +319,6 @@ zone5init:
 *	andi.w	#$fffe,d0
 *	addq.w	#2,d0
 	addq.w	#1,d0
-	else
 	endif
 	move.w	d0,scrb_v_posit
 	IFTRUE REV_JPN
@@ -498,8 +493,7 @@ zone1set:
 	sub.w	d4,d1
 	endif
 	move.w	scra_h_posit,d0
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 
 	endif
 	cmpi.b	#advamd,gmmode
@@ -573,13 +567,11 @@ zone1set:
 	move.l	d0,(a1)+
 	dbra	d1,?loop2
 	move.w	scrc_h_posit,d0
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	addi.w	#$0000,d0
 	endif
 	move.w	scra_h_posit,d2
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	addi.w	#$fe00,d2
 	endif
 	sub.w	d0,d2			*$0000~$2000
@@ -605,24 +597,21 @@ zone1set:
 zone2set:
 	move.w	scra_hz,d4
 	ext.l	d4
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 *	asl.l	#6,d4
 	endif
 	asl.l	#7,d4
 	move.w	scra_vz,d5
 	ext.l	d5
 	asl.l	#7,d5
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 *	asl.l	#4,d5		*16
 *	move.l	d5,d1
 *	asl.l	#1,d5		*32
 *	add.l	d1,d5
 	endif
 	bsr.w	scrollb_hv
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 *	andi.w	#$03ff,scrb_v_posit
 	endif
 	move.w	scrb_v_posit,vscroll+2
@@ -638,7 +627,6 @@ zone2set:
 	add.w	scra_v_posit,d3
 	andi.w	#$ff,d3
 
-	else
 	endif
 	lea	hscrollbuff,a1
 	move.w	#28*8-1,d1
@@ -646,7 +634,6 @@ zone2set:
 	neg.w	d0
 	IFTRUE REV_JPN
 	move.w	d0,d6
-	else
 	endif
 	swap	d0
 	move.w	scrb_h_posit,d0
@@ -654,20 +641,17 @@ zone2set:
 	IFTRUE REV_JPN
 	move.w	waterposi,d4
 	move.w	scra_v_posit,d5
-	else
 	endif
 ?loop:
 	IFTRUE REV_JPN
 	cmp.w	d4,d5
 	bge.b	?loop2
-	else
 	endif
 	move.l	d0,(a1)+
 	IFTRUE REV_JPN
 	addq.w	#1,d5
 	addq.b	#1,d2
 	addq.b	#1,d3
-	else
 	endif
 	dbra	d1,?loop
 	IFTRUE REV_JPN
@@ -745,7 +729,6 @@ zone2settbl:
 *	dbra	d1,?loop2
 *	rts
 *					@
-	else
 	endif
 ;------------------------------------------------------------------------------
 zone3set:
@@ -794,7 +777,6 @@ zone3set:
 	move.w	d0,scrc_v_posit
 	IFTRUE REV_JPN
 	move.w	d0,scrz_v_posit
-	else
 	endif
 	bsr.w	scrollb_v
 	move.w	scrb_v_posit,vscroll+2
@@ -884,8 +866,7 @@ zone3set:
 	endif
 ;------------------------------------------------------------------------------
 zone4set:
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#7,d4
@@ -962,7 +943,6 @@ zone4set:
 	lea	(a2,d0.w),a2
 	IFTRUE REV_JPN
 zonescrsetsub:
-	else
 	endif
 	lea	hscrollbuff,a1
 	move.w	#14-1+1,d1
@@ -994,8 +974,7 @@ zonescrsetsub:
 	move.l	d0,(a1)+
 	dbra	d1,?loop
 	rts
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 ?sub:
 	lea	hscrollwork,a1
 	move.w	scra_h_posit,d2
@@ -1041,8 +1020,7 @@ zonescrsetsub:
 
 ;------------------------------------------------------------------------------
 zone5set:
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	move.w	scra_hz,d4
 	ext.l	d4
 	asl.l	#6,d4
@@ -1233,7 +1211,6 @@ zone6set:
 	bra.w	zonescrsetsub
 ;------------------------------------------------------------------------------
 zone6set_2:
-	else
 	endif
 	move.w	scra_hz,d4
 	ext.l	d4
@@ -1262,8 +1239,7 @@ zone6set_2:
 	dbra	d1,?loop
 	rts
 ;------------------------------------------------------------------------------
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 
 *	comment				@
 *	lea	hscrollbuff,a1
@@ -1577,7 +1553,6 @@ scrollb_hv:
 ?jump2:
 	IFTRUE REV_JPN
 scrollb_hvv:
-	else
 	endif
 	move.l	scrb_v_posit,d3
 	move.l	d3,d0
@@ -1600,7 +1575,6 @@ scrollb_hvv:
 	rts
 	IFTRUE REV_JPN
 ;------------------------------------------------------------------------------
-	else
 	endif
 scrollb_hv2:
 	IFTRUE REV_JPN
@@ -1643,7 +1617,6 @@ scrollb_hv2:
 	rts
 	IFTRUE REV_JPN
 ;------------------------------------------------------------------------------
-	else
 	endif
 scrollb_v:
 	move.w	scrb_v_posit,d3
@@ -1662,8 +1635,7 @@ scrollb_v:
 	bset.b	#1,scrflagb	; scroll write flag set
 ?jump4:
 	rts
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 
 *	comment				@
 *scrollb_hv:
@@ -1893,7 +1865,6 @@ scrollwrt:
 	move.w	#$4000,d2		; scroll a vram address set
 	IFTRUE REV_JPN
 ;---------------------------------------
-	else
 	endif
 scrollwrt2:
 	tst.b	(a2)
@@ -1962,12 +1933,10 @@ scrollwrt2:
 ?jump4:
 	IFTRUE REV_JPN
 ?end:
-	else
 	endif
 	rts
 	IFTRUE REV_JPN
 ;---------------------------------------
-	else
 	endif
 scrollwrtb:
 	tst.b	(a2)
@@ -1981,7 +1950,6 @@ scrollwrtb:
 	beq.b	?jump1
 	IFTRUE REV_JPN
 *up write
-	else
 	endif
 	moveq	#-$10,d4
 	moveq	#-$10,d5
@@ -1999,7 +1967,6 @@ scrollwrtb:
 	beq.b	?jump2
 	IFTRUE REV_JPN
 *down write
-	else
 	endif
 	move.w	#$0e0,d4
 	moveq	#-$10,d5
@@ -2017,7 +1984,6 @@ scrollwrtb:
 	beq.b	?jump3
 	IFTRUE REV_JPN
 *left write
-	else
 	endif
 	moveq	#-$10,d4
 	moveq	#-$10,d5
@@ -2045,7 +2011,6 @@ scrollwrtb:
 	beq.b	?jump4
 	IFTRUE REV_JPN
 *right write
-	else
 	endif
 	moveq	#-$10,d4
 	move.w	#$140,d5
@@ -2146,12 +2111,10 @@ scrollwrtb:
 *?jump8:
 *					@
 ?end:
-	else
 	endif
 	rts
 	IFTRUE REV_JPN
 ;---------------------------------------
-	else
 	endif
 scrollwrtc:
 	tst.b	(a2)
@@ -2334,13 +2297,11 @@ scrollwrtc2:
 	movem.l	(sp)+,d4-d5		;reg. pop
 	moveq	#32-1,d6
 	bsr.w	hblockwrt1
-	else
 	endif
 ?jump4:
 	IFTRUE REV_JPN
 	tst.b	(a2)
 	bne.b	?jump5
-	else
 	endif
 	rts
 	IFTRUE REV_JPN
@@ -2363,7 +2324,6 @@ scrollwrtc3:
 	lea	(a0,d0.w),a0
 	bra.w	vblockwrt3
 ;---------------------------------------
-	else
 	endif
 scrollwrtz:
 	tst.b	(a2)
@@ -2530,13 +2490,11 @@ scrollwrtz2:
 	movem.l	(sp)+,d4-d5		;reg. pop
 	moveq	#32-1,d6
 	bsr.w	hblockwrt1
-	else
 	endif
 ?jump4:
 	IFTRUE REV_JPN
 	tst.b	(a2)
 	bne.b	?jump5
-	else
 	endif
 	rts
 	IFTRUE REV_JPN
@@ -2598,7 +2556,6 @@ scrollriwrt:
 
 	IFTRUE REV_JPN
 ;------------------------------------------------------------------------------
-	else
 	endif
 hblockwrt:
 	moveq	#22-1,d6
@@ -2631,7 +2588,6 @@ hblockwrt1:
 	addi.w	#$10,d5
 	dbra	d6,?loop
 	rts
-	else
 	endif
 vblockwrt:
 	moveq	#16-1,d6
@@ -2766,14 +2722,12 @@ mapadrset1:
 	lea	blockwk,a1		; block map work
 	endif
 	add.w	4(a3),d4		; v scroll position
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	add.w	(a3),d5			; h scroll position
 	endif
 mapadrset2:
 	IFTRUE REV_JPN
 	lea	blockwk,a1		; block map work
-	else
 	endif
 	move.w	d4,d3
 	lsr.w	#1,d3
@@ -2806,17 +2760,14 @@ mapadrset2:
 	rts
 	IFTRUE REV_JPN
 ;------------------------------------------------------------------------------
-	else
 	endif
 vramadrset:
 	IFTRUE REV_JPN
 	add.w	(a3),d5			; h scroll position
 vramadrset1:
-	else
 	endif
 	add.w	4(a3),d4		; v scroll position
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	add.w	(a3),d5			; h scroll position
 	endif
 	andi.w	#%0000000011110000,d4	; $0010~$00f0
@@ -2869,8 +2820,7 @@ mapwrt:
 *	bra.w	mapwrt4
 	endif
 mapwrt2:
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 *	moveq	#0,d4
 	endif
 	moveq	#-$10,d4
@@ -2960,7 +2910,6 @@ mapwrt_sub:
 	moveq	#32-1,d6
 	bsr.w	hblockwrt1
 ?jump4:
-	else
 	endif
 	rts
 

@@ -1806,7 +1806,6 @@ asettbl52:
 ;dai2_3					９１／５／１４　中
 	dc.w	$1f38,$0549+norv
         dc.b    dai2_act+nflag,$37
-	else
 	endif
 ;kani
 	dc.w	$1fd0,$02f1+norv

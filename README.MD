@@ -4,10 +4,13 @@ This repository contains the Sonic the Hedgehog source code, ported to a more re
 When configured correctly (see below), this codebase will produce identical ROMs for REV00 (USA), REV01 (JPN), and the unreleased post-final contest version based on REV00, dated 1991-06-13.  
 
 ## Usage
-`SRC\CONFIG.LIB` contains the revision configuration.  
-`REV_JPN` in `CONFIG.LIB` and `VER` in `build.bat` should match. (e.g. `REV_JPN`=0, `VER`=`USA`; `REV_JPN`=1, `VER`=`JPN`)  
-To assemble, run `BUILD.BAT`.  
-All unassembled code (excluding old build scripts and artifacts) is retained in an `apocrypha` directory in the directory the files originated in.  
+Make sure you have Python 3.xx installed.  
+`REV` in `SRC\Makefile` is the main revision switch for REV00 (USA) or REV01 (JPN).  
+`SRC\CONFIG.LIB` contains the game configuration. Don't touch `REV_JPN` as it is managed by the makefile.  
+To assemble, run `BUILD.BAT`. The version setting and/or number of jobs can also be passed to `BUILD.BAT` on the command line, e.g. `build "REV=USA" -j2`  or `build -j2`, etc.  
+`CLEAN.BAT` clears all build artifacts.  
+  
+All unassembled code (excluding old build scripts and build artifacts) is retained in an `apocrypha` directory in the directory the files originated in.  
 
 ## Thanks to:
 - Hidden Palace, for releasing the [source code](https://hiddenpalace.org/Assets/Sonic_Compilation/Source_Code)!
@@ -16,7 +19,3 @@ All unassembled code (excluding old build scripts and artifacts) is retained in 
 - Herb Johnson, for [AZ80](https://www.retrotechnology.com/restore/az80.html), used to assemble the Z80 portion of the sound driver
 - mrhappyasthma, for [Sega-Genesis-Checksum-Utility](https://github.com/mrhappyasthma/Sega-Genesis-Checksum-Utility/), used here slightly modified
 - SEGA and Sonic Team, for making the game in the first place
-
-## TODO
-- Use a makefile instead of a batch to speed up assembly
-- See if anything can be done about automatically adjusting the data segment address with the config instead of having to edit two files

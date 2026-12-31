@@ -723,7 +723,6 @@ plautoflag	equ	ramf7+$cc	;1:
 specflag	equ	ramf7+$cd	;1:
 	IFTRUE REV_JPN
 dai2rmvflag	equ	ramf7+$ce	;1:
-	else
 	endif
 
 emyscorecnt	equ	ramf7+$d0	;2:
@@ -733,7 +732,6 @@ bonus_f		equ	ramf7+$d6	;1: bonus flag
 edplayflag	equ	ramf7+$d7	;1: ending player controle flag
 	IFTRUE REV_JPN
 waterdirec	equ	ramf7+$d8	;2:
-	else
 	endif
 
 switchflag	equ	ramf7+$e0	;16:
@@ -907,7 +905,6 @@ three_timer_flag	equ	ramff+$c8	;1:３分間タイマーのスイッチ
 pl_tm_f_buf		equ	ramff+$c9	;1:pltime_f のエッジ判定用
 three_timer		equ	ramff+$ca	;2:３分間タイマー
 
-	else
 	endif
 
 kakureflag	equ	ramff+$e0	;4:

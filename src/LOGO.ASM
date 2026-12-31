@@ -50,7 +50,6 @@ logo:
 	bmi.b	?jumpus
 	boxset	workram+24*8*2+40*28*2,scrabase+10*64*2+29*2,03,02
 ?jumpus:
-	else
 	endif
 
 *	boxset	workram,scrabase+12*64*2+14*2,12,04

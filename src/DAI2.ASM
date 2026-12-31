@@ -79,7 +79,6 @@ dai2init:
 	bne.b	?jump1
 	jmp	frameout
 ?jump1:
-	else
 	endif
 	moveq	#0,d0
 	cmpi.b	#2-1,stageno
@@ -158,7 +157,6 @@ dai2move:
 ?frameout2:
 	jmp	frameout
 
-	else
 	endif
 dai2kindtbl:
 	dc.w	dai2_stop-dai2kindtbl	;0
@@ -327,7 +325,6 @@ dai2_rmv:
 	IFTRUE REV_JPN
 	move.b	#1,dai2rmvflag
 	clr.b	dai2flag(a0)
-	else
 	endif
 	clr.b	userflag(a0)
 ?end:

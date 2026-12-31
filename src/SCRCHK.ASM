@@ -304,7 +304,6 @@ zone31chk3:
 	IFTRUE REV_JPN
 	cmpi.w	#$0b80,scra_h_posit
 	bcs.b	?end
-	else
 	endif
 	move.w	#$500,scralim_up
 	addq.b	#word,zone_flag
@@ -325,7 +324,6 @@ zone31chk4:
 	bcs.b	?end
 	move.w	#$500,scralim_up
 ?jump2:
-	else
 	endif
 	cmpi.w	#$0e70,scra_h_posit
 	bcs.b	?end

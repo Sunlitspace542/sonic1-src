@@ -145,13 +145,11 @@ adva:
 	IFTRUE REV_JPN
 	tst.b	mdstatus		; mega drive status (Japan or Us)
 	bpl.b	?jumpjp
-	else
 	endif
 	move.b	#advasp1_act,actwk03
 	move.b	#3,actwk03+patno
 	IFTRUE REV_JPN
 ?jumpjp:
-	else
 	endif
 	move.b	#advasp1_act,actwk04
 	move.b	#2,actwk04+patno
@@ -309,7 +307,6 @@ advaloop2:
 	move.l	d0,plscore
 	IFTRUE REV_JPN
 	move.l	#5000,extrascore
-	else
 	endif
 	rts
 ?jump2:
@@ -329,7 +326,6 @@ advaend1:
 	move.b	d0,continue_suu
 	IFTRUE REV_JPN
 	move.l	#5000,extrascore
-	else
 	endif
 
 	move.b	#$e0,d0			; fade out set
@@ -346,16 +342,13 @@ opselecttbl:
 	IFTRUE REV_JPN
 	dc.w	$0200,$0201,$0202
 	dc.w	$0400,$0401,$0402
-	else
 	endif
 	dc.w	$0100,$0101,$0102
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	dc.w	$0200,$0201,$0202
 	endif
 	dc.w	$0300,$0301,$0302
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
 	dc.w	$0400,$0401,$0402
 	endif
 	dc.w	$0500,$0501,$0103
@@ -423,7 +416,6 @@ advaloop3:
 	move.l	d0,plscore
 	IFTRUE REV_JPN
 	move.l	#5000,extrascore
-	else
 	endif
 	rts
 advdemotbl:
@@ -599,22 +591,19 @@ optionmsg:
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
 * dc.b	ss,pp,aa,rr,kk,ll,ii,nn,gg,sc,zz,oo,nn,ee,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
  dc.b	ss,pp,rr,ii,nn,gg,sc,yy,aa,rr,dd,sc,zz,oo,nn,ee,sc,ss,tt,aa,gg,ee,sc,s1
-	else
 	endif
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
  dc.b	ll,aa,bb,yy,rr,ii,nn,tt,hh,sc,zz,oo,nn,ee,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
  dc.b	mm,aa,rr,bb,ll,ee,sc,zz,oo,nn,ee,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
 	endif
  dc.b	ss,tt,aa,rr,sc,ll,ii,gg,hh,tt,sc,zz,oo,nn,ee,sc,sc,ss,tt,aa,gg,ee,sc,s1
-	IFTRUE REV_JPN
-	else
+	IFNTRUE REV_JPN
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
 * dc.b	ss,pp,aa,rr,kk,ll,ii,nn,gg,sc,zz,oo,nn,ee,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1

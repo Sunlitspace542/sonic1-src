@@ -217,7 +217,6 @@ gameover_die:
 ?jump2:
 	IFTRUE REV_JPN
 	clr.l	pltime_s
-	else
 	endif
 	move.w	#1,gameflag
 ?end:
