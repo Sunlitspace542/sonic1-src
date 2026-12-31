@@ -44,7 +44,7 @@ AC_ORG = 000000
 DATA_ORG_USA = 01DC00
 DATA_ORG_JPN = 01E700
 DATA_ORG_XB = 01E700
-# Action/data tables
+# Act/data tables
 TBL_ORG = 062900 # This should match TBL.ASM's org directive
 ACTTBL_ORG = 06B000 # This should match ACTTBL.ASM's org directive
 # Sound segment
