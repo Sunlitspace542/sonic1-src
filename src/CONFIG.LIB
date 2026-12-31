@@ -1,4 +1,4 @@
-REVISION	EQU	1	; Sets the revision to use, modified by Makefile. Please set the game revision there.
+REVISION	EQU	2	; Sets the revision to use, modified by Makefile. Please set the game revision there.
 CONTEST EQU 0	; Set to 1 to include the changes from the 1991-06-13 contest build.
 				; To create an identical contest ROM, set REV in the makefile to USA.
 FIX_BUGS EQU 1	; Set to 1 to fix some bugs in the game (spike bug, PLC race condition crash, title screen, demo playback, wrong bonus points, rings, etc)

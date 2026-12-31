@@ -8,7 +8,7 @@
 	.extern	frameout,speedset2,playdieset,playdamageset,soundset
 	.extern	actionsub,actwkchk2,atarichksub,atariridesub
 
-	IFTRUE	(REVISION=2)
+	IFTRUE	((REVISION=2)&(FIX_BUGS=0))
 	.public	Rev02_SpikeBugFix_Return
 	.extern	Rev02_SpikeBugFix ; import from MAIN.ASM
 	endif
@@ -96,15 +96,15 @@ togemove:
 	bne.b	toge_show
 	IFTRUE	FIX_BUGS
 ; SUNLITFIX spike bug
-	tst.w	(playerwk+$30).w ; is Sonic flashing after being hurt? (+$30 is nocolitimer)
-	bne.s	?jump2 ; if so, skip getting hurt
+	tst.w	(playerwk+$30).w	; is Sonic flashing after being hurt? (+$30 is nocolitimer)
+	bne.s	toge_nodamage		; if so, skip getting hurt
 	ENDIF
 	move.l	a0,-(sp)
 	movea.l	a0,a2
 	lea	playerwk,a0
 	cmpi.b	#word*2,r_no0(a0)
 	bcc.b	toge_nodamage
-	IFTRUE	(REVISION=2)
+	IFTRUE	((REVISION=2)&(FIX_BUGS=0))
 	tst.w	nocolitimer(a0)		; is Sonic flashing after being hurt?
 	bne.b	toge_nodamage		; if so, skip getting hurt
 	jmp	(Rev02_SpikeBugFix).l	; this is a copy of the below code that was pushed aside for this

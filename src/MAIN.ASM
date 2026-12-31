@@ -12,7 +12,7 @@
 	.public start,cs_error
 	endif
 
-	IFTRUE	(REVISION=2)
+	IFTRUE	((REVISION=2)&(FIX_BUGS=0))
 	.public Rev02_SpikeBugFix
 	.extern	Rev02_SpikeBugFix_Return ; import from TOGE.ASM
 	endif
@@ -33,7 +33,7 @@ cs_startadr	equ	$200
 
 	dc.l	nouse_int,nouse_int,nouse_int,h_int,nouse_int,v_int,nouse_int
 	blkl	16,trap
-	IFNTRUE	(REVISION=2)
+	IFNTRUE	((REVISION=2)&(FIX_BUGS=0))
 	blkl	16,error
 	ELSE
 	blkl	8,error
@@ -62,7 +62,7 @@ Rev02_SpikeBugFix:
 	dc.b	'GM 00001009-00',$8e,$f3	;180 good number & check sum
 	else
 	IFNZ REVISION
-	IFTRUE	(REVISION=2)
+	IFTRUE	((REVISION=2)&(FIX_BUGS=0))
 ;REVXB (Sonic Mega Collection)
 	dc.b	'GM 00004049-01',$2f,$9c	;180 good number & check sum
 	else
