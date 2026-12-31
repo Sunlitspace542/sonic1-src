@@ -344,11 +344,11 @@ opselecttbl:
 	dc.w	$0400,$0401,$0402
 	endif
 	dc.w	$0100,$0101,$0102
-	IFNTRUE REVISION
+	IFZ REVISION
 	dc.w	$0200,$0201,$0202
 	endif
 	dc.w	$0300,$0301,$0302
-	IFNTRUE REVISION
+	IFZ REVISION
 	dc.w	$0400,$0401,$0402
 	endif
 	dc.w	$0500,$0501,$0103
@@ -597,13 +597,13 @@ optionmsg:
  dc.b	ll,aa,bb,yy,rr,ii,nn,tt,hh,sc,zz,oo,nn,ee,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
-	IFNTRUE REVISION
+	IFZ REVISION
  dc.b	mm,aa,rr,bb,ll,ee,sc,zz,oo,nn,ee,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
 	endif
  dc.b	ss,tt,aa,rr,sc,ll,ii,gg,hh,tt,sc,zz,oo,nn,ee,sc,sc,ss,tt,aa,gg,ee,sc,s1
-	IFNTRUE REVISION
+	IFZ REVISION
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s2
  dc.b	sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,sc,ss,tt,aa,gg,ee,sc,s3
 * dc.b	ss,pp,aa,rr,kk,ll,ii,nn,gg,sc,zz,oo,nn,ee,sc,sc,sc,ss,tt,aa,gg,ee,sc,s1

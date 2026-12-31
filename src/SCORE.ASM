@@ -141,7 +141,7 @@ scoresp3:
 
 scoreup:
 	move.b	#1,plscore_f
-	IFNTRUE REVISION
+	IFZ REVISION
 	lea	hiscore,a2
 	endif
 	lea	plscore,a3
@@ -154,7 +154,7 @@ scoreup:
 	bhi	?jump
 	endif
 	move.l	d1,(a3)		;score
-	IFNTRUE REVISION
+	IFZ REVISION
 	move.l	d1,(a2)
 	endif
 ?jump:

@@ -305,7 +305,7 @@ gameloop:
 
 	cmpi.b	#demomd,gmmode
 	beq.b	?demo
-	IFNTRUE REVISION
+	IFZ REVISION
 	tst.w	gameflag
 	bne.w	game
 	endif

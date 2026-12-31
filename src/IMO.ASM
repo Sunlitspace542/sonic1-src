@@ -165,7 +165,7 @@ imo_0:	;wait
 	bset.b	#7,imo_flag(a0)
 *0c0 080 040 000
 *000 040 080 0c0
-	IFNTRUE REVISION
+	IFZ REVISION
 *	btst.b	#cd_right,cddat(a0)
 *	beq.b	?jump2
 *	neg.w	xspeed(a0)
@@ -307,7 +307,7 @@ imokarada2:
 	move.l	actwkadr(a0),a1
 	tst.b	cddat(a0)
 	bmi.w	imohajikesub
-	IFNTRUE REVISION
+	IFZ REVISION
 *	tst.b	cddat(a1)
 *	bmi.w	imoframeout
 	endif

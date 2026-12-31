@@ -50,7 +50,7 @@ fblockmove:
 	move.w	xposi(a0),d4
 	bsr.w	atariridesub
 ?jump:
-	IFNTRUE REVISION
+	IFZ REVISION
 	bsr.w	actionsub
 	endif
 	move.w	xposi(a0),d0
