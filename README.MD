@@ -6,7 +6,7 @@ When configured correctly (see below), this codebase will produce identical ROMs
 ## Usage
 Make sure you have Python 3.xx installed.  
 `VER` in `SRC\Makefile` is the main revision switch for REV00 (USA) or REV01 (JPN).  
-`SRC\CONFIG.LIB` contains the game configuration. Don't touch `REV_JPN` as it is managed by the makefile. 
+`SRC\CONFIG.LIB` contains the game configuration. Don't touch `REV_JPN` as it is managed by the makefile.  
 To assemble, run `BUILD.BAT`. The version setting and/or number of jobs can also be passed to `BUILD.BAT` on the command line, e.g. `build VER=USA -j2`  or `build -j2`, etc.  
 `CLEAN.BAT` clears all build artifacts.  
   
