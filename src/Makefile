@@ -48,7 +48,7 @@ DATA_ORG_XB = 01E700
 TBL_ORG = 062900 # This should match TBL.ASM's org directive
 ACTTBL_ORG = 06B000 # This should match ACTTBL.ASM's org directive
 # Sound segment
-HEGBNK_ORG = 071990
+HEGBNK_ORG = 071990 # This should match sound_top in HEGEQ.LIB
 HEGVDT_ORG = 079688 # This should match voice_top in HEGVDT.ASM
 
 # Overall size of the ROM (0x80000 = 512k)
