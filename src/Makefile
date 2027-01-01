@@ -31,6 +31,8 @@ HEX2SREC = ..\bin\hex_to_srec.py
 SREC_CAT = ..\bin\srec_cat
 # Mega Drive checksum fixer (Python)
 MDCKSUM = ..\bin\mdcksum.py
+# ZAX event to no$sns symbol converter (Python)
+EVT2NOCASH = ..\bin\evt_to_nocash.py
 # Delete command
 DEL = del /q
 
@@ -107,9 +109,6 @@ DATA/DATA5.ASM \
 DATA/DATA6.ASM
 
 DATA_OBJECTS = $(patsubst %.ASM,%.OBJ,$(DATA_SOURCES))
-
-MAIN_Z80_SOURCES = \
-ICD_BLK4_Z80.PRG
 
 MAIN_68K_SOURCES = \
 MAIN.ASM \
@@ -242,7 +241,7 @@ DATA_INCLUDES := $(filter-out $(DATA_SOURCES) DATA/DATA.ASM, $(wildcard DATA/*.A
 
 .ONESHELL:
 
-.PHONY: all setup z80pcm sound tables data icd_z80 main
+.PHONY: all setup z80pcm sound tables data main
 
 %.OBJ: %.ASM $(SHARED_INCLUDES)
 	@echo "Now assemble... [ $< ]"
@@ -252,8 +251,7 @@ DATA_INCLUDES := $(filter-out $(DATA_SOURCES) DATA/DATA.ASM, $(wildcard DATA/*.A
 	@echo "Now assemble... [ $< ]"
 	@pushd $(subst /,\,$(patsubst %/,%,$(dir $<))) && $(subst /,\,$(abspath $(X68K))).exe $(68KFLAGS) $(notdir $<) $(notdir $@) && popd
 
-# Check if the Z80 portion of ICD_BLK4 was modified and reassemble it if needed
-MAIN.OBJ: icd_z80 $(MAIN_INCLUDES)
+MAIN.OBJ: $(MAIN_INCLUDES)
 SOUND/HEGPCM.OBJ: SOUND/PCM/HEGDR.TBL
 SOUND/HEGVDT.OBJ: $(PCM_INCLUDES)
 $(DATA_OBJECTS): $(DATA_INCLUDES)
@@ -273,9 +271,8 @@ clean:
 	$(DEL) *.obj *.SYM *.evt *.equ *.s28
 	$(DEL) DATA\*.obj DATA\*.SYM DATA\*.evt DATA\*.EQU DATA\*.s28
 	$(DEL) SOUND\*.obj SOUND\*.SYM SOUND\*.evt SOUND\*.s28
-	$(DEL) ..\sonic.md
+	$(DEL) ..\sonic.md ..\sonic.sym
 	$(DEL) SOUND\PCM\HEGDR.TBL SOUND\PCM\HEGDR.LST
-	$(DEL) ICD_BLK4_Z80.TBL ICD_BLK4_Z80.LST
 
 # Configure Data linker script and CONFIG.LIB for chosen revision
 # Only modify these files if the makefile's and CONFIG.LIB's revision setting do not match
@@ -335,15 +332,8 @@ data: tables $(DATA_OBJECTS)
 	@$(PYTHON) $(HEX2SREC) --origin 0x$(DATA_ORG_$(REV)) DATA/DATA.hex DATA/DATA.S28
 	@$(DEL) data\DATA.hex
 
-# Assemble z80 portion of ICD_BLK4.PRG and convert
-# to DC.B statements with cf to include inside ICD_BLK4.PRG
-icd_z80: $(MAIN_Z80_SOURCES)
-	$(Z80) ICD_BLK4_Z80.PRG -l ICD_BLK4_Z80.lst -O ICD_BLK4_Z80.hex
-	$(CF) -D ICD_BLK4_Z80.hex ICD_BLK4_Z80.TBL
-	$(DEL) ICD_BLK4_Z80.hex
-
 # Assemble main game sources and link everything
-main: icd_z80 $(MAIN_68K_OBJECTS)
+main: $(MAIN_68K_OBJECTS)
 	@$(L68K) AC.LNK
 	@$(PYTHON) $(HEX2SREC) --origin 0x$(AC_ORG) AC.hex AC.S28
 	@$(DEL) AC.hex
@@ -354,3 +344,4 @@ main: icd_z80 $(MAIN_68K_OBJECTS)
 	@$(SREC_CAT) sonic_merged.srec -fill 0xFF 0x0 $(ROM_SIZE) -O ..\sonic.md -Binary
 	@$(DEL) sonic_merged.srec
 	@$(PYTHON) $(MDCKSUM) ..\sonic.md
+	@$(PYTHON) $(EVT2NOCASH) AC.evt SOUND\HEGBNK.evt SOUND\HEGVDT.evt --output ..\sonic.sym
